@@ -1,0 +1,214 @@
+{
+  "hero": {
+    "badge": "Für Steuerberater & Kanzleien",
+    "title": "Digitale Mitarbeiter für die Steuerberatung der Zukunft",
+    "subtitle": "Ein KI-Agent pro Mandant — Ihr digitaler Mitarbeiter, der selbstständig kommuniziert, Belege einfordert und bucht. Per WhatsApp oder E-Mail. Im Auftrag Ihrer Kanzlei.",
+    "badges": {
+      "gobd": "GoBD-konform",
+      "servers": "Deutsche Server"
+    },
+    "dashboard": {
+      "title": "Kanzlei Müller Dashboard",
+      "subtitle": "Kommunikation & Nachverfolgung",
+      "live": "Live",
+      "entries": [
+        {
+          "channel": "WhatsApp aktiv",
+          "status": "letzte Nachricht: vor 2h"
+        },
+        {
+          "channel": "E-Mail aktiv",
+          "status": "letzte Nachricht: vor 37m"
+        },
+        {
+          "channel": "WhatsApp aktiv",
+          "status": "Antwort ausstehend seit 1d"
+        }
+      ]
+    }
+  },
+  "pain": {
+    "title": "80% der Mandantenanfragen sind Routine",
+    "subtitle": "Ihr Team verbringt Stunden mit Kommunikation statt mit Steuerberatung.",
+    "items": [
+      {
+        "title": "Fehlende Belege nachfordern",
+        "description": "Belege fehlen regelmäßig — und Ihr Team muss jeden Mandanten manuell erinnern."
+      },
+      {
+        "title": "Statusfragen beantworten",
+        "description": "\"Wo steht meine Buchhaltung?\" gehört zu den häufigsten Anfragen in der Kanzlei."
+      },
+      {
+        "title": "Fristenerinnerungen senden",
+        "description": "Fristen im Blick behalten und Erinnerungen verschicken kostet täglich wertvolle Zeit."
+      }
+    ]
+  },
+  "communication": {
+    "title": "Ihr Agent kommuniziert. Im Namen Ihrer Kanzlei.",
+    "onBehalf": "FinRobotics im Auftrag von Kanzlei Müller",
+    "whatsapp": {
+      "lastSeen": "zuletzt aktiv gerade eben",
+      "request": "Guten Morgen Herr Weber, uns fehlt noch der Bewirtungsbeleg vom 14.02. Können Sie den kurz abfotografieren?",
+      "attachment": "📸 Bewirtungsbeleg_Restaurant_Löwen.jpg",
+      "confirmation": "Perfekt, 142,50€ Restaurant Löwen, als Bewirtungskosten verbucht. ✅"
+    },
+    "email": {
+      "fromLabel": "Von",
+      "subjectLabel": "Betreff",
+      "subject": "Fehlender Bewirtungsbeleg vom 14.02.",
+      "greeting": "Guten Morgen Herr Weber,",
+      "body1": "für die vollständige Buchhaltung fehlt uns noch der Bewirtungsbeleg vom 14.02.",
+      "body2": "Antworten Sie einfach auf diese E-Mail mit dem Beleg-Foto. Wir erfassen den Beleg automatisch und ordnen ihn direkt zu.",
+      "closing": "Vielen Dank und beste Grüße"
+    },
+    "channelNote": "WhatsApp oder E-Mail — Ihre Mandanten wählen den bevorzugten Kanal."
+  },
+  "onboarding": {
+    "title": "In 3 Schritten live",
+    "steps": [
+      {
+        "title": "Mandant anlegen",
+        "description": "Rechtsform, Kontenrahmen und USt-Rhythmus auswählen — der Rest ist vorbereitet.",
+        "details": [
+          "Rechtsform",
+          "Kontenrahmen",
+          "USt-Rhythmus"
+        ]
+      },
+      {
+        "title": "Kommunikationskanal wählen",
+        "description": "WhatsApp oder E-Mail einrichten — je nachdem, wie Ihr Mandant am liebsten kommuniziert.",
+        "details": [
+          "WhatsApp verbinden",
+          "E-Mail aktivieren",
+          "Branding der Kanzlei"
+        ]
+      },
+      {
+        "title": "Agent arbeitet proaktiv",
+        "description": "Der Agent kommuniziert automatisch, fordert Belege nach und hält Mandanten auf Kurs.",
+        "details": [
+          "Belege nachfordern",
+          "Fristen erinnern",
+          "Status-Updates senden"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "title": "Was den FinRobotics Agent besonders macht",
+    "items": [
+      {
+        "title": "Proaktiv",
+        "description": "Meldet sich von selbst bei Mandanten — keine manuelle Nachverfolgung mehr."
+      },
+      {
+        "title": "Interaktiv",
+        "description": "Mandanten antworten direkt per WhatsApp oder E-Mail und erhalten sofort Rückmeldung."
+      },
+      {
+        "title": "Lernfähig",
+        "description": "Erkennt Muster je Mandant und verbessert Buchungsvorschläge mit jeder Interaktion."
+      },
+      {
+        "title": "Isoliert",
+        "description": "Jeder Mandant hat einen eigenen Agenten — ohne Datenvermischung zwischen Mandaten."
+      }
+    ]
+  },
+  "transparency": {
+    "title": "Volle Transparenz. Jede Buchung nachvollziehbar.",
+    "subtitle": "Die häufigste Frage: „Kann ich der KI vertrauen?\" — Unsere Antwort: Sie müssen nicht vertrauen. Sie können prüfen.",
+    "items": [
+      {
+        "title": "Buchungsbegründung",
+        "description": "Jede Buchung kommt mit einer klaren Begründung. Der Agent erklärt, warum er so gebucht hat — nachvollziehbar und prüfbar.",
+        "example": "„Bewirtungskosten, weil Restaurant + Teilnehmerliste erkannt“"
+      },
+      {
+        "title": "Konfidenz-Score",
+        "description": "Jede Buchung hat einen Konfidenz-Wert. Ab 90%+ wird automatisch gebucht, darunter zur Prüfung markiert. Sie sehen immer, wie sicher sich die KI ist.",
+        "example": "Konfidenz: 94% → automatisch gebucht"
+      },
+      {
+        "title": "Audit Trail",
+        "description": "Lückenlose Dokumentation: Wer hat was wann gebucht oder freigegeben. GoBD-konform und revisionssicher.",
+        "example": "Agent → gebucht am 14.02. um 09:12 Uhr"
+      }
+    ],
+    "mockup": {
+      "title": "Buchungsdetail",
+      "status": "Automatisch gebucht",
+      "receiptLabel": "Beleg",
+      "receipt": "Restaurant Löwen, 142,50 €",
+      "accountLabel": "Konto",
+      "account": "4650 · Bewirtungskosten",
+      "clientLabel": "Mandant",
+      "reasoningLabel": "Buchungsbegründung",
+      "reasoning": "<highlight>Bewirtungskosten</highlight> — Restaurant-Rechnung erkannt, Teilnehmerliste im Beleg vorhanden. Betrag 142,50 € auf Konto 4650 gebucht. Vorsteuer 19% = 22,77 € separat erfasst.",
+      "confidenceLabel": "Konfidenz-Score",
+      "confidenceRule": "≥ 90% → automatisch gebucht · < 90% → zur manuellen Prüfung",
+      "auditLabel": "Audit Trail",
+      "audit": [
+        {
+          "time": "14.02.2025, 08:47",
+          "event": "Beleg empfangen via WhatsApp",
+          "actor": "Weber GmbH"
+        },
+        {
+          "time": "14.02.2025, 08:47",
+          "event": "OCR & Klassifikation abgeschlossen",
+          "actor": "Agent"
+        },
+        {
+          "time": "14.02.2025, 08:47",
+          "event": "Buchung erstellt (Konfidenz: 94%)",
+          "actor": "Agent"
+        },
+        {
+          "time": "14.02.2025, 09:12",
+          "event": "Buchung automatisch bestätigt",
+          "actor": "System"
+        }
+      ]
+    }
+  },
+  "security": {
+    "title": "Ihre Daten. In Deutschland. Geschützt.",
+    "items": [
+      "Deutsche Rechenzentren",
+      "DSGVO-konform",
+      "Verschlüsselte Kommunikation",
+      "GoBD-konform",
+      "Keine US-Cloud"
+    ]
+  },
+  "comparison": {
+    "title": "Klassische Software vs. FinRobotics Agent",
+    "headers": {
+      "feature": "Feature",
+      "classic": "Klassische Software",
+      "finrobotics": "FinRobotics"
+    },
+    "rows": [
+      "Proaktive Mandantenkommunikation",
+      "24/7 Erreichbarkeit",
+      "WhatsApp & E-Mail Integration",
+      "Mandantenindividuelle Agenten",
+      "Setup-Zeit",
+      "Lernfähig pro Mandant",
+      "DATEV-kompatibel"
+    ],
+    "values": {
+      "hoursDays": "Stunden–Tage",
+      "threeMinutes": "3 Minuten",
+      "partial": "Teilweise"
+    }
+  },
+  "cta": {
+    "title": "Demo für Ihre Kanzlei vereinbaren",
+    "text": "In einem persönlichen Gespräch zeigen wir Ihnen, wie FinRobotics in Ihre Kanzlei passt und welche Mandate zuerst profitieren."
+  }
+}

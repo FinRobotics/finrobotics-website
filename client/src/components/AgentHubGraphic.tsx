@@ -1,5 +1,6 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
+import { useTranslation } from "react-i18next";
 import {
   Bot,
   MessageSquare,
@@ -20,19 +21,20 @@ interface HubNode {
   sublabel: string;
 }
 
-const NODES: HubNode[] = [
-  { icon: MessageSquare, emoji: "📱", label: "WhatsApp & Email", sublabel: "Mandanten-Kommunikation" },
-  { icon: Landmark,      emoji: "🏦", label: "Banking",          sublabel: "Kontostände & Transaktionen" },
-  { icon: ScanLine,      emoji: "📄", label: "Belege & OCR",     sublabel: "Rechnungen scannen" },
-  { icon: BarChart3,     emoji: "📊", label: "DATEV Export",     sublabel: "Buchungssätze" },
-  { icon: Brain,         emoji: "🧠", label: "KI-Modelle",       sublabel: "GPT · Claude · Gemini" },
-  { icon: CalendarClock, emoji: "📅", label: "Fristen",          sublabel: "Proaktive Erinnerungen" },
-  { icon: UserCircle,    emoji: "👤", label: "Mandant",          sublabel: "Self-Service" },
-  { icon: Building2,     emoji: "🏢", label: "Kanzlei",          sublabel: "Dashboard & Kontrolle" },
+// Icons in display order; labels come from the "hub.nodes" translations (same order).
+const NODE_ICONS: { icon: React.ElementType; emoji: string }[] = [
+  { icon: MessageSquare, emoji: "📱" },
+  { icon: Landmark,      emoji: "🏦" },
+  { icon: ScanLine,      emoji: "📄" },
+  { icon: BarChart3,     emoji: "📊" },
+  { icon: Brain,         emoji: "🧠" },
+  { icon: CalendarClock, emoji: "📅" },
+  { icon: UserCircle,    emoji: "👤" },
+  { icon: Building2,     emoji: "🏢" },
 ];
 
 // ─── Geometry helpers ───────────────────────────────────────────────
-const NODE_COUNT = NODES.length;
+const NODE_COUNT = NODE_ICONS.length;
 const HUB_RADIUS_DESKTOP = 250;
 const HUB_RADIUS_MOBILE = 140;
 const SVG_SIZE_DESKTOP = 720;
@@ -42,7 +44,7 @@ const CENTER = { x: 0.5, y: 0.5 }; // relative center
 function getNodePositions(radius: number, svgSize: number) {
   const cx = svgSize / 2;
   const cy = svgSize / 2;
-  return NODES.map((_, i) => {
+  return NODE_ICONS.map((_, i) => {
     const angle = (2 * Math.PI * i) / NODE_COUNT - Math.PI / 2; // start from top
     return {
       x: cx + radius * Math.cos(angle),
@@ -120,6 +122,7 @@ function ConnectionLine({
 
 // ─── Central hub ────────────────────────────────────────────────────
 function CentralHub({ cx, cy, inView }: { cx: number; cy: number; inView: boolean }) {
+  const { t } = useTranslation();
   const hubRadius = 80;
   return (
     <g>
@@ -154,7 +157,7 @@ function CentralHub({ cx, cy, inView }: { cx: number; cy: number; inView: boolea
         FinRobotics
       </text>
       <text x={cx} y={cy + 40} textAnchor="middle" fill="white" fontSize={14} fontWeight={600} fontFamily="system-ui, sans-serif">
-        Agent
+        {t("hub.center")}
       </text>
     </g>
   );
@@ -244,6 +247,9 @@ function MobileCard({
 export default function AgentHubGraphic() {
   const containerRef = useRef<HTMLDivElement>(null);
   const inView = useInView(containerRef, { once: true, margin: "-80px" });
+  const { t } = useTranslation();
+  const labels = t("hub.nodes", { returnObjects: true }) as unknown as { label: string; sublabel: string }[];
+  const NODES: HubNode[] = NODE_ICONS.map((n, i) => ({ ...n, ...labels[i] }));
 
   const desktopPositions = getNodePositions(HUB_RADIUS_DESKTOP, SVG_SIZE_DESKTOP);
   const cx = SVG_SIZE_DESKTOP / 2;
@@ -387,7 +393,7 @@ export default function AgentHubGraphic() {
             x={SVG_SIZE_MOBILE / 2} y={SVG_SIZE_MOBILE / 2 + 42}
             textAnchor="middle" fill="white" fontSize={16} fontWeight={600} fontFamily="system-ui, sans-serif"
           >
-            Agent
+            {t("hub.center")}
           </text>
         </svg>
 

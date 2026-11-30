@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "title": "FinRobotics – Digital employees for the tax advisory firm of the future",
+    "description": "One AI agent per client — your digital employee that communicates on its own, requests receipts and books them. Via WhatsApp or email. On behalf of your firm.",
+    "ogTitle": "FinRobotics – Digital employees for the tax advisory firm of the future",
+    "ogDescription": "One AI agent per client — your digital employee that communicates on its own, requests receipts and books them. Via WhatsApp or email. On behalf of your firm.",
+    "twitterTitle": "FinRobotics – Digital employees for the tax advisory firm of the future",
+    "twitterDescription": "One AI agent per client — your digital employee that communicates on its own, requests receipts and books them. Via WhatsApp or email. On behalf of your firm."
+  },
+  "language": {
+    "switcherLabel": "Choose language",
+    "names": {
+      "de": "Deutsch",
+      "en": "English",
+      "it": "Italiano"
+    }
+  },
+  "nav": {
+    "forBusinesses": "For businesses",
+    "aboutUs": "About us",
+    "contact": "Contact",
+    "toggleMenu": "Open/close menu"
+  },
+  "common": {
+    "badges": {
+      "datev": "DATEV-compatible",
+      "gdpr": "GDPR-compliant"
+    },
+    "cta": {
+      "book": "Book an intro call",
+      "contact": "Get in touch"
+    }
+  },
+  "footer": {
+    "tagline": "AI agents for tax firms and their clients.",
+    "navigation": "Navigation",
+    "legal": "Legal",
+    "imprint": "Legal notice",
+    "privacy": "Privacy policy",
+    "terms": "Terms and conditions",
+    "copyright": "© {{year}} FinRobotics GmbH. Spin-off of the Free University of Bozen-Bolzano.",
+    "status": "All systems operational"
+  },
+  "home": {
+    "problem": {
+      "title": "Bookkeeping is a pain. We know.",
+      "without": {
+        "label": "Without FinRobotics",
+        "heading": "Hours spent chasing receipts",
+        "items": [
+          "Missing receipts? Ask manually, wait, remind again",
+          "Unsure about bookings — right category? Right tax rate?",
+          "Information scattered across email, WhatsApp and paper",
+          "Month-end: a frantic receipt marathon instead of a calm close"
+        ]
+      },
+      "with": {
+        "label": "With FinRobotics",
+        "heading": "Your digital employee does the groundwork",
+        "items": [
+          "Your agent proactively requests missing receipts — via WhatsApp or email",
+          "Automatic categorisation and booking according to the German SKR03/04 charts of accounts",
+          "Everything in one place: receipts, bookings, communication",
+          "DATEV export in one click — your tax advisor gets everything ready to use"
+        ]
+      }
+    },
+    "founders": {
+      "title": "The people behind FinRobotics",
+      "text": "FinRobotics was founded by Prof. Dr. Paul Pronobis and business informatics graduate Tobias Lämmle, who bring decades of experience in auditing, industry and AI research. As a spin-off of the Free University of Bozen-Bolzano, we combine academic precision with practical technology.",
+      "quote": "“Built by professors who teach accounting. Not by developers who google it.”",
+      "imageAlt": "Prof. Dr. Paul Pronobis and Tobias Lämmle – founders of FinRobotics"
+    },
+    "features": {
+      "title": "Everything at a glance",
+      "subtitle": "The key features that automate your bookkeeping.",
+      "items": [
+        {
+          "title": "Automatic receipt capture",
+          "text": "Take a photo of a receipt or forward invoices by email. Your agent recognises the amount, date and category automatically."
+        },
+        {
+          "title": "Bank integration",
+          "text": "Connect your business account. Transactions are matched and categorised automatically."
+        },
+        {
+          "title": "Learns your patterns",
+          "text": "Your digital employee learns your booking patterns and gets more accurate with every transaction."
+        },
+        {
+          "title": "Full overview — anytime",
+          "text": "Profit, liquidity, VAT prepayments – always up to date, always in view."
+        },
+        {
+          "title": "Ask your agent",
+          "text": "Ask questions like 'How much revenue did I make in Q3?' — and get answers instantly."
+        },
+        {
+          "title": "Ready for your tax firm",
+          "text": "Receipts and booking suggestions go straight into DATEV. Your firm takes it from there – no follow-up questions, no extra effort."
+        }
+      ]
+    },
+    "deliverables": {
+      "legalNote": "Bookkeeping assistance under § 6 No. 4 of the German Tax Advisory Act (StBerG)"
+    },
+    "beta": {
+      "benefits": [
+        {
+          "title": "Direct line to the founders",
+          "desc": "Personal support from Paul and Tobi via WhatsApp"
+        },
+        {
+          "title": "Your agent, your feedback",
+          "desc": "You directly shape how your digital employee works"
+        },
+        {
+          "title": "Your feedback shapes the product",
+          "desc": "You directly influence which features come next"
+        }
+      ],
+      "banner": {
+        "badge": "Closed beta"
+      }
+    },
+    "taxAdvisorTeaser": {
+      "title": "More clients, less effort",
+      "text": "Your clients use FinRobotics for the groundwork. You receive perfectly prepared DATEV exports. Win-win."
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Does FinRobotics replace my tax advisor?",
+          "a": "No. FinRobotics prepares your bookkeeping so that your tax advisor has much less work. You save time and money on tax advice – but for the annual accounts and tax return we still recommend a tax advisor."
+        },
+        {
+          "q": "How secure is my financial data?",
+          "a": "Very secure. All data is hosted in Europe in compliance with the GDPR and transmitted encrypted. We have no access to your bank account – the bank integration runs through certified interfaces with read-only access."
+        },
+        {
+          "q": "What happens to my data if I cancel?",
+          "a": "Your data belongs to you. When you cancel, you can export everything (DATEV, CSV). After a transition period, your data is deleted completely."
+        },
+        {
+          "q": "How is FinRobotics different from accounting software like sevDesk or lexoffice?",
+          "a": "With traditional accounting software, you do the work yourself — you categorise, you book, you export. With FinRobotics you have a digital employee who does this work for you. You upload receipts, your agent takes care of the rest."
+        }
+      ]
+    },
+    "businessCta": {
+      "title": "Your tax firm doesn't use FinRobotics yet?",
+      "text": "Ask your tax advisor about FinRobotics – or write to us if you have any questions."
+    }
+  },
+  "chatbot": {
+    "name": "FinRobotics Assistant",
+    "online": "Online",
+    "welcome": "👋 Hi! I'm the FinRobotics assistant. I'll help you understand your bookkeeping – and automate it.\n\nWhat would you like to know more about?",
+    "placeholder": "Ask me anything about FinRobotics…",
+    "send": "Send",
+    "whatsappLink": "Message us on WhatsApp 💬",
+    "errorTimeout": "Sorry, I can't be reached right now. Message us on WhatsApp (https://wa.me/491721084289) for immediate help! 💬",
+    "errorGeneric": "Sorry, something went wrong. Message us on WhatsApp (https://wa.me/491721084289) for immediate help! 💬",
+    "limitReached": "You've reached the message limit for this session. Message us on WhatsApp (https://wa.me/491721084289) or by email (paul.pronobis@finrobotics.de) with any further questions! 💬",
+    "quickReplies": [
+      {
+        "q": "How does the AI agent work?",
+        "a": "Your digital employee captures receipts automatically, creates booking suggestions and communicates with you proactively — via WhatsApp or email. You upload receipts or forward invoices, your agent does the rest. 🤖"
+      },
+      {
+        "q": "How does receipt capture work?",
+        "a": "Take a photo of a receipt or forward invoices by email. Your agent automatically recognises the amount, date, category and VAT. The data goes straight into your bookkeeping — no more typing. ✨"
+      },
+      {
+        "q": "Is FinRobotics DATEV-compatible?",
+        "a": "Yes! FinRobotics creates finished booking suggestions that land directly in DATEV Unternehmen Online. Your tax advisor can take over the data seamlessly – with no extra effort. 🔗"
+      },
+      {
+        "q": "Do I still need a tax advisor?",
+        "a": "FinRobotics doesn't replace a tax advisor. Your digital employee does the groundwork — capturing and categorising receipts, preparing the DATEV export. Your tax advisor gets everything ready to use and has far less routine work. 🤝"
+      },
+      {
+        "q": "How secure is my data?",
+        "a": "Your data is hosted on German servers in compliance with the GDPR and transmitted encrypted. We take data protection very seriously — after all, this is sensitive financial data. 🔒"
+      }
+    ]
+  },
+  "hub": {
+    "center": "Agent",
+    "nodes": [
+      {
+        "label": "WhatsApp & Email",
+        "sublabel": "Client communication"
+      },
+      {
+        "label": "Banking",
+        "sublabel": "Balances & transactions"
+      },
+      {
+        "label": "Receipts & OCR",
+        "sublabel": "Invoice scanning"
+      },
+      {
+        "label": "DATEV Export",
+        "sublabel": "Booking entries"
+      },
+      {
+        "label": "AI models",
+        "sublabel": "GPT · Claude · Gemini"
+      },
+      {
+        "label": "Deadlines",
+        "sublabel": "Proactive reminders"
+      },
+      {
+        "label": "Client",
+        "sublabel": "Self-service"
+      },
+      {
+        "label": "Firm",
+        "sublabel": "Dashboard & control"
+      }
+    ]
+  },
+  "legal": {
+    "translationNotice": "This is a translation for your convenience. Only the German version is legally binding.",
+    "germanVersion": "View the German version"
+  }
+}

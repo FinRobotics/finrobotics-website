@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "title": "Ci contatti",
+    "subtitle": "Ha domande su FinRobotics? Desidera una demo? Saremo lieti di sentirLa."
+  },
+  "mail": {
+    "defaultSubject": "Richiesta di contatto tramite finrobotics.de",
+    "name": "Nome",
+    "email": "E-mail",
+    "company": "Azienda"
+  },
+  "toast": "Programma di posta aperto! In alternativa ci scriva direttamente a paul.pronobis@finrobotics.de",
+  "success": {
+    "title": "Il Suo programma di posta è stato aperto!",
+    "text": "Invii l'e-mail precompilata. Se il Suo programma di posta non si è aperto, ci scriva direttamente a <link>paul.pronobis@finrobotics.de</link>",
+    "again": "Invia un altro messaggio"
+  },
+  "form": {
+    "firstName": "Nome",
+    "firstNamePlaceholder": "Mario",
+    "lastName": "Cognome",
+    "lastNamePlaceholder": "Rossi",
+    "email": "E-mail",
+    "emailPlaceholder": "mario@esempio.it",
+    "company": "Azienda (facoltativo)",
+    "companyPlaceholder": "La Sua azienda",
+    "subject": "Oggetto",
+    "subjectPlaceholder": "Di cosa si tratta?",
+    "message": "Messaggio",
+    "messagePlaceholder": "Il Suo messaggio per noi...",
+    "sending": "Invio in corso...",
+    "submit": "Invia messaggio"
+  },
+  "info": {
+    "title": "Informazioni di contatto",
+    "text": "Siamo qui per aiutarLa. Ci contatti tramite il modulo o direttamente via e-mail.",
+    "items": [
+      {
+        "title": "E-mail",
+        "value": "paul.pronobis@finrobotics.de"
+      },
+      {
+        "title": "Indirizzo",
+        "value": "Libera Università di Bolzano, Alto Adige, Italia"
+      },
+      {
+        "title": "Tempi di risposta",
+        "value": "Entro 24 ore"
+      }
+    ]
+  },
+  "demo": {
+    "title": "Demo gratuita",
+    "text": "In un colloquio personale Le mostriamo come FinRobotics si inserisce nel Suo studio e quali clienti ne trarranno beneficio per primi."
+  }
+}

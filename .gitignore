@@ -34,3 +34,9 @@ pnpm-debug.log*
 # TypeScript
 *.tsbuildinfo
 .vercel
+
+# Local snapshots
+*.zip
+
+# Local documents
+*.pdf
