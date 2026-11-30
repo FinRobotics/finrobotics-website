@@ -1,5 +1,22 @@
 # Changelog
 
+## [Unreleased] — 2026-11-29
+
+### Mehrsprachigkeit (DE / EN / IT)
+
+- Alle Seiten auf Deutsch (`/…`), Englisch (`/en/…`) und Italienisch (`/it/…`), Sprachumschalter DE · EN · IT im Header
+- Texte in `client/src/locales/` (react-i18next); Rechtstexte als eigene Fassungen je Sprache mit Hinweis „nur die deutsche Fassung ist verbindlich"
+- Build erzeugt fertige HTML-Dateien je Seite und Sprache (`scripts/prerender.mjs`) mit canonical, hreflang, übersetzten Titeln/Open-Graph-Tags und `sitemap.xml`
+- Chatbot antwortet in der Sprache der Seite
+
+### Aufräumen
+
+- 43 ungenutzte UI-Komponenten, ungenutzte Seiten (Funktionen, Preise), Map/ManusDialog und ~40 ungenutzte Pakete entfernt
+- Manus-Reste entfernt: Vite-Plugins, Debug-Collector, wouter-Patch, Analytics-Platzhalter, ThemeProvider
+- Logo, WhatsApp-Icon und Kontaktdaten zentral (`components/icons.tsx`, `lib/contact.ts`)
+- Nur noch ein Backend: Vercel-Funktion `api/chat.ts` (Express-Server entfernt); `pnpm dev` bedient `/api/chat` lokal mit derselben Funktion
+- Vorheriger Stand gesichert in `finrobotics-de-en-it.zip`
+
 ## [Unreleased] — 2026-02-19
 
 Alle Änderungen basierend auf dem Website-Review vom Juli 2026.

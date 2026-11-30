@@ -1,0 +1,214 @@
+{
+  "hero": {
+    "badge": "For tax advisors & firms",
+    "title": "Digital employees for the tax advisory firm of the future",
+    "subtitle": "One AI agent per client — your digital employee that communicates on its own, requests receipts and books them. Via WhatsApp or email. On behalf of your firm.",
+    "badges": {
+      "gobd": "GoBD-compliant",
+      "servers": "Servers in Germany"
+    },
+    "dashboard": {
+      "title": "Müller Tax Firm Dashboard",
+      "subtitle": "Communication & follow-up",
+      "live": "Live",
+      "entries": [
+        {
+          "channel": "WhatsApp active",
+          "status": "last message: 2h ago"
+        },
+        {
+          "channel": "Email active",
+          "status": "last message: 37m ago"
+        },
+        {
+          "channel": "WhatsApp active",
+          "status": "awaiting reply for 1d"
+        }
+      ]
+    }
+  },
+  "pain": {
+    "title": "80% of client enquiries are routine",
+    "subtitle": "Your team spends hours on communication instead of tax advice.",
+    "items": [
+      {
+        "title": "Chasing missing receipts",
+        "description": "Receipts go missing all the time — and your team has to remind every client manually."
+      },
+      {
+        "title": "Answering status questions",
+        "description": "\"Where are we with my bookkeeping?\" is one of the most frequent enquiries a firm receives."
+      },
+      {
+        "title": "Sending deadline reminders",
+        "description": "Keeping track of deadlines and sending reminders costs valuable time every day."
+      }
+    ]
+  },
+  "communication": {
+    "title": "Your agent communicates. On behalf of your firm.",
+    "onBehalf": "FinRobotics on behalf of Müller Tax Firm",
+    "whatsapp": {
+      "lastSeen": "last seen just now",
+      "request": "Good morning Mr Weber, we're still missing the business meal receipt from 14 Feb. Could you quickly take a photo of it?",
+      "attachment": "📸 Meal_receipt_Restaurant_Loewen.jpg",
+      "confirmation": "Perfect — €142.50 Restaurant Löwen, booked as business entertainment expenses. ✅"
+    },
+    "email": {
+      "fromLabel": "From",
+      "subjectLabel": "Subject",
+      "subject": "Missing business meal receipt from 14 Feb",
+      "greeting": "Good morning Mr Weber,",
+      "body1": "to complete your bookkeeping, we still need the business meal receipt from 14 Feb.",
+      "body2": "Simply reply to this email with a photo of the receipt. We'll capture it automatically and assign it straight away.",
+      "closing": "Many thanks and kind regards"
+    },
+    "channelNote": "WhatsApp or email — your clients choose their preferred channel."
+  },
+  "onboarding": {
+    "title": "Live in 3 steps",
+    "steps": [
+      {
+        "title": "Add a client",
+        "description": "Select the legal form, chart of accounts and VAT filing frequency — everything else is already set up.",
+        "details": [
+          "Legal form",
+          "Chart of accounts",
+          "VAT filing frequency"
+        ]
+      },
+      {
+        "title": "Choose a communication channel",
+        "description": "Set up WhatsApp or email — depending on how your client prefers to communicate.",
+        "details": [
+          "Connect WhatsApp",
+          "Activate email",
+          "Your firm's branding"
+        ]
+      },
+      {
+        "title": "The agent works proactively",
+        "description": "The agent communicates automatically, requests missing receipts and keeps clients on track.",
+        "details": [
+          "Request missing receipts",
+          "Send deadline reminders",
+          "Send status updates"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "title": "What makes the FinRobotics agent special",
+    "items": [
+      {
+        "title": "Proactive",
+        "description": "Reaches out to clients on its own — no more manual follow-up."
+      },
+      {
+        "title": "Interactive",
+        "description": "Clients reply directly via WhatsApp or email and get an immediate response."
+      },
+      {
+        "title": "Learns",
+        "description": "Recognises patterns for each client and improves its booking suggestions with every interaction."
+      },
+      {
+        "title": "Isolated",
+        "description": "Every client has their own agent — no mixing of data between clients."
+      }
+    ]
+  },
+  "transparency": {
+    "title": "Full transparency. Every booking traceable.",
+    "subtitle": "The most common question: \"Can I trust the AI?\" — Our answer: you don't have to trust it. You can check it.",
+    "items": [
+      {
+        "title": "Booking rationale",
+        "description": "Every booking comes with a clear rationale. The agent explains why it booked the way it did — traceable and verifiable.",
+        "example": "\"Entertainment expenses, because restaurant + list of attendees detected\""
+      },
+      {
+        "title": "Confidence score",
+        "description": "Every booking has a confidence score. At 90% or above it is booked automatically; below that it is flagged for review. You can always see how certain the AI is.",
+        "example": "Confidence: 94% → booked automatically"
+      },
+      {
+        "title": "Audit trail",
+        "description": "Complete documentation: who booked or approved what, and when. Compliant with GoBD (the German rules for proper digital bookkeeping) and audit-proof.",
+        "example": "Agent → booked on 14 Feb at 09:12"
+      }
+    ],
+    "mockup": {
+      "title": "Booking details",
+      "status": "Booked automatically",
+      "receiptLabel": "Receipt",
+      "receipt": "Restaurant Löwen, €142.50",
+      "accountLabel": "Account",
+      "account": "4650 · Entertainment expenses",
+      "clientLabel": "Client",
+      "reasoningLabel": "Booking rationale",
+      "reasoning": "<highlight>Entertainment expenses</highlight> — restaurant invoice detected, list of attendees included on the receipt. Amount of €142.50 booked to account 4650. Input VAT of 19% = €22.77 recorded separately.",
+      "confidenceLabel": "Confidence score",
+      "confidenceRule": "≥ 90% → booked automatically · < 90% → manual review",
+      "auditLabel": "Audit trail",
+      "audit": [
+        {
+          "time": "14/02/2025, 08:47",
+          "event": "Receipt received via WhatsApp",
+          "actor": "Weber GmbH"
+        },
+        {
+          "time": "14/02/2025, 08:47",
+          "event": "OCR & classification completed",
+          "actor": "Agent"
+        },
+        {
+          "time": "14/02/2025, 08:47",
+          "event": "Booking created (confidence: 94%)",
+          "actor": "Agent"
+        },
+        {
+          "time": "14/02/2025, 09:12",
+          "event": "Booking confirmed automatically",
+          "actor": "System"
+        }
+      ]
+    }
+  },
+  "security": {
+    "title": "Your data. In Germany. Protected.",
+    "items": [
+      "German data centres",
+      "GDPR-compliant",
+      "Encrypted communication",
+      "GoBD-compliant",
+      "No US cloud"
+    ]
+  },
+  "comparison": {
+    "title": "Traditional software vs. the FinRobotics agent",
+    "headers": {
+      "feature": "Feature",
+      "classic": "Traditional software",
+      "finrobotics": "FinRobotics"
+    },
+    "rows": [
+      "Proactive client communication",
+      "Available 24/7",
+      "WhatsApp & email integration",
+      "Individual agent for each client",
+      "Setup time",
+      "Learns for each client",
+      "DATEV-compatible"
+    ],
+    "values": {
+      "hoursDays": "Hours to days",
+      "threeMinutes": "3 minutes",
+      "partial": "Partially"
+    }
+  },
+  "cta": {
+    "title": "Arrange a demo for your firm",
+    "text": "In a personal conversation, we'll show you how FinRobotics fits into your firm and which clients will benefit first."
+  }
+}

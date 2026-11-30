@@ -1,0 +1,56 @@
+{
+  "hero": {
+    "title": "Contact us",
+    "subtitle": "Got questions about FinRobotics? Would you like a demo? We look forward to hearing from you."
+  },
+  "mail": {
+    "defaultSubject": "Contact request via finrobotics.de",
+    "name": "Name",
+    "email": "Email",
+    "company": "Company"
+  },
+  "toast": "Email client opened! Alternatively, write to us directly at paul.pronobis@finrobotics.de",
+  "success": {
+    "title": "Your email client has been opened!",
+    "text": "Please send the pre-filled email. If your email client didn't open, write to us directly at <link>paul.pronobis@finrobotics.de</link>",
+    "again": "Send another message"
+  },
+  "form": {
+    "firstName": "First name",
+    "firstNamePlaceholder": "John",
+    "lastName": "Last name",
+    "lastNamePlaceholder": "Smith",
+    "email": "Email",
+    "emailPlaceholder": "john@example.com",
+    "company": "Company (optional)",
+    "companyPlaceholder": "Your company",
+    "subject": "Subject",
+    "subjectPlaceholder": "What's it about?",
+    "message": "Message",
+    "messagePlaceholder": "Your message to us...",
+    "sending": "Sending...",
+    "submit": "Send message"
+  },
+  "info": {
+    "title": "Contact information",
+    "text": "We're here to help. Get in touch via the form or directly by email.",
+    "items": [
+      {
+        "title": "Email",
+        "value": "paul.pronobis@finrobotics.de"
+      },
+      {
+        "title": "Address",
+        "value": "Free University of Bozen-Bolzano, South Tyrol, Italy"
+      },
+      {
+        "title": "Response time",
+        "value": "Within 24 hours"
+      }
+    ]
+  },
+  "demo": {
+    "title": "Free demo",
+    "text": "In a personal conversation, we'll show you how FinRobotics fits into your firm and which clients will benefit first."
+  }
+}

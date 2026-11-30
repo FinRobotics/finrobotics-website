@@ -1,21 +1,25 @@
 import { Link } from "wouter";
 import { Linkedin } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { LogoMark } from "@/components/icons";
+import { scrollToHash } from "@/lib/scrollToHash";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
+  const { t } = useTranslation();
 
   const footerLinks = {
     produkt: [
-      { href: "/fuer-steuerberater", label: "Für Steuerberater" },
+      { href: "/#fuer-unternehmen", label: t("nav.forBusinesses") },
     ],
     unternehmen: [
-      { href: "/ueber-uns", label: "Über uns" },
-      { href: "/kontakt", label: "Kontakt" },
+      { href: "/ueber-uns", label: t("nav.aboutUs") },
+      { href: "/kontakt", label: t("nav.contact") },
     ],
     rechtliches: [
-      { href: "/impressum", label: "Impressum" },
-      { href: "/datenschutz", label: "Datenschutz" },
-      { href: "/agb", label: "AGB" },
+      { href: "/impressum", label: t("footer.imprint") },
+      { href: "/datenschutz", label: t("footer.privacy") },
+      { href: "/agb", label: t("footer.terms") },
     ],
   };
 
@@ -26,20 +30,11 @@ export default function Footer() {
           {/* Logo & Description */}
           <div className="col-span-2 md:col-span-1">
             <Link href="/" className="flex items-center gap-2 mb-4">
-              <svg className="h-8 w-8" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                  <linearGradient id="logoGradFooter" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
-                    <stop offset="0%" stopColor="#1E3A5F"/>
-                    <stop offset="100%" stopColor="#0D9488"/>
-                  </linearGradient>
-                </defs>
-                <rect width="32" height="32" rx="7" fill="url(#logoGradFooter)"/>
-                <path d="M9 8h14v3H12.5v4h8v3h-8v6H9V8z" fill="white"/>
-              </svg>
+              <LogoMark />
               <span className="text-lg font-semibold text-foreground">FinRobotics</span>
             </Link>
             <p className="text-sm text-muted-foreground mb-4">
-              KI-native Buchhaltung für Selbstständige und Unternehmer in Deutschland.
+              {t("footer.tagline")}
             </p>
             <div className="flex gap-3">
               <a
@@ -56,12 +51,13 @@ export default function Footer() {
 
           {/* Navigation */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Navigation</h4>
+            <h4 className="font-semibold text-foreground mb-4">{t("footer.navigation")}</h4>
             <ul className="space-y-3">
               {[...footerLinks.produkt, ...footerLinks.unternehmen].map((link) => (
                 <li key={link.href + link.label}>
                   <Link
                     href={link.href}
+                    onClick={() => scrollToHash(link.href)}
                     className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                   >
                     {link.label}
@@ -73,12 +69,13 @@ export default function Footer() {
 
           {/* Rechtliches */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">Rechtliches</h4>
+            <h4 className="font-semibold text-foreground mb-4">{t("footer.legal")}</h4>
             <ul className="space-y-3">
               {footerLinks.rechtliches.map((link) => (
                 <li key={link.href}>
                   <Link
                     href={link.href}
+                    onClick={() => scrollToHash(link.href)}
                     className="text-sm text-muted-foreground hover:text-foreground transition-colors"
                   >
                     {link.label}
@@ -92,12 +89,12 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            © {currentYear} FinRobotics GmbH. Spin-off der Freien Universität Bozen.
+            {t("footer.copyright", { year: currentYear })}
           </p>
           <div className="flex items-center gap-4 text-sm text-muted-foreground">
             <span className="flex items-center gap-1">
               <span className="inline-block w-2 h-2 rounded-full bg-green-500"></span>
-              Alle Systeme operativ
+              {t("footer.status")}
             </span>
           </div>
         </div>

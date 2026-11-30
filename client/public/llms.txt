@@ -32,5 +32,6 @@ FinRobotics ist ein B2B-SaaS für Steuerberatungskanzleien in Deutschland, Öste
 ## Links
 
 - Website: https://finrobotics.de
-- Für Steuerberater: https://finrobotics.de/fuer-steuerberater
+- English: https://finrobotics.de/en/
+- Italiano: https://finrobotics.de/it/
 - Kontakt: https://finrobotics.de/kontakt

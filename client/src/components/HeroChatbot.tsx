@@ -1,9 +1,10 @@
 import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Send, Bot } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 // ─── Linkify helper: turns URLs and emails into clickable links ───
-function renderLinkedText(text: string): React.ReactNode[] {
+function renderLinkedText(text: string, whatsappLabel: string): React.ReactNode[] {
   const urlRegex = /(https?:\/\/[^\s,)]+)|([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g;
   const parts: React.ReactNode[] = [];
   let lastIndex = 0;
@@ -17,7 +18,7 @@ function renderLinkedText(text: string): React.ReactNode[] {
     const email = match[2];
     if (url) {
       // Make wa.me links show as "WhatsApp" label
-      const label = url.includes("wa.me") ? "WhatsApp schreiben 💬" : url.replace(/^https?:\/\//, "");
+      const label = url.includes("wa.me") ? whatsappLabel : url.replace(/^https?:\/\//, "");
       parts.push(
         <a key={match.index} href={url} target="_blank" rel="noopener noreferrer"
           className="text-secondary underline underline-offset-2 hover:text-secondary/80 break-all">
@@ -52,21 +53,6 @@ interface HistoryMessage {
   content: string;
 }
 
-const SCRIPTED_RESPONSES: Record<string, string> = {
-  "Wie funktioniert der KI-Agent?":
-    "Dein digitaler Mitarbeiter erfasst Belege automatisch, erstellt Buchungsvorschläge und kommuniziert proaktiv mit dir — per WhatsApp oder E-Mail. Du lädst Belege hoch oder leitest Rechnungen weiter, den Rest erledigt dein Agent. 🤖",
-  "Wie funktioniert die Belegerfassung?":
-    "Fotografiere Belege oder leite Rechnungen per E-Mail weiter. Dein Agent erkennt automatisch Betrag, Datum, Kategorie und Umsatzsteuer. Die Daten landen direkt in deiner Buchhaltung — kein Abtippen mehr. ✨",
-  "Ist FinRobotics DATEV-kompatibel?":
-    "Ja! FinRobotics erstellt fertige Buchungsvorschläge, die direkt in DATEV Unternehmen Online landen. Dein Steuerberater kann die Daten nahtlos übernehmen – ohne Mehraufwand. 🔗",
-  "Brauche ich noch einen Steuerberater?":
-    "FinRobotics ersetzt keinen Steuerberater. Dein digitaler Mitarbeiter übernimmt die Vorarbeit — Belege erfassen, kategorisieren, DATEV-Export vorbereiten. Dein Steuerberater bekommt alles fertig aufbereitet und hat deutlich weniger Routinearbeit. 🤝",
-  "Wie sicher sind meine Daten?":
-    "Deine Daten werden DSGVO-konform auf deutschen Servern gehostet und verschlüsselt übertragen. Wir nehmen Datenschutz sehr ernst — schließlich geht es um sensible Finanzdaten. 🔒",
-};
-
-const QUICK_REPLIES = Object.keys(SCRIPTED_RESPONSES);
-
 const MAX_MESSAGES_PER_SESSION = 20;
 const API_TIMEOUT_MS = 15_000;
 
@@ -76,6 +62,10 @@ function nextId() {
 }
 
 export default function HeroChatbot() {
+  const { t, i18n } = useTranslation();
+  // Suggested questions with their scripted answers, in the current language.
+  const quickReplies = t("chatbot.quickReplies", { returnObjects: true }) as unknown as { q: string; a: string }[];
+  const QUICK_REPLIES = quickReplies.map((r) => r.q);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [history, setHistory] = useState<HistoryMessage[]>([]);
   const [isTyping, setIsTyping] = useState(false);
@@ -124,7 +114,7 @@ export default function HeroChatbot() {
         const response = await fetch("/api/chat", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ message: userMessage, history }),
+          body: JSON.stringify({ message: userMessage, history, lang: i18n.language }),
           signal: controller.signal,
         });
 
@@ -140,12 +130,12 @@ export default function HeroChatbot() {
       } catch (error: any) {
         clearTimeout(timeout);
         if (error.name === "AbortError") {
-          return "Entschuldigung, ich bin gerade nicht erreichbar. Schreib uns per WhatsApp (https://wa.me/491721084289) für sofortige Hilfe! 💬";
+          return t("chatbot.errorTimeout");
         }
-        return "Entschuldigung, da ist etwas schiefgelaufen. Schreib uns per WhatsApp (https://wa.me/491721084289) für sofortige Hilfe! 💬";
+        return t("chatbot.errorGeneric");
       }
     },
-    [history]
+    [history, i18n.language, t]
   );
 
   // Handle scripted quick reply buttons
@@ -166,7 +156,7 @@ export default function HeroChatbot() {
     setIsTyping(false);
 
     // Add bot response (scripted)
-    const answer = SCRIPTED_RESPONSES[question] ?? "";
+    const answer = quickReplies.find((r) => r.q === question)?.a ?? "";
     setMessages((prev) => [
       ...prev,
       { id: nextId(), type: "bot", text: answer },
@@ -192,7 +182,7 @@ export default function HeroChatbot() {
         {
           id: nextId(),
           type: "bot",
-          text: "Du hast das Nachrichtenlimit für diese Session erreicht. Schreib uns per WhatsApp (https://wa.me/491721084289) oder E-Mail (paul.pronobis@finrobotics.de) für weitere Fragen! 💬",
+          text: t("chatbot.limitReached"),
         },
       ]);
       setInputValue("");
@@ -255,11 +245,11 @@ export default function HeroChatbot() {
         </div>
         <div className="min-w-0">
           <p className="text-sm font-semibold text-foreground leading-tight truncate">
-            FinRobotics Assistent
+            {t("chatbot.name")}
           </p>
           <p className="text-xs text-muted-foreground leading-tight">
             <span className="inline-block w-1.5 h-1.5 rounded-full bg-green-500 mr-1 align-middle" />
-            Online
+            {t("chatbot.online")}
           </p>
         </div>
       </div>
@@ -283,9 +273,7 @@ export default function HeroChatbot() {
                 <Bot className="h-4 w-4 text-secondary" />
               </div>
               <div className="bg-muted/60 rounded-2xl rounded-bl-md px-3.5 py-2.5 max-w-[85%] text-sm text-foreground leading-relaxed whitespace-pre-line">
-                👋 Hi! Ich bin der FinRobotics Assistent. Ich helfe dir, deine
-                Buchhaltung zu verstehen – und zu automatisieren.
-                {"\n\n"}Worüber möchtest du mehr erfahren?
+                {t("chatbot.welcome")}
               </div>
             </motion.div>
           )}
@@ -344,7 +332,7 @@ export default function HeroChatbot() {
                   <Bot className="h-4 w-4 text-secondary" />
                 </div>
                 <div className="bg-muted/60 rounded-2xl rounded-bl-md px-3.5 py-2.5 max-w-[85%] text-sm text-foreground leading-relaxed whitespace-pre-line">
-                  {renderLinkedText(msg.text)}
+                  {renderLinkedText(msg.text, t("chatbot.whatsappLink"))}
                 </div>
               </motion.div>
             )
@@ -384,7 +372,7 @@ export default function HeroChatbot() {
             onChange={(e) => setInputValue(e.target.value)}
             onKeyDown={handleKeyDown}
 
-            placeholder="Frag mich etwas über FinRobotics…"
+            placeholder={t("chatbot.placeholder")}
             disabled={isTyping}
             className="flex-1 text-sm bg-transparent outline-none text-foreground placeholder:text-muted-foreground disabled:opacity-50"
             maxLength={500}
@@ -392,6 +380,7 @@ export default function HeroChatbot() {
           <button
             onClick={handleSendMessage}
             disabled={isTyping || !inputValue.trim()}
+            aria-label={t("chatbot.send")}
             className="w-8 h-8 rounded-lg bg-secondary/15 flex items-center justify-center flex-shrink-0 hover:bg-secondary/25 transition-colors disabled:opacity-40 disabled:cursor-not-allowed"
           >
             <Send className="h-4 w-4 text-secondary" />

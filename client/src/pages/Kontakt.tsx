@@ -1,3 +1,4 @@
+import { CONTACT } from "@/lib/contact";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -8,6 +9,8 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
 import { toast } from "sonner";
+import { useTranslation, Trans } from "react-i18next";
+import type { ParseKeys } from "i18next";
 import {
   Mail,
   MapPin,
@@ -17,6 +20,8 @@ import {
 } from "lucide-react";
 
 export default function Kontakt() {
+  const { t } = useTranslation();
+  const list = <T,>(key: ParseKeys<"translation", { returnObjects: true }>) => t(key as never, { returnObjects: true }) as unknown as T[];
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
 
@@ -34,44 +39,33 @@ export default function Kontakt() {
     const message = formData.get("message") as string;
 
     // mailto-Fallback: E-Mail-Client öffnen mit vorausgefüllten Daten
-    const mailtoSubject = encodeURIComponent(subject || "Kontaktanfrage über finrobotics.de");
+    const mailtoSubject = encodeURIComponent(subject || t("contact.mail.defaultSubject"));
     const mailtoBody = encodeURIComponent(
-      `Name: ${firstName} ${lastName}\n` +
-      `E-Mail: ${email}\n` +
-      (company ? `Unternehmen: ${company}\n` : "") +
+      `${t("contact.mail.name")}: ${firstName} ${lastName}\n` +
+      `${t("contact.mail.email")}: ${email}\n` +
+      (company ? `${t("contact.mail.company")}: ${company}\n` : "") +
       `\n${message}`
     );
     
-    window.location.href = `mailto:paul.pronobis@finrobotics.de?subject=${mailtoSubject}&body=${mailtoBody}`;
+    window.location.href = `mailto:${CONTACT.email}?subject=${mailtoSubject}&body=${mailtoBody}`;
     
     // Kurz warten, dann Erfolgsmeldung zeigen
     await new Promise(resolve => setTimeout(resolve, 500));
     
     setIsSubmitting(false);
     setIsSubmitted(true);
-    toast.success("E-Mail-Programm geöffnet! Alternativ schreib uns direkt an paul.pronobis@finrobotics.de");
+    toast.success(t("contact.toast"));
   };
 
-  const contactInfo = [
-    {
-      icon: Mail,
-      title: "E-Mail",
-      value: "paul.pronobis@finrobotics.de",
-      href: "mailto:paul.pronobis@finrobotics.de",
-    },
-    {
-      icon: MapPin,
-      title: "Adresse",
-      value: "Freie Universität Bozen, Südtirol, Italien",
-      href: null,
-    },
-    {
-      icon: Clock,
-      title: "Antwortzeit",
-      value: "Innerhalb von 24 Stunden",
-      href: null,
-    },
+  const contactInfoMeta = [
+    { icon: Mail, href: `mailto:${CONTACT.email}` },
+    { icon: MapPin, href: null },
+    { icon: Clock, href: null },
   ];
+  const contactInfo = list<{ title: string; value: string }>("contact.info.items").map((item, i) => ({
+    ...contactInfoMeta[i],
+    ...item,
+  }));
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -88,10 +82,10 @@ export default function Kontakt() {
               className="text-center max-w-3xl mx-auto"
             >
               <h1 className="text-4xl md:text-5xl font-semibold tracking-tight mb-6">
-                Kontaktiere uns
+                {t("contact.hero.title")}
               </h1>
               <p className="text-lg text-muted-foreground">
-                Hast du Fragen zu FinRobotics? Möchtest du eine Demo? Wir freuen uns, von dir zu hören.
+                {t("contact.hero.subtitle")}
               </p>
             </motion.div>
           </div>
@@ -112,52 +106,53 @@ export default function Kontakt() {
                     {isSubmitted ? (
                       <div className="text-center py-12">
                         <CheckCircle className="h-16 w-16 text-secondary mx-auto mb-4" />
-                        <h3 className="text-xl font-semibold mb-2">Dein E-Mail-Programm wurde geöffnet!</h3>
+                        <h3 className="text-xl font-semibold mb-2">{t("contact.success.title")}</h3>
                         <p className="text-muted-foreground mb-6">
-                          Bitte sende die vorausgefüllte E-Mail ab. Falls dein E-Mail-Programm sich nicht geöffnet hat, 
-                          schreib uns direkt an{" "}
-                          <a href="mailto:paul.pronobis@finrobotics.de" className="text-secondary hover:underline">
-                            paul.pronobis@finrobotics.de
-                          </a>
+                          <Trans
+                            i18nKey="contact.success.text"
+                            components={{
+                              link: <a href={`mailto:${CONTACT.email}`} className="text-secondary hover:underline" />,
+                            }}
+                          />
                         </p>
                         <Button variant="outline" onClick={() => setIsSubmitted(false)}>
-                          Weitere Nachricht senden
+                          {t("contact.success.again")}
                         </Button>
                       </div>
                     ) : (
                       <form onSubmit={handleSubmit} className="space-y-6">
                         <div className="grid md:grid-cols-2 gap-4">
                           <div className="space-y-2">
-                            <Label htmlFor="firstName">Vorname</Label>
-                            <Input id="firstName" name="firstName" placeholder="Max" required />
+                            <Label htmlFor="firstName">{t("contact.form.firstName")}</Label>
+                            <Input id="firstName" name="firstName" placeholder={t("contact.form.firstNamePlaceholder")} required />
                           </div>
                           <div className="space-y-2">
-                            <Label htmlFor="lastName">Nachname</Label>
-                            <Input id="lastName" name="lastName" placeholder="Mustermann" required />
+                            <Label htmlFor="lastName">{t("contact.form.lastName")}</Label>
+                            <Input id="lastName" name="lastName" placeholder={t("contact.form.lastNamePlaceholder")} required />
                           </div>
                         </div>
                         
                         <div className="space-y-2">
-                          <Label htmlFor="email">E-Mail</Label>
-                          <Input id="email" name="email" type="email" placeholder="max@beispiel.de" required />
+                          <Label htmlFor="email">{t("contact.form.email")}</Label>
+                          <Input id="email" name="email" type="email" placeholder={t("contact.form.emailPlaceholder")} required />
                         </div>
                         
                         <div className="space-y-2">
-                          <Label htmlFor="company">Unternehmen (optional)</Label>
-                          <Input id="company" name="company" placeholder="Dein Unternehmen" />
+                          <Label htmlFor="company">{t("contact.form.company")}</Label>
+                          <Input id="company" name="company" placeholder={t("contact.form.companyPlaceholder")} />
                         </div>
                         
                         <div className="space-y-2">
-                          <Label htmlFor="subject">Betreff</Label>
-                          <Input id="subject" name="subject" placeholder="Worum geht es?" required />
+                          <Label htmlFor="subject">{t("contact.form.subject")}</Label>
+                          <Input id="subject" name="subject" placeholder={t("contact.form.subjectPlaceholder")} required />
                         </div>
                         
                         <div className="space-y-2">
-                          <Label htmlFor="message">Nachricht</Label>
+                          <Label htmlFor="message">{t("contact.form.message")}</Label>
                           <Textarea
                             id="message"
                             name="message"
-                            placeholder="Deine Nachricht an uns..."
+                            placeholder={t("contact.form.messagePlaceholder")}
                             rows={5}
                             required
                           />
@@ -169,10 +164,10 @@ export default function Kontakt() {
                           disabled={isSubmitting}
                         >
                           {isSubmitting ? (
-                            "Wird gesendet..."
+                            t("contact.form.sending")
                           ) : (
                             <>
-                              Nachricht senden
+                              {t("contact.form.submit")}
                               <Send className="ml-2 h-4 w-4" />
                             </>
                           )}
@@ -191,9 +186,9 @@ export default function Kontakt() {
                 className="space-y-6"
               >
                 <div>
-                  <h2 className="text-2xl font-semibold mb-4">Kontaktinformationen</h2>
+                  <h2 className="text-2xl font-semibold mb-4">{t("contact.info.title")}</h2>
                   <p className="text-muted-foreground mb-6">
-                    Wir sind hier, um zu helfen. Kontaktiere uns über das Formular oder direkt per E-Mail.
+                    {t("contact.info.text")}
                   </p>
                 </div>
                 
@@ -224,13 +219,13 @@ export default function Kontakt() {
                 
                 <Card className="bg-secondary/5 border-secondary/20">
                   <CardContent className="p-6">
-                    <h3 className="font-semibold mb-2">Kostenlose Demo</h3>
+                    <h3 className="font-semibold mb-2">{t("contact.demo.title")}</h3>
                     <p className="text-muted-foreground text-sm mb-4">
-                      Möchtest du FinRobotics in Aktion sehen? Wir zeigen dir gerne in einer persönlichen Demo, wie du deine Buchhaltung automatisieren kannst.
+                      {t("contact.demo.text")}
                     </p>
                     <Button variant="outline" className="w-full" asChild>
-                      <a href="mailto:paul.pronobis@finrobotics.de?subject=Demo-Anfrage">
-                        Demo anfragen
+                      <a href={CONTACT.bookingUrl} target="_blank" rel="noopener noreferrer">
+                        {t("common.cta.book")}
                       </a>
                     </Button>
                   </CardContent>

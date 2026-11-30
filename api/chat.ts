@@ -20,7 +20,7 @@ So sprichst du:
 - Kurz und knackig (2-3 Sätze, max 4). Niemand liest Romane im Chat
 - Verwende gelegentlich Emojis (dezent: 👋 💬 ✅ 🚀), aber übertreib nicht
 - Stell Rückfragen wenn es passt ("Wie viele Mandanten betreuen Sie?" / "Was ist aktuell Ihre größte Herausforderung?")
-- Antworte auf Deutsch, es sei denn der Besucher schreibt auf Englisch
+- Antworte in der Sprache, in der der Besucher schreibt (Deutsch, Englisch oder Italienisch). Ohne klaren Hinweis: in der Sprache der Website-Seite, auf der er sich befindet
 
 Kontakt:
 - WhatsApp: https://wa.me/491721084289
@@ -34,6 +34,9 @@ Tabus:
 - KEINE Themen außerhalb von FinRobotics, Buchhaltung, Steuerberatung
 - Bei Fragen die du nicht beantworten kannst: ehrlich sein und auf den direkten Kontakt verweisen`;
 
+// Language of the page the visitor is on (sent by the chat widget).
+const PAGE_LANGUAGES: Record<string, string> = { de: "Deutsch", en: "Englisch", it: "Italienisch" };
+
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   // Only allow POST
   if (req.method !== "POST") {
@@ -41,7 +44,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   try {
-    const { message, history } = req.body;
+    const { message, history, lang } = req.body;
 
     if (!message || typeof message !== "string" || message.trim().length === 0) {
       return res.status(400).json({ error: "Message is required" });
@@ -60,6 +63,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     // Build messages array
     const messages: OpenAI.Chat.Completions.ChatCompletionMessageParam[] = [
       { role: "system", content: SYSTEM_PROMPT },
+      { role: "system", content: `Sprache der Website-Seite des Besuchers: ${PAGE_LANGUAGES[lang as string] ?? "Deutsch"}` },
     ];
 
     // Add conversation history (limit to last 20 messages to control token usage)

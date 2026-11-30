@@ -1,9 +1,12 @@
+import { CONTACT } from "@/lib/contact";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
+import { Trans, useTranslation } from "react-i18next";
+import type { ParseKeys } from "i18next";
 import {
   ArrowRight,
   CalendarCheck,
@@ -17,82 +20,43 @@ import {
   Zap,
 } from "lucide-react";
 
+// Texte (Rollen, Beschreibungen) kommen aus den Übersetzungsdateien, Reihenfolge per Index.
 const team = [
   {
     name: "Prof. Dr. Paul Pronobis",
-    role: "Gründer & Strategie",
-    description:
-      "Professor für Accounting und KI an der Freien Universität Bozen. Verbindet akademische Forschung mit unternehmerischer Praxis.",
     linkedin: "https://it.linkedin.com/in/paul-pronobis",
     image: "/images/paul-headshot.png",
   },
   {
     name: "Tobias Lämmle",
-    role: "KI & Architektur",
-    description:
-      "Senior Architect mit 18 Jahren IT-Erfahrung. ML/KI im Finanzsektor. Associate Prof ML an der ESCP Paris.",
     linkedin: "https://de.linkedin.com/in/tobias-laemmle",
     image: "/images/tobi-headshot.png",
   },
   {
     name: "Martin Kusterer",
-    role: "Operations & Data Engineering",
-    description:
-      "Data Engineering und KI-Spezialist. IHK-zertifiziert als Master Professional, Business Data Professional und Big Data Engineer.",
     linkedin: "https://de.linkedin.com/in/martin-kusterer",
     image: "/team-kusterer.png",
   },
 ];
 
-const differentiators = [
-  {
-    icon: Microscope,
-    title: "Forschung trifft Praxis",
-    description:
-      "Unsere Technologie entsteht nicht im Vakuum. Sie basiert auf jahrelanger Forschung in Accounting und KI an der Freien Universität Bozen und wird direkt am Markt validiert.",
-  },
-  {
-    icon: Shield,
-    title: "Deutsche Server. GoBD-konform.",
-    description:
-      "Alle Daten bleiben auf deutschen Servern. Unsere KI-Agenten arbeiten von Anfang an GoBD-konform und erfüllen die Anforderungen der Finanzverwaltung.",
-  },
-  {
-    icon: Zap,
-    title: "Proaktiv statt passiv",
-    description:
-      "Unsere KI wartet nicht auf Eingaben. Sie fordert Belege selbstständig an, kommuniziert mit Mandanten per WhatsApp oder E-Mail und erstellt Buchungsvorschläge.",
-  },
-];
-
-const milestones = [
-  {
-    year: "2024",
-    title: "Forschungsprojekt",
-    event:
-      "Start als Forschungsprojekt an der Freien Universität Bozen. ESF+ Zuschuss für KI-gestützte Buchhaltungsautomatisierung.",
-  },
-  {
-    year: "2025",
-    title: "iNEST Accelerator",
-    event:
-      "Aufnahme in das iNEST Accelerator-Programm der Universität. Entwicklung der Multi-Agent-Architektur.",
-  },
-  {
-    year: "2026",
-    title: "Pilotphase",
-    event:
-      "Erste Pilotprojekte mit Kanzleien und Unternehmen. Launch der Plattform mit Banking-Integration und proaktiver Kommunikation.",
-  },
-  {
-    year: "Zukunft",
-    title: "Skalierung",
-    event:
-      "Expansion im DACH-Raum. Internationale Märkte. Aufbau eines Ökosystems für die digitale Steuerberatung.",
-  },
-];
+const differentiatorIcons = [Microscope, Shield, Zap];
 
 export default function UeberUns() {
+  const { t } = useTranslation();
+  // Arrays (Team, Prinzipien, Meilensteine) aus den Übersetzungsdateien.
+  const list = <T,>(key: ParseKeys<"translation", { returnObjects: true }>) => t(key as never, { returnObjects: true }) as unknown as T[];
+  const hl = <span className="text-foreground font-medium" />;
+
+  const teamMembers = team.map((member, i) => ({
+    ...member,
+    ...list<{ role: string; description: string }>("about.team.members")[i],
+  }));
+  const differentiators = list<{ title: string; description: string }>("about.differentiators.items").map((item, i) => ({
+    ...item,
+    icon: differentiatorIcons[i],
+  }));
+  const milestones = list<{ year: string; title: string; event: string }>("about.timeline.milestones");
+
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
@@ -103,7 +67,7 @@ export default function UeberUns() {
           <div className="relative h-[60vh] min-h-[400px] md:min-h-[500px]">
             <img
               src="/images/noi-techpark-building.jpg"
-              alt="NOI Techpark Bozen mit Alpen-Panorama"
+              alt={t("about.hero.imageAlt")}
               className="absolute inset-0 w-full h-full object-cover"
               style={{ objectPosition: "center 20%" }}
             />
@@ -117,15 +81,13 @@ export default function UeberUns() {
               >
                 <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm text-white px-3 py-1.5 rounded-full text-sm font-medium mb-5">
                   <MapPin className="h-4 w-4" />
-                  NOI Techpark Bozen · iNEST Accelerator 2025
+                  {t("about.hero.badge")}
                 </div>
                 <h1 className="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight text-white mb-4">
-                  Entstanden an der Schnittstelle von Wissenschaft und Innovation.
+                  {t("about.hero.title")}
                 </h1>
                 <p className="text-lg md:text-xl text-white/80 max-w-2xl">
-                  FinRobotics ist ein Spin-off der Freien Universität Bozen. Wir
-                  entwickeln KI-Agenten, die Steuerberatern, Buchhaltungsbüros und
-                  Unternehmern die Routinearbeit abnehmen.
+                  {t("about.hero.subtitle")}
                 </p>
               </motion.div>
             </div>
@@ -142,9 +104,9 @@ export default function UeberUns() {
               transition={{ duration: 0.5 }}
               className="text-center mb-12"
             >
-              <h2 className="section-title">Wo wir herkommen</h2>
+              <h2 className="section-title">{t("about.origin.title")}</h2>
               <p className="section-subtitle mx-auto">
-                Vom Forschungslabor in den Markt.
+                {t("about.origin.subtitle")}
               </p>
             </motion.div>
 
@@ -157,13 +119,7 @@ export default function UeberUns() {
                 transition={{ duration: 0.5 }}
               >
                 <p className="text-muted-foreground mb-5">
-                  FinRobotics entstand aus der Forschung an der{" "}
-                  <span className="text-foreground font-medium">
-                    Freien Universität Bozen
-                  </span>{" "}
-                  im Bereich Accounting und Künstliche Intelligenz. Die Frage, die uns
-                  antrieb: Warum verbringen Steuerberater, Buchhalter und Unternehmer
-                  noch immer Stunden mit Routinearbeit, die eine KI übernehmen könnte?
+                  <Trans i18nKey="about.origin.research" components={{ hl }} />
                 </p>
               </motion.div>
 
@@ -175,7 +131,7 @@ export default function UeberUns() {
               >
                 <img
                   src="/images/noi-techpark-campus.jpg"
-                  alt="NOI Techpark Campus mit Blick auf die Alpen"
+                  alt={t("about.origin.campusAlt")}
                   className="w-full rounded-xl shadow-lg"
                 />
               </motion.div>
@@ -191,7 +147,7 @@ export default function UeberUns() {
               >
                 <img
                   src="/images/noi-techpark-plaza.jpg"
-                  alt="NOI Techpark Plaza mit NOI-Skulptur"
+                  alt={t("about.origin.plazaAlt")}
                   className="w-full rounded-xl shadow-lg"
                 />
               </motion.div>
@@ -203,20 +159,10 @@ export default function UeberUns() {
                 transition={{ duration: 0.5 }}
               >
                 <p className="text-muted-foreground mb-5">
-                  Unser Standort ist der{" "}
-                  <span className="text-foreground font-medium">NOI Techpark</span> in
-                  Bozen, Südtirols Innovationszentrum. Als Teil des{" "}
-                  <span className="text-foreground font-medium">
-                    iNEST Accelerator-Programms
-                  </span>{" "}
-                  (gefördert durch den PNRR) erhalten wir gezieltes Coaching,
-                  Zugang zu Investoren und ein Netzwerk aus Forschern und Gründern
-                  in Nordost-Italien.
+                  <Trans i18nKey="about.origin.location" components={{ hl }} />
                 </p>
                 <p className="text-muted-foreground">
-                  Mit einem ESF+ Forschungszuschuss haben wir die Grundlagen gelegt.
-                  Jetzt bringen wir unsere Technologie zu den Kanzleien, Büros und
-                  Unternehmen, die sie am meisten brauchen.
+                  {t("about.origin.funding")}
                 </p>
               </motion.div>
             </div>
@@ -233,20 +179,15 @@ export default function UeberUns() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5 }}
               >
-                <h2 className="section-title text-center">Unsere Mission</h2>
+                <h2 className="section-title text-center">{t("about.mission.title")}</h2>
                 <p className="text-muted-foreground mb-6 text-lg text-center">
-                  80% der Buchhaltungsarbeit ist Routine: Belege sammeln, zuordnen,
-                  buchen, nachfragen. Ob in der Kanzlei, im Buchhaltungsbüro oder
-                  im eigenen Unternehmen. Das kostet Zeit, die für Wichtigeres fehlt.
+                  {t("about.mission.p1")}
                 </p>
                 <p className="text-muted-foreground mb-6 text-lg text-center">
-                  Wir bauen KI-Agenten, die diese Arbeit übernehmen. Nicht als
-                  passives Tool, das auf Eingaben wartet, sondern als proaktiver
-                  digitaler Mitarbeiter, der selbstständig kommuniziert, Belege
-                  einfordert und Buchungsvorschläge erstellt.
+                  {t("about.mission.p2")}
                 </p>
                 <p className="text-foreground font-medium text-lg text-center">
-                  Unser Ziel: Weniger Verwaltung. Mehr Zeit für das, was zählt.
+                  {t("about.mission.goal")}
                 </p>
               </motion.div>
             </div>
@@ -263,16 +204,16 @@ export default function UeberUns() {
               transition={{ duration: 0.5 }}
               className="text-center mb-12"
             >
-              <h2 className="section-title">Was uns unterscheidet</h2>
+              <h2 className="section-title">{t("about.differentiators.title")}</h2>
               <p className="section-subtitle mx-auto">
-                Drei Prinzipien, die unsere Arbeit leiten.
+                {t("about.differentiators.subtitle")}
               </p>
             </motion.div>
 
             <div className="grid md:grid-cols-3 gap-6">
               {differentiators.map((item, index) => (
                 <motion.div
-                  key={item.title}
+                  key={index}
                   initial={{ opacity: 0, y: 20 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
@@ -305,14 +246,14 @@ export default function UeberUns() {
               transition={{ duration: 0.5 }}
               className="text-center mb-12"
             >
-              <h2 className="section-title">Das Team</h2>
+              <h2 className="section-title">{t("about.team.title")}</h2>
               <p className="section-subtitle mx-auto">
-                Wissenschaftler und Technologen mit einer gemeinsamen Vision.
+                {t("about.team.subtitle")}
               </p>
             </motion.div>
 
             <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8 max-w-4xl mx-auto">
-              {team.map((member, index) => (
+              {teamMembers.map((member, index) => (
                 <motion.div
                   key={member.name}
                   initial={{ opacity: 0, y: 20 }}
@@ -341,6 +282,7 @@ export default function UeberUns() {
                           href={member.linkedin}
                           target="_blank"
                           rel="noopener noreferrer"
+                          aria-label={t("about.team.linkedinLabel", { name: member.name })}
                           className="p-2 rounded-md bg-muted hover:bg-muted/80 transition-colors"
                         >
                           <Linkedin className="h-4 w-4 text-muted-foreground" />
@@ -364,7 +306,7 @@ export default function UeberUns() {
               transition={{ duration: 0.5 }}
               className="text-center mb-12"
             >
-              <h2 className="section-title">Unsere Reise</h2>
+              <h2 className="section-title">{t("about.timeline.title")}</h2>
             </motion.div>
 
             <div className="max-w-2xl mx-auto">
@@ -411,11 +353,10 @@ export default function UeberUns() {
               className="max-w-2xl mx-auto"
             >
               <h2 className="text-3xl md:text-4xl font-semibold mb-4">
-                Lassen Sie uns sprechen
+                {t("about.cta.title")}
               </h2>
               <p className="text-white/75 mb-8 text-lg">
-                Sie wollen Ihre Buchhaltung automatisieren? Ob Kanzlei,
-                Buchhaltungsbüro oder Unternehmen. Wir zeigen Ihnen wie.
+                {t("about.cta.text")}
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button
@@ -423,10 +364,10 @@ export default function UeberUns() {
                   className="bg-secondary hover:bg-secondary/90 text-secondary-foreground"
                   asChild
                 >
-                  <Link href="/kontakt">
-                    Jetzt Kontakt aufnehmen
-                    <ArrowRight className="ml-2 h-4 w-4" />
-                  </Link>
+                  <a href={CONTACT.bookingUrl} target="_blank" rel="noopener noreferrer">
+                    <CalendarCheck className="mr-2 h-4 w-4" />
+                    {t("common.cta.book")}
+                  </a>
                 </Button>
                 <Button
                   size="lg"
@@ -434,14 +375,10 @@ export default function UeberUns() {
                   className="border-white/30 text-white hover:bg-white/10"
                   asChild
                 >
-                  <a
-                    href="https://cal.com/team/finrobotics/finrobotics"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <CalendarCheck className="mr-2 h-4 w-4" />
-                    Erstgespräch buchen
-                  </a>
+                  <Link href="/kontakt">
+                    {t("common.cta.contact")}
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
                 </Button>
               </div>
             </motion.div>
