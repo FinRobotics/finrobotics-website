@@ -139,7 +139,7 @@ export default function AGBIt() {
         (1) Ai Clienti con sede in Germania o in un altro Stato membro dell'UE (ad eccezione dell'Italia) si applica il diritto della Repubblica federale di Germania, con esclusione della Convenzione delle Nazioni Unite sui contratti di compravendita internazionale di merci (CISG). Ai Clienti con sede in Italia si applica il diritto italiano. La scelta della legge applicabile è effettuata ai sensi dell'art. 3 del Regolamento (CE) n. 593/2008 (Roma I).
       </p>
       <p className="text-muted-foreground mb-4">
-        (2) Il foro esclusivamente competente per tutte le controversie derivanti dal presente contratto o ad esso connesse è Bolzano (Italia), nei limiti consentiti dalla legge. Per i Clienti con sede in Germania può essere convenuto anche il foro di Karlsruhe.
+        (2) Il foro esclusivamente competente per tutte le controversie derivanti dal presente contratto o ad esso connesse è Karlsruhe, nei limiti consentiti dalla legge.
       </p>
       <p className="text-muted-foreground mb-4">
         (3) Qualora singole disposizioni delle presenti Condizioni generali siano o divengano invalide in tutto o in parte, ciò non pregiudica la validità delle restanti disposizioni. In luogo della disposizione invalida si applica una disciplina che si avvicini il più possibile allo scopo economico della disposizione invalida (clausola di salvaguardia).

@@ -111,7 +111,7 @@ export default function DatenschutzDe() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.2 Vercel Inc.</h3>
       <p className="text-muted-foreground mb-4">
-        Unsere Website wird über Vercel Inc. (San Francisco, USA) gehostet. Vercel verarbeitet dabei technische Zugriffsdaten (IP-Adresse, Zeitstempel). Die Datenübermittlung in die USA erfolgt auf Grundlage von EU-Standardvertragsklauseln (Standard Contractual Clauses, SCC) gemäß Art. 46 Abs. 2 lit. c DSGVO.
+        Unsere Website wird bei Vercel Inc. (San Francisco, USA) gehostet. Die Auslieferung der Website und die Verarbeitung der dabei anfallenden Besucherdaten (insbesondere IP-Adressen und Zeitstempel) finden in den USA statt. Die Datenübermittlung in die USA erfolgt auf Grundlage von EU-Standardvertragsklauseln (Standard Contractual Clauses, SCC) gemäß Art. 46 Abs. 2 lit. c DSGVO.
       </p>
       <p className="text-muted-foreground mb-4">
         Weitere Informationen: <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">vercel.com/legal/privacy-policy</a>
@@ -127,7 +127,7 @@ export default function DatenschutzDe() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.4 KI-Anbieter (Chatbot)</h3>
       <p className="text-muted-foreground mb-4">
-        Auf unserer Website steht ein KI-Chatbot zur Verfügung. Ihre Chat-Nachrichten werden zur Beantwortung an den KI-Anbieter OpenAI übermittelt und dort verarbeitet. Die Verarbeitung erfolgt nach unseren Vorgaben regional in der EU und ohne dauerhafte Speicherung (Zero Data Retention). Bitte geben Sie im Chat keine sensiblen personenbezogenen Daten ein. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (effiziente Beantwortung von Besucheranfragen).
+        Auf unserer Website steht ein KI-Chatbot zur Verfügung. Ihre Chat-Nachrichten werden zur Beantwortung an den KI-Anbieter OpenAI übermittelt. Die Chatbot-Anfragen werden bei OpenAI ausschließlich in der EU verarbeitet (EU-Datenresidenz) und ohne dauerhafte Speicherung (Zero Data Retention). Bitte geben Sie im Chat keine sensiblen personenbezogenen Daten ein. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (effiziente Beantwortung von Besucheranfragen).
       </p>
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.5 Schriftarten</h3>
@@ -181,24 +181,8 @@ export default function DatenschutzDe() {
       {/* 12. Aufsichtsbehörde */}
       <h2 className="text-xl font-semibold mt-8 mb-4">12. Zuständige Aufsichtsbehörde</h2>
       <p className="text-muted-foreground mb-4">
-        Im Falle datenschutzrechtlicher Verstöße steht dem Betroffenen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.
-      </p>
-      <p className="text-muted-foreground mb-4">
-        <strong>Nationale Aufsichtsbehörde (Italien):</strong><br />
-        Garante per la protezione dei dati personali<br />
-        Piazza Venezia 11<br />
-        00187 Rom, Italien<br />
-        Telefon: +39 06 696771<br />
-        E-Mail: protocollo@gpdp.it<br />
-        Website: <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.garanteprivacy.it</a>
-      </p>
-      <p className="text-muted-foreground mb-4">
-        <strong>Anlaufstelle in Südtirol:</strong><br />
-        Für Bürgerinnen und Bürger in Südtirol steht die Verbraucherzentrale Südtirol als Anlaufstelle zur Verfügung:<br />
-        Verbraucherzentrale Südtirol (VZS)<br />
-        Zwölfmalgreiner Straße 2<br />
-        39100 Bozen, Südtirol<br />
-        Website: <a href="https://www.consumer.bz.it" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.consumer.bz.it</a>
+        Im Falle datenschutzrechtlicher Verstöße steht dem Betroffenen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu. Zuständige Aufsichtsbehörde in datenschutzrechtlichen Fragen ist der Landesdatenschutzbeauftragte des Bundeslandes, in dem unser Unternehmen seinen Sitz hat. Eine Liste der Datenschutzbeauftragten sowie deren Kontaktdaten kann folgendem Link entnommen werden:{' '}
+        <a href="https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.bfdi.bund.de</a>.
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">

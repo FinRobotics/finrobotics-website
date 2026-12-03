@@ -1,7 +1,7 @@
 export default function ImpressumEn() {
   return (
     <div className="prose prose-slate max-w-none">
-      <h2 className="text-xl font-semibold mt-8 mb-4">Information pursuant to § 5 TMG (German Telemedia Act) / Art. 7 D.Lgs. 70/2003 (Italian Legislative Decree 70/2003)</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Information pursuant to § 5 DDG (German Digital Services Act)</h2>
       <p className="text-muted-foreground mb-4">
         FinRobotics GmbH i.G.<br />
         Pforzheimer Str. 112<br />
@@ -19,7 +19,7 @@ export default function ImpressumEn() {
         Email: paul.pronobis@finrobotics.de
       </p>
 
-      <h2 className="text-xl font-semibold mt-8 mb-4">Responsible for the content</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Responsible for the content pursuant to § 18(2) MStV (German Interstate Media Treaty)</h2>
       <p className="text-muted-foreground mb-4">
         Prof. Dr. Paul Pronobis<br />
         FinRobotics GmbH i.G.<br />
@@ -35,7 +35,7 @@ export default function ImpressumEn() {
 
       <h2 className="text-xl font-semibold mt-8 mb-4">Liability for content</h2>
       <p className="text-muted-foreground mb-4">
-        As a service provider, we are responsible for our own content on these pages in accordance with general law pursuant to § 7(1) TMG. Pursuant to §§ 8 to 10 TMG, however, we as a service provider are not obliged to monitor third-party information transmitted or stored, or to investigate circumstances that indicate unlawful activity.
+        As a service provider, we are responsible for our own content on these pages in accordance with general law pursuant to § 7(1) DDG. Pursuant to §§ 8 to 10 DDG, however, we as a service provider are not obliged to monitor third-party information transmitted or stored, or to investigate circumstances that indicate unlawful activity.
       </p>
       <p className="text-muted-foreground mb-4">
         Obligations to remove or block the use of information under general law remain unaffected by this. However, liability in this respect is only possible from the point in time at which a specific infringement becomes known. Upon becoming aware of any such infringements, we will remove the content concerned without delay.

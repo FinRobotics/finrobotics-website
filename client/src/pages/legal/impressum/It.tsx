@@ -1,7 +1,7 @@
 export default function ImpressumIt() {
   return (
     <div className="prose prose-slate max-w-none">
-      <h2 className="text-xl font-semibold mt-8 mb-4">Informazioni ai sensi del § 5 TMG (legge tedesca sui telemedia) / art. 7 D.Lgs. 70/2003</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Informazioni ai sensi del § 5 DDG (legge tedesca sui servizi digitali)</h2>
       <p className="text-muted-foreground mb-4">
         FinRobotics GmbH i.G.<br />
         Pforzheimer Str. 112<br />
@@ -19,7 +19,7 @@ export default function ImpressumIt() {
         E-mail: paul.pronobis@finrobotics.de
       </p>
 
-      <h2 className="text-xl font-semibold mt-8 mb-4">Responsabile dei contenuti</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Responsabile dei contenuti ai sensi del § 18, comma 2, MStV (trattato tedesco sui media)</h2>
       <p className="text-muted-foreground mb-4">
         Prof. Dr. Paul Pronobis<br />
         FinRobotics GmbH i.G.<br />
@@ -35,7 +35,7 @@ export default function ImpressumIt() {
 
       <h2 className="text-xl font-semibold mt-8 mb-4">Responsabilità per i contenuti</h2>
       <p className="text-muted-foreground mb-4">
-        In qualità di fornitori di servizi, ai sensi del § 7, comma 1, TMG siamo responsabili dei contenuti propri presenti su queste pagine secondo le leggi generali. Ai sensi dei §§ da 8 a 10 TMG, tuttavia, in qualità di fornitori di servizi non siamo obbligati a sorvegliare le informazioni di terzi trasmesse o memorizzate, né a ricercare circostanze che indichino un'attività illecita.
+        In qualità di fornitori di servizi, ai sensi del § 7, comma 1, DDG siamo responsabili dei contenuti propri presenti su queste pagine secondo le leggi generali. Ai sensi dei §§ da 8 a 10 DDG, tuttavia, in qualità di fornitori di servizi non siamo obbligati a sorvegliare le informazioni di terzi trasmesse o memorizzate, né a ricercare circostanze che indichino un'attività illecita.
       </p>
       <p className="text-muted-foreground mb-4">
         Restano impregiudicati gli obblighi di rimozione o di blocco dell'utilizzo delle informazioni secondo le leggi generali. Una responsabilità al riguardo è tuttavia possibile solo a partire dal momento in cui si viene a conoscenza di una specifica violazione di legge. Non appena verremo a conoscenza di tali violazioni, rimuoveremo immediatamente i contenuti in questione.

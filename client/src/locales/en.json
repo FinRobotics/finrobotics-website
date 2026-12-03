@@ -136,7 +136,7 @@
         },
         {
           "q": "How secure is my financial data?",
-          "a": "Very secure. All data is hosted in Europe in compliance with the GDPR and transmitted encrypted. We have no access to your bank account – the bank integration runs through certified interfaces with read-only access."
+          "a": "Very secure. AI processing and FinRobotics client data are processed in the EU in compliance with the GDPR and transmitted encrypted. We have no access to your bank account – the bank integration runs through certified interfaces with read-only access."
         },
         {
           "q": "What happens to my data if I cancel?",
@@ -182,7 +182,7 @@
       },
       {
         "q": "How secure is my data?",
-        "a": "Your data is processed in compliance with the GDPR and transmitted encrypted. AI processing runs regionally in the EU, without permanent storage (zero data retention) and on AI infrastructure certified to ISO/IEC 42001:2023. We take data protection very seriously, after all this is sensitive financial data. 🔒"
+        "a": "AI processing and FinRobotics client data are processed in the EU in compliance with the GDPR and transmitted encrypted. AI processing runs regionally in the EU, without permanent storage (zero data retention) and on AI infrastructure certified to ISO/IEC 42001:2023. We take data protection very seriously, after all this is sensitive financial data. 🔒"
       }
     ]
   },

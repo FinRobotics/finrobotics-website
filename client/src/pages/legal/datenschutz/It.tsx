@@ -111,7 +111,7 @@ export default function DatenschutzIt() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.2 Vercel Inc.</h3>
       <p className="text-muted-foreground mb-4">
-        Il nostro sito web è ospitato da Vercel Inc. (San Francisco, USA). Vercel tratta a tal fine dati tecnici di accesso (indirizzo IP, data e ora). Il trasferimento dei dati negli USA avviene sulla base delle clausole contrattuali tipo dell'UE (Standard Contractual Clauses, SCC) ai sensi dell'art. 46, par. 2, lett. c) GDPR.
+        Il nostro sito web è ospitato da Vercel Inc. (San Francisco, USA). La fornitura del sito e il trattamento dei dati dei visitatori che ne derivano (in particolare indirizzi IP e data e ora) avvengono negli USA. Il trasferimento dei dati negli USA avviene sulla base delle clausole contrattuali tipo dell'UE (Standard Contractual Clauses, SCC) ai sensi dell'art. 46, par. 2, lett. c) GDPR.
       </p>
       <p className="text-muted-foreground mb-4">
         Ulteriori informazioni: <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">vercel.com/legal/privacy-policy</a>
@@ -127,7 +127,7 @@ export default function DatenschutzIt() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.4 Fornitore di IA (chatbot)</h3>
       <p className="text-muted-foreground mb-4">
-        Sul nostro sito web è disponibile un chatbot basato su IA. I Suoi messaggi in chat vengono trasmessi al fornitore di IA OpenAI e da questo trattati per rispondere. Secondo le nostre istruzioni, il trattamento avviene a livello regionale nell'UE e senza conservazione permanente (zero data retention). La preghiamo di non inserire nella chat dati personali sensibili. La base giuridica è l'art. 6, par. 1, lett. f) GDPR (risposta efficiente alle richieste dei visitatori).
+        Sul nostro sito web è disponibile un chatbot basato su IA. I Suoi messaggi in chat vengono trasmessi al fornitore di IA OpenAI per rispondere. Le richieste al chatbot sono trattate da OpenAI esclusivamente nell'UE (residenza dei dati nell'UE) e senza conservazione permanente (zero data retention). La preghiamo di non inserire nella chat dati personali sensibili. La base giuridica è l'art. 6, par. 1, lett. f) GDPR (risposta efficiente alle richieste dei visitatori).
       </p>
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.5 Caratteri tipografici</h3>
@@ -181,24 +181,8 @@ export default function DatenschutzIt() {
       {/* 12. Autorità di controllo */}
       <h2 className="text-xl font-semibold mt-8 mb-4">12. Autorità di controllo competente</h2>
       <p className="text-muted-foreground mb-4">
-        In caso di violazioni della normativa sulla protezione dei dati, l'interessato ha il diritto di proporre reclamo all'autorità di controllo competente.
-      </p>
-      <p className="text-muted-foreground mb-4">
-        <strong>Autorità di controllo nazionale (Italia):</strong><br />
-        Garante per la protezione dei dati personali<br />
-        Piazza Venezia 11<br />
-        00187 Roma, Italia<br />
-        Telefono: +39 06 696771<br />
-        E-mail: protocollo@gpdp.it<br />
-        Sito web: <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.garanteprivacy.it</a>
-      </p>
-      <p className="text-muted-foreground mb-4">
-        <strong>Punto di contatto in Alto Adige:</strong><br />
-        Per i cittadini e le cittadine dell'Alto Adige, il Centro Tutela Consumatori Utenti (Verbraucherzentrale Südtirol) è disponibile come punto di contatto:<br />
-        Verbraucherzentrale Südtirol (VZS)<br />
-        Zwölfmalgreiner Straße 2<br />
-        39100 Bolzano, Alto Adige<br />
-        Sito web: <a href="https://www.consumer.bz.it" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.consumer.bz.it</a>
+        In caso di violazioni della normativa sulla protezione dei dati, l'interessato ha il diritto di proporre reclamo all'autorità di controllo competente. L'autorità di controllo competente in materia di protezione dei dati è il commissario per la protezione dei dati del Land in cui la nostra impresa ha la propria sede. Un elenco dei commissari e dei relativi recapiti è disponibile al seguente link:{' '}
+        <a href="https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.bfdi.bund.de</a>.
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">

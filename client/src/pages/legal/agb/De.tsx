@@ -139,7 +139,7 @@ export default function AGBDe() {
         (1) Für Kunden mit Sitz in Deutschland oder einem anderen EU-Mitgliedstaat (außer Italien) gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts (CISG). Für Kunden mit Sitz in Italien gilt italienisches Recht. Die Rechtswahl erfolgt gemäß Art. 3 der Verordnung (EG) Nr. 593/2008 (Rom I).
       </p>
       <p className="text-muted-foreground mb-4">
-        (2) Ausschließlicher Gerichtsstand für alle Streitigkeiten aus oder im Zusammenhang mit diesem Vertrag ist Bozen (Italien), soweit gesetzlich zulässig. Bei Kunden mit Sitz in Deutschland kann auch der Gerichtsstand Karlsruhe vereinbart werden.
+        (2) Ausschließlicher Gerichtsstand für alle Streitigkeiten aus oder im Zusammenhang mit diesem Vertrag ist Karlsruhe, soweit gesetzlich zulässig.
       </p>
       <p className="text-muted-foreground mb-4">
         (3) Sollten einzelne Bestimmungen dieser AGB ganz oder teilweise unwirksam sein oder werden, so wird die Wirksamkeit der übrigen Bestimmungen hierdurch nicht berührt. Anstelle der unwirksamen Bestimmung gilt eine Regelung, die dem wirtschaftlichen Zweck der unwirksamen Bestimmung am nächsten kommt (salvatorische Klausel).

@@ -136,7 +136,7 @@
         },
         {
           "q": "Wie sicher sind meine Finanzdaten?",
-          "a": "Sehr sicher. Alle Daten werden DSGVO-konform in Europa gehostet und verschlüsselt übertragen. Wir haben keinen Zugriff auf Ihr Bankkonto – die Bank-Integration läuft über zertifizierte Schnittstellen mit reinem Lesezugriff."
+          "a": "Sehr sicher. Die KI-Verarbeitung und die Mandantendaten von FinRobotics werden DSGVO-konform in der EU verarbeitet und verschlüsselt übertragen. Wir haben keinen Zugriff auf Ihr Bankkonto – die Bank-Integration läuft über zertifizierte Schnittstellen mit reinem Lesezugriff."
         },
         {
           "q": "Was passiert mit meinen Daten, wenn ich kündige?",
@@ -182,7 +182,7 @@
       },
       {
         "q": "Wie sicher sind meine Daten?",
-        "a": "Ihre Daten werden DSGVO-konform verarbeitet und verschlüsselt übertragen. Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Wir nehmen Datenschutz sehr ernst, schließlich geht es um sensible Finanzdaten. 🔒"
+        "a": "Die KI-Verarbeitung und die Mandantendaten von FinRobotics werden DSGVO-konform in der EU verarbeitet und verschlüsselt übertragen. Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Wir nehmen Datenschutz sehr ernst, schließlich geht es um sensible Finanzdaten. 🔒"
       }
     ]
   },

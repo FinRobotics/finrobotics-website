@@ -136,7 +136,7 @@
         },
         {
           "q": "Quanto sono sicuri i miei dati finanziari?",
-          "a": "Molto sicuri. Tutti i dati sono ospitati in Europa nel rispetto del GDPR e trasmessi in forma crittografata. Non abbiamo accesso al Suo conto bancario – l'integrazione bancaria avviene tramite interfacce certificate con accesso in sola lettura."
+          "a": "Molto sicuri. L'elaborazione IA e i dati dei clienti di FinRobotics sono trattati nell'UE nel rispetto del GDPR e trasmessi in forma crittografata. Non abbiamo accesso al Suo conto bancario – l'integrazione bancaria avviene tramite interfacce certificate con accesso in sola lettura."
         },
         {
           "q": "Cosa succede ai miei dati se disdico?",
@@ -182,7 +182,7 @@
       },
       {
         "q": "Quanto sono sicuri i miei dati?",
-        "a": "I Suoi dati sono trattati nel rispetto del GDPR e trasmessi in forma crittografata. L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione permanente (zero data retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023. Prendiamo molto sul serio la protezione dei dati, dopotutto si tratta di dati finanziari sensibili. 🔒"
+        "a": "L'elaborazione IA e i dati dei clienti di FinRobotics sono trattati nell'UE nel rispetto del GDPR e trasmessi in forma crittografata. L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione permanente (zero data retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023. Prendiamo molto sul serio la protezione dei dati, dopotutto si tratta di dati finanziari sensibili. 🔒"
       }
     ]
   },

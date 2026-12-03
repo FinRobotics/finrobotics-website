@@ -1,7 +1,7 @@
 export default function ImpressumDe() {
   return (
     <div className="prose prose-slate max-w-none">
-      <h2 className="text-xl font-semibold mt-8 mb-4">Angaben gemäß § 5 TMG / Art. 7 D.Lgs. 70/2003</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Angaben gemäß § 5 DDG</h2>
       <p className="text-muted-foreground mb-4">
         FinRobotics GmbH i.G.<br />
         Pforzheimer Str. 112<br />
@@ -19,7 +19,7 @@ export default function ImpressumDe() {
         E-Mail: paul.pronobis@finrobotics.de
       </p>
       
-      <h2 className="text-xl font-semibold mt-8 mb-4">Verantwortlich für den Inhalt</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
       <p className="text-muted-foreground mb-4">
         Prof. Dr. Paul Pronobis<br />
         FinRobotics GmbH i.G.<br />
@@ -35,7 +35,7 @@ export default function ImpressumDe() {
       
       <h2 className="text-xl font-semibold mt-8 mb-4">Haftung für Inhalte</h2>
       <p className="text-muted-foreground mb-4">
-        Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+        Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
       </p>
       <p className="text-muted-foreground mb-4">
         Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.

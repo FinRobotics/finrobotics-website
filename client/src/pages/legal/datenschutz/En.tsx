@@ -111,7 +111,7 @@ export default function DatenschutzEn() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.2 Vercel Inc.</h3>
       <p className="text-muted-foreground mb-4">
-        Our website is hosted by Vercel Inc. (San Francisco, USA). In doing so, Vercel processes technical access data (IP address, timestamp). Data is transferred to the USA on the basis of the EU Standard Contractual Clauses (SCC) pursuant to Art. 46(2)(c) GDPR.
+        Our website is hosted by Vercel Inc. (San Francisco, USA). Delivery of the website and the processing of the visitor data generated in that context (in particular IP addresses and timestamps) take place in the USA. Data is transferred to the USA on the basis of the EU Standard Contractual Clauses (SCC) pursuant to Art. 46(2)(c) GDPR.
       </p>
       <p className="text-muted-foreground mb-4">
         Further information: <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">vercel.com/legal/privacy-policy</a>
@@ -127,7 +127,7 @@ export default function DatenschutzEn() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.4 AI provider (chatbot)</h3>
       <p className="text-muted-foreground mb-4">
-        An AI chatbot is available on our website. Your chat messages are sent to the AI provider OpenAI for processing in order to answer them. As specified by us, processing takes place regionally in the EU and without permanent storage (zero data retention). Please do not enter sensitive personal data in the chat. The legal basis is Art. 6(1)(f) GDPR (efficiently answering visitor enquiries).
+        An AI chatbot is available on our website. Your chat messages are sent to the AI provider OpenAI in order to answer them. Chatbot requests are processed by OpenAI exclusively in the EU (EU data residency) and without permanent storage (zero data retention). Please do not enter sensitive personal data in the chat. The legal basis is Art. 6(1)(f) GDPR (efficiently answering visitor enquiries).
       </p>
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.5 Fonts</h3>
@@ -181,24 +181,8 @@ export default function DatenschutzEn() {
       {/* 12. Supervisory authority */}
       <h2 className="text-xl font-semibold mt-8 mb-4">12. Competent supervisory authority</h2>
       <p className="text-muted-foreground mb-4">
-        In the event of breaches of data protection law, the data subject has the right to lodge a complaint with the competent supervisory authority.
-      </p>
-      <p className="text-muted-foreground mb-4">
-        <strong>National supervisory authority (Italy):</strong><br />
-        Garante per la protezione dei dati personali<br />
-        Piazza Venezia 11<br />
-        00187 Rome, Italy<br />
-        Telephone: +39 06 696771<br />
-        Email: protocollo@gpdp.it<br />
-        Website: <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.garanteprivacy.it</a>
-      </p>
-      <p className="text-muted-foreground mb-4">
-        <strong>Point of contact in South Tyrol:</strong><br />
-        For citizens in South Tyrol, the South Tyrol Consumer Centre (Verbraucherzentrale Südtirol) is available as a point of contact:<br />
-        Verbraucherzentrale Südtirol (VZS)<br />
-        Zwölfmalgreiner Straße 2<br />
-        39100 Bozen-Bolzano, South Tyrol<br />
-        Website: <a href="https://www.consumer.bz.it" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.consumer.bz.it</a>
+        In the event of breaches of data protection law, the data subject has the right to lodge a complaint with the competent supervisory authority. The competent supervisory authority in data-protection matters is the state data protection commissioner of the federal state in which our company has its registered office. A list of the commissioners and their contact details is available at{' '}
+        <a href="https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.bfdi.bund.de</a>.
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">
