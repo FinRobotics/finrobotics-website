@@ -12,7 +12,7 @@ export default function DatenschutzEn() {
         Pforzheimer Str. 112<br />
         76275 Ettlingen<br />
         Germany<br />
-        Email: paul.pronobis@finrobotics.de
+        Email: kontakt@finrobotics.de
       </p>
 
       {/* 2. Data protection contact */}
@@ -20,7 +20,7 @@ export default function DatenschutzEn() {
       <p className="text-muted-foreground mb-4">
         If you have any questions about data protection, please contact:<br />
         Prof. Dr. Paul Pronobis<br />
-        Email: paul.pronobis@finrobotics.de
+        Email: kontakt@finrobotics.de
       </p>
 
       {/* 3. General information on data processing */}
@@ -159,7 +159,7 @@ export default function DatenschutzEn() {
         <li><strong>Right to object (Art. 21 GDPR):</strong> You have the right to object at any time, on grounds relating to your particular situation, to the processing of your data.</li>
       </ul>
       <p className="text-muted-foreground mb-4">
-        To exercise your rights, please contact: paul.pronobis@finrobotics.de
+        To exercise your rights, please contact: kontakt@finrobotics.de
       </p>
 
       {/* 10. Withdrawal */}

@@ -163,9 +163,9 @@
     "welcome": "Guten Tag. Ich bin der FinRobotics Assistent. Ich beantworte Fragen zu Luca, dem digitalen Mitarbeiter für Steuerkanzleien. Ihre Kanzlei prüft und gibt frei. Worüber möchten Sie mehr erfahren?",
     "placeholder": "Ihre Frage an uns",
     "send": "Senden",
-    "errorTimeout": "Entschuldigung, ich bin gerade nicht erreichbar. Schreiben Sie uns bitte an paul.pronobis@finrobotics.de.",
-    "errorGeneric": "Entschuldigung, da ist etwas schiefgelaufen. Schreiben Sie uns bitte an paul.pronobis@finrobotics.de.",
-    "limitReached": "Sie haben das Nachrichtenlimit für diese Sitzung erreicht. Schreiben Sie uns bitte an paul.pronobis@finrobotics.de oder buchen Sie ein Gespräch unter https://cal.com/team/finrobotics/finrobotics.",
+    "errorTimeout": "Entschuldigung, ich bin gerade nicht erreichbar. Schreiben Sie uns bitte an kontakt@finrobotics.de.",
+    "errorGeneric": "Entschuldigung, da ist etwas schiefgelaufen. Schreiben Sie uns bitte an kontakt@finrobotics.de.",
+    "limitReached": "Sie haben das Nachrichtenlimit für diese Sitzung erreicht. Schreiben Sie uns bitte an kontakt@finrobotics.de oder buchen Sie ein Gespräch unter https://cal.com/team/finrobotics/finrobotics.",
     "quickReplies": [
       {
         "q": "Was kann Luca?",
@@ -185,7 +185,7 @@
       },
       {
         "q": "Was ist der nächste Schritt?",
-        "a": "Der nächste Schritt ist ein Pilot mit einem Mandanten und einem messbaren Vergleich. Buchen Sie gerne ein Gespräch (https://cal.com/team/finrobotics/finrobotics) oder schreiben Sie uns an paul.pronobis@finrobotics.de."
+        "a": "Der nächste Schritt ist ein Pilot mit einem Mandanten und einem messbaren Vergleich. Buchen Sie gerne ein Gespräch (https://cal.com/team/finrobotics/finrobotics) oder schreiben Sie uns an kontakt@finrobotics.de."
       }
     ]
   },

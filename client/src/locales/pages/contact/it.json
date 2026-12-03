@@ -9,10 +9,10 @@
     "email": "E-mail",
     "company": "Azienda"
   },
-  "toast": "Programma di posta aperto! In alternativa ci scriva direttamente a paul.pronobis@finrobotics.de",
+  "toast": "Programma di posta aperto! In alternativa ci scriva direttamente a kontakt@finrobotics.de",
   "success": {
     "title": "Il Suo programma di posta è stato aperto!",
-    "text": "Invii l'e-mail precompilata. Se il Suo programma di posta non si è aperto, ci scriva direttamente a <link>paul.pronobis@finrobotics.de</link>",
+    "text": "Invii l'e-mail precompilata. Se il Suo programma di posta non si è aperto, ci scriva direttamente a <link>kontakt@finrobotics.de</link>",
     "again": "Invia un altro messaggio"
   },
   "form": {
@@ -37,7 +37,7 @@
     "items": [
       {
         "title": "E-mail",
-        "value": "paul.pronobis@finrobotics.de"
+        "value": "kontakt@finrobotics.de"
       },
       {
         "title": "Indirizzo",

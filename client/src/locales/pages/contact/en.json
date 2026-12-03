@@ -9,10 +9,10 @@
     "email": "Email",
     "company": "Company"
   },
-  "toast": "Email client opened! Alternatively, write to us directly at paul.pronobis@finrobotics.de",
+  "toast": "Email client opened! Alternatively, write to us directly at kontakt@finrobotics.de",
   "success": {
     "title": "Your email client has been opened!",
-    "text": "Please send the pre-filled email. If your email client didn't open, write to us directly at <link>paul.pronobis@finrobotics.de</link>",
+    "text": "Please send the pre-filled email. If your email client didn't open, write to us directly at <link>kontakt@finrobotics.de</link>",
     "again": "Send another message"
   },
   "form": {
@@ -37,7 +37,7 @@
     "items": [
       {
         "title": "Email",
-        "value": "paul.pronobis@finrobotics.de"
+        "value": "kontakt@finrobotics.de"
       },
       {
         "title": "Address",

@@ -16,7 +16,7 @@ export default function ImpressumDe() {
       
       <h2 className="text-xl font-semibold mt-8 mb-4">Kontakt</h2>
       <p className="text-muted-foreground mb-4">
-        E-Mail: paul.pronobis@finrobotics.de
+        E-Mail: kontakt@finrobotics.de
       </p>
       
       <h2 className="text-xl font-semibold mt-8 mb-4">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>

@@ -12,7 +12,7 @@ export default function DatenschutzIt() {
         Pforzheimer Str. 112<br />
         76275 Ettlingen<br />
         Germania<br />
-        E-mail: paul.pronobis@finrobotics.de
+        E-mail: kontakt@finrobotics.de
       </p>
 
       {/* 2. Referente per la protezione dei dati */}
@@ -20,7 +20,7 @@ export default function DatenschutzIt() {
       <p className="text-muted-foreground mb-4">
         Per domande relative alla protezione dei dati, si prega di rivolgersi a:<br />
         Prof. Dr. Paul Pronobis<br />
-        E-mail: paul.pronobis@finrobotics.de
+        E-mail: kontakt@finrobotics.de
       </p>
 
       {/* 3. Informazioni generali sul trattamento dei dati */}
@@ -159,7 +159,7 @@ export default function DatenschutzIt() {
         <li><strong>Diritto di opposizione (art. 21 GDPR):</strong> ha il diritto di opporsi in qualsiasi momento, per motivi connessi alla Sua situazione particolare, al trattamento dei Suoi dati.</li>
       </ul>
       <p className="text-muted-foreground mb-4">
-        Per esercitare i Suoi diritti, si prega di rivolgersi a: paul.pronobis@finrobotics.de
+        Per esercitare i Suoi diritti, si prega di rivolgersi a: kontakt@finrobotics.de
       </p>
 
       {/* 10. Revoca */}

@@ -25,7 +25,7 @@ Drei Wissensebenen: Mandant, Kanzlei und Prozess, Recht.
 - Die Kanzlei prüft und gibt frei
 - Keine festen Zeit- oder Kostenersparnis-Versprechen
 - Nächster Schritt: ein Pilot mit einem Mandanten und einem messbaren Vergleich
-- WhatsApp wird nicht angeboten. Kontakt per E-Mail an paul.pronobis@finrobotics.de oder über die Terminbuchung
+- WhatsApp wird nicht angeboten. Kontakt per E-Mail an kontakt@finrobotics.de oder über die Terminbuchung
 
 ## Daten
 
@@ -45,4 +45,4 @@ Spin-off der Freien Universität Bozen.
 - English: https://finrobotics.de/en/
 - Italiano: https://finrobotics.de/it/
 - Kontakt: https://finrobotics.de/kontakt
-- E-Mail: paul.pronobis@finrobotics.de
+- E-Mail: kontakt@finrobotics.de

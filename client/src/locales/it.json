@@ -163,9 +163,9 @@
     "welcome": "Buongiorno. Sono l'assistente FinRobotics. Rispondo alle domande su Luca, il collaboratore digitale per gli studi fiscali. Il Suo studio verifica e approva. Su cosa desidera saperne di più?",
     "placeholder": "La Sua domanda",
     "send": "Invia",
-    "errorTimeout": "Mi dispiace, al momento non sono raggiungibile. Ci scriva pure a paul.pronobis@finrobotics.de.",
-    "errorGeneric": "Mi dispiace, si è verificato un problema. Ci scriva pure a paul.pronobis@finrobotics.de.",
-    "limitReached": "Ha raggiunto il limite di messaggi per questa sessione. Ci scriva pure a paul.pronobis@finrobotics.de oppure prenoti un colloquio su https://cal.com/team/finrobotics/finrobotics.",
+    "errorTimeout": "Mi dispiace, al momento non sono raggiungibile. Ci scriva pure a kontakt@finrobotics.de.",
+    "errorGeneric": "Mi dispiace, si è verificato un problema. Ci scriva pure a kontakt@finrobotics.de.",
+    "limitReached": "Ha raggiunto il limite di messaggi per questa sessione. Ci scriva pure a kontakt@finrobotics.de oppure prenoti un colloquio su https://cal.com/team/finrobotics/finrobotics.",
     "quickReplies": [
       {
         "q": "Cosa può fare Luca?",
@@ -185,7 +185,7 @@
       },
       {
         "q": "Qual è il passo successivo?",
-        "a": "Il passo successivo è un pilota con un cliente e un confronto misurabile. Può prenotare un colloquio (https://cal.com/team/finrobotics/finrobotics) oppure scriverci a paul.pronobis@finrobotics.de."
+        "a": "Il passo successivo è un pilota con un cliente e un confronto misurabile. Può prenotare un colloquio (https://cal.com/team/finrobotics/finrobotics) oppure scriverci a kontakt@finrobotics.de."
       }
     ]
   },

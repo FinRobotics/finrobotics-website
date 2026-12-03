@@ -163,9 +163,9 @@
     "welcome": "Good day. I am the FinRobotics assistant. I answer questions about Luca, the digital colleague for tax firms. Your firm reviews and approves. What would you like to know more about?",
     "placeholder": "Your question to us",
     "send": "Send",
-    "errorTimeout": "Sorry, I am not available at the moment. Please write to us at paul.pronobis@finrobotics.de.",
-    "errorGeneric": "Sorry, something went wrong. Please write to us at paul.pronobis@finrobotics.de.",
-    "limitReached": "You have reached the message limit for this session. Please write to us at paul.pronobis@finrobotics.de or book a conversation at https://cal.com/team/finrobotics/finrobotics.",
+    "errorTimeout": "Sorry, I am not available at the moment. Please write to us at kontakt@finrobotics.de.",
+    "errorGeneric": "Sorry, something went wrong. Please write to us at kontakt@finrobotics.de.",
+    "limitReached": "You have reached the message limit for this session. Please write to us at kontakt@finrobotics.de or book a conversation at https://cal.com/team/finrobotics/finrobotics.",
     "quickReplies": [
       {
         "q": "What can Luca do?",
@@ -185,7 +185,7 @@
       },
       {
         "q": "What is the next step?",
-        "a": "The next step is a pilot with one client and a measurable comparison. You are welcome to book a conversation (https://cal.com/team/finrobotics/finrobotics) or write to us at paul.pronobis@finrobotics.de."
+        "a": "The next step is a pilot with one client and a measurable comparison. You are welcome to book a conversation (https://cal.com/team/finrobotics/finrobotics) or write to us at kontakt@finrobotics.de."
       }
     ]
   },
