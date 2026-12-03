@@ -41,7 +41,7 @@ export default function TeamTeaser() {
               <Card className="h-full">
                 <CardContent className="p-5 flex flex-col items-center text-center">
                   <Avatar className="w-20 h-20 mb-3 border border-border">
-                    <AvatarImage src={member.image} alt={member.name} />
+                    <AvatarImage src={member.image} alt={member.name} className="object-cover object-top" />
                     <AvatarFallback>{teamInitials(member.name)}</AvatarFallback>
                   </Avatar>
                   <p className="font-semibold text-foreground leading-snug">{member.name}</p>

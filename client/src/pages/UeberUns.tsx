@@ -107,7 +107,7 @@ export default function UeberUns() {
                   <Card className="h-full">
                     <CardContent className="p-6">
                       <Avatar className="w-24 h-24 mx-auto mb-4 border border-border">
-                        <AvatarImage src={member.image} alt={member.name} />
+                        <AvatarImage src={member.image} alt={member.name} className="object-cover object-top" />
                         <AvatarFallback>{teamInitials(member.name)}</AvatarFallback>
                       </Avatar>
                       <h3 className="text-xl font-semibold text-center mb-1">
