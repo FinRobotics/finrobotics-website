@@ -1,10 +1,10 @@
 import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Send, Bot } from "lucide-react";
+import { Send } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 // ─── Linkify helper: turns URLs and emails into clickable links ───
-function renderLinkedText(text: string, whatsappLabel: string): React.ReactNode[] {
+function renderLinkedText(text: string): React.ReactNode[] {
   const urlRegex = /(https?:\/\/[^\s,)]+)|([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g;
   const parts: React.ReactNode[] = [];
   let lastIndex = 0;
@@ -17,8 +17,7 @@ function renderLinkedText(text: string, whatsappLabel: string): React.ReactNode[
     const url = match[1];
     const email = match[2];
     if (url) {
-      // Make wa.me links show as "WhatsApp" label
-      const label = url.includes("wa.me") ? whatsappLabel : url.replace(/^https?:\/\//, "");
+      const label = url.replace(/^https?:\/\//, "");
       parts.push(
         <a key={match.index} href={url} target="_blank" rel="noopener noreferrer"
           className="text-secondary underline underline-offset-2 hover:text-secondary/80 break-all">
@@ -240,8 +239,8 @@ export default function HeroChatbot() {
     >
       {/* ── Header ── */}
       <div className="flex items-center gap-3 px-4 py-3 border-b border-border bg-primary/[0.03]">
-        <div className="w-9 h-9 rounded-full bg-secondary/15 flex items-center justify-center flex-shrink-0">
-          <Bot className="h-5 w-5 text-secondary" />
+        <div className="w-9 h-9 rounded-full bg-secondary/15 flex items-center justify-center flex-shrink-0 overflow-hidden">
+          <img src="/images/luca-mascot.webp" alt="" aria-hidden="true" width={36} height={36} className="h-8 w-8 object-contain" />
         </div>
         <div className="min-w-0">
           <p className="text-sm font-semibold text-foreground leading-tight truncate">
@@ -269,8 +268,8 @@ export default function HeroChatbot() {
               transition={{ duration: 0.3 }}
               className="flex gap-2 items-end"
             >
-              <div className="w-7 h-7 rounded-full bg-secondary/15 flex items-center justify-center flex-shrink-0">
-                <Bot className="h-4 w-4 text-secondary" />
+              <div className="w-7 h-7 rounded-full bg-secondary/15 flex items-center justify-center flex-shrink-0 overflow-hidden">
+                <img src="/images/luca-mascot.webp" alt="" aria-hidden="true" width={28} height={28} className="h-6 w-6 object-contain" />
               </div>
               <div className="bg-muted/60 rounded-2xl rounded-bl-md px-3.5 py-2.5 max-w-[85%] text-sm text-foreground leading-relaxed whitespace-pre-line">
                 {t("chatbot.welcome")}
@@ -279,7 +278,7 @@ export default function HeroChatbot() {
           )}
         </AnimatePresence>
 
-        {/* Quick-reply chips — hidden once user sends a free-text message */}
+        {/* Quick-reply chips, hidden once user sends a free-text message */}
         {showWelcome && visibleChips > 0 && !hasFreetextMessage && (
           <div className="flex flex-wrap gap-1.5 pl-9">
             {QUICK_REPLIES.slice(0, visibleChips).map((q, i) => {
@@ -328,11 +327,11 @@ export default function HeroChatbot() {
                 transition={{ duration: 0.25 }}
                 className="flex gap-2 items-end"
               >
-                <div className="w-7 h-7 rounded-full bg-secondary/15 flex items-center justify-center flex-shrink-0">
-                  <Bot className="h-4 w-4 text-secondary" />
+                <div className="w-7 h-7 rounded-full bg-secondary/15 flex items-center justify-center flex-shrink-0 overflow-hidden">
+                  <img src="/images/luca-mascot.webp" alt="" aria-hidden="true" width={28} height={28} className="h-6 w-6 object-contain" />
                 </div>
                 <div className="bg-muted/60 rounded-2xl rounded-bl-md px-3.5 py-2.5 max-w-[85%] text-sm text-foreground leading-relaxed whitespace-pre-line">
-                  {renderLinkedText(msg.text, t("chatbot.whatsappLink"))}
+                  {renderLinkedText(msg.text)}
                 </div>
               </motion.div>
             )
@@ -349,8 +348,8 @@ export default function HeroChatbot() {
               exit={{ opacity: 0 }}
               className="flex gap-2 items-end"
             >
-              <div className="w-7 h-7 rounded-full bg-secondary/15 flex items-center justify-center flex-shrink-0">
-                <Bot className="h-4 w-4 text-secondary" />
+              <div className="w-7 h-7 rounded-full bg-secondary/15 flex items-center justify-center flex-shrink-0 overflow-hidden">
+                <img src="/images/luca-mascot.webp" alt="" aria-hidden="true" width={28} height={28} className="h-6 w-6 object-contain" />
               </div>
               <div className="bg-muted/60 rounded-2xl rounded-bl-md px-4 py-3 flex gap-1">
                 <span className="w-1.5 h-1.5 rounded-full bg-muted-foreground/50 animate-bounce [animation-delay:0ms]" />

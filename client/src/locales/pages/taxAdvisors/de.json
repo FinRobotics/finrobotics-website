@@ -1,214 +1,119 @@
 {
   "hero": {
-    "badge": "Für Steuerberater & Kanzleien",
-    "title": "Digitale Mitarbeiter für die Steuerberatung der Zukunft",
-    "subtitle": "Ein KI-Agent pro Mandant — Ihr digitaler Mitarbeiter, der selbstständig kommuniziert, Belege einfordert und bucht. Per WhatsApp oder E-Mail. Im Auftrag Ihrer Kanzlei.",
+    "badge": "Für Steuerberater und Kanzleien",
+    "title": "Luca. Ihr digitaler Mitarbeiter.",
+    "subtitle": "Luca bereitet Mandantenanlage, Bankanbindung, Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft die Ergebnisse und gibt die vorgesehenen Schritte frei.",
     "badges": {
       "gobd": "GoBD-konform",
-      "servers": "Deutsche Server"
-    },
-    "dashboard": {
-      "title": "Kanzlei Müller Dashboard",
-      "subtitle": "Kommunikation & Nachverfolgung",
-      "live": "Live",
-      "entries": [
-        {
-          "channel": "WhatsApp aktiv",
-          "status": "letzte Nachricht: vor 2h"
-        },
-        {
-          "channel": "E-Mail aktiv",
-          "status": "letzte Nachricht: vor 37m"
-        },
-        {
-          "channel": "WhatsApp aktiv",
-          "status": "Antwort ausstehend seit 1d"
-        }
-      ]
+      "servers": "KI-Verarbeitung in der EU"
     }
   },
   "pain": {
-    "title": "80% der Mandantenanfragen sind Routine",
-    "subtitle": "Ihr Team verbringt Stunden mit Kommunikation statt mit Steuerberatung.",
+    "title": "Wiederkehrende Handgriffe im Buchungsalltag",
+    "subtitle": "Luca setzt dort an, wo Ihr Team dieselben Schritte bei Mandat nach Mandat wiederholt.",
     "items": [
       {
         "title": "Fehlende Belege nachfordern",
-        "description": "Belege fehlen regelmäßig — und Ihr Team muss jeden Mandanten manuell erinnern."
+        "description": "Luca bereitet die Beleganforderung vor. Ihre Kanzlei gibt den Versand frei. Der Mandant wird per E-Mail erreicht."
       },
       {
-        "title": "Statusfragen beantworten",
-        "description": "\"Wo steht meine Buchhaltung?\" gehört zu den häufigsten Anfragen in der Kanzlei."
+        "title": "Zahlungen ohne klare Zuordnung",
+        "description": "Luca gleicht Bankumsätze mit Rechnungen ab und schlägt eine Zuordnung vor. Ihre Kanzlei prüft den Vorschlag."
       },
       {
-        "title": "Fristenerinnerungen senden",
-        "description": "Fristen im Blick behalten und Erinnerungen verschicken kostet täglich wertvolle Zeit."
+        "title": "Kontierung nachvollziehbar machen",
+        "description": "Luca begründet jeden Kontierungsvorschlag und teilt Beträge auf mehrere Konten je Steuersatz auf. Ihre Kanzlei gibt frei."
       }
     ]
   },
   "communication": {
-    "title": "Ihr Agent kommuniziert. Im Namen Ihrer Kanzlei.",
+    "title": "Luca bereitet vor. Ihre Kanzlei gibt frei.",
     "onBehalf": "FinRobotics im Auftrag von Kanzlei Müller",
-    "whatsapp": {
-      "lastSeen": "zuletzt aktiv gerade eben",
-      "request": "Guten Morgen Herr Weber, uns fehlt noch der Bewirtungsbeleg vom 14.02. Können Sie den kurz abfotografieren?",
-      "attachment": "📸 Bewirtungsbeleg_Restaurant_Löwen.jpg",
-      "confirmation": "Perfekt, 142,50€ Restaurant Löwen, als Bewirtungskosten verbucht. ✅"
+    "approval": {
+      "badge": "Wartet auf Ihre Freigabe",
+      "status": "Beleganforderung an den Mandanten",
+      "title": "Fehlenden Beleg per E-Mail anfragen",
+      "body": "Luca hat die Nachricht und den Empfänger vorbereitet. Nach Ihrer Freigabe wird die E-Mail versendet.",
+      "to": "An: finance@restaurant-beispiel.example",
+      "approve": "Freigeben",
+      "reject": "Ablehnen"
     },
     "email": {
       "fromLabel": "Von",
       "subjectLabel": "Betreff",
-      "subject": "Fehlender Bewirtungsbeleg vom 14.02.",
-      "greeting": "Guten Morgen Herr Weber,",
-      "body1": "für die vollständige Buchhaltung fehlt uns noch der Bewirtungsbeleg vom 14.02.",
-      "body2": "Antworten Sie einfach auf diese E-Mail mit dem Beleg-Foto. Wir erfassen den Beleg automatisch und ordnen ihn direkt zu.",
-      "closing": "Vielen Dank und beste Grüße"
+      "subject": "Unterlagen zu Rechnung 2024-184",
+      "greeting": "Guten Tag,",
+      "body1": "Im Auftrag Ihrer Steuerkanzlei bitten wir um den Beleg zu der Rechnung vom 12. November.",
+      "body2": "Sie können den Beleg als Antwort auf diese E-Mail senden.",
+      "closing": "Mit freundlichen Grüßen"
     },
-    "channelNote": "WhatsApp oder E-Mail — Ihre Mandanten wählen den bevorzugten Kanal."
+    "channelNote": "Luca bereitet die Nachricht vor. Nach Freigabe durch die Kanzlei wird sie per E-Mail versendet."
   },
   "onboarding": {
-    "title": "In 3 Schritten live",
+    "title": "So starten Sie mit Luca",
     "steps": [
       {
         "title": "Mandant anlegen",
-        "description": "Rechtsform, Kontenrahmen und USt-Rhythmus auswählen — der Rest ist vorbereitet.",
+        "description": "Im Gespräch legt Luca den Mandanten an. Ihre Kanzlei prüft die Angaben und gibt frei.",
         "details": [
-          "Rechtsform",
-          "Kontenrahmen",
-          "USt-Rhythmus"
+          "Angaben im Gespräch erfassen",
+          "Freigabe durch die Kanzlei",
+          "Mandant ist angelegt"
         ]
       },
       {
-        "title": "Kommunikationskanal wählen",
-        "description": "WhatsApp oder E-Mail einrichten — je nachdem, wie Ihr Mandant am liebsten kommuniziert.",
+        "title": "Bankanbindung vorbereiten",
+        "description": "Luca bereitet die Einladung vor. Ihre Kanzlei gibt den Versand frei. Der Mandant verbindet das Geschäftskonto selbst.",
         "details": [
-          "WhatsApp verbinden",
-          "E-Mail aktivieren",
-          "Branding der Kanzlei"
+          "Einladung vorbereiten",
+          "Freigabe durch die Kanzlei",
+          "Mandant verbindet das Konto"
         ]
       },
       {
-        "title": "Agent arbeitet proaktiv",
-        "description": "Der Agent kommuniziert automatisch, fordert Belege nach und hält Mandanten auf Kurs.",
+        "title": "Prüfung und Pilot",
+        "description": "Luca bereitet Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft. Als Nächstes eignet sich ein Pilot mit einem Mandanten und einem messbaren Vergleich.",
         "details": [
-          "Belege nachfordern",
-          "Fristen erinnern",
-          "Status-Updates senden"
+          "Vorschläge mit Begründung",
+          "Prüfung und Freigabe durch die Kanzlei",
+          "Pilot mit einem Mandanten"
         ]
       }
     ]
   },
   "features": {
-    "title": "Was den FinRobotics Agent besonders macht",
+    "title": "Was Luca heute übernimmt",
     "items": [
       {
-        "title": "Proaktiv",
-        "description": "Meldet sich von selbst bei Mandanten — keine manuelle Nachverfolgung mehr."
+        "title": "Kontierung mit Begründung",
+        "description": "Luca schlägt die Kontierung vor, begründet sie und teilt Beträge auf mehrere Konten je Steuersatz auf. Ihre Kanzlei prüft den Vorschlag."
       },
       {
-        "title": "Interaktiv",
-        "description": "Mandanten antworten direkt per WhatsApp oder E-Mail und erhalten sofort Rückmeldung."
+        "title": "Bankumsätze abgleichen",
+        "description": "Luca gleicht Bankumsätze mit Rechnungen ab und schlägt eine Zuordnung vor."
       },
       {
-        "title": "Lernfähig",
-        "description": "Erkennt Muster je Mandant und verbessert Buchungsvorschläge mit jeder Interaktion."
+        "title": "Fehlende Belege anfragen",
+        "description": "Nach Freigabe der Kanzlei fragt Luca fehlende Belege per E-Mail an. Er kann auch Fakten erfragen, die der Beleg nicht zeigt."
       },
       {
-        "title": "Isoliert",
-        "description": "Jeder Mandant hat einen eigenen Agenten — ohne Datenvermischung zwischen Mandaten."
+        "title": "Zahlungslisten und DATEV",
+        "description": "Luca bereitet Zahlungslisten zur Freigabe vor. Die Freigabe bei der Bank erfolgt durch die Kanzlei. Danach erstellt Luca ein Übergabepaket an DATEV. DATEV bleibt das Buchhaltungssystem."
       }
     ]
-  },
-  "transparency": {
-    "title": "Volle Transparenz. Jede Buchung nachvollziehbar.",
-    "subtitle": "Die häufigste Frage: „Kann ich der KI vertrauen?\" — Unsere Antwort: Sie müssen nicht vertrauen. Sie können prüfen.",
-    "items": [
-      {
-        "title": "Buchungsbegründung",
-        "description": "Jede Buchung kommt mit einer klaren Begründung. Der Agent erklärt, warum er so gebucht hat — nachvollziehbar und prüfbar.",
-        "example": "„Bewirtungskosten, weil Restaurant + Teilnehmerliste erkannt“"
-      },
-      {
-        "title": "Konfidenz-Score",
-        "description": "Jede Buchung hat einen Konfidenz-Wert. Ab 90%+ wird automatisch gebucht, darunter zur Prüfung markiert. Sie sehen immer, wie sicher sich die KI ist.",
-        "example": "Konfidenz: 94% → automatisch gebucht"
-      },
-      {
-        "title": "Audit Trail",
-        "description": "Lückenlose Dokumentation: Wer hat was wann gebucht oder freigegeben. GoBD-konform und revisionssicher.",
-        "example": "Agent → gebucht am 14.02. um 09:12 Uhr"
-      }
-    ],
-    "mockup": {
-      "title": "Buchungsdetail",
-      "status": "Automatisch gebucht",
-      "receiptLabel": "Beleg",
-      "receipt": "Restaurant Löwen, 142,50 €",
-      "accountLabel": "Konto",
-      "account": "4650 · Bewirtungskosten",
-      "clientLabel": "Mandant",
-      "reasoningLabel": "Buchungsbegründung",
-      "reasoning": "<highlight>Bewirtungskosten</highlight> — Restaurant-Rechnung erkannt, Teilnehmerliste im Beleg vorhanden. Betrag 142,50 € auf Konto 4650 gebucht. Vorsteuer 19% = 22,77 € separat erfasst.",
-      "confidenceLabel": "Konfidenz-Score",
-      "confidenceRule": "≥ 90% → automatisch gebucht · < 90% → zur manuellen Prüfung",
-      "auditLabel": "Audit Trail",
-      "audit": [
-        {
-          "time": "14.02.2025, 08:47",
-          "event": "Beleg empfangen via WhatsApp",
-          "actor": "Weber GmbH"
-        },
-        {
-          "time": "14.02.2025, 08:47",
-          "event": "OCR & Klassifikation abgeschlossen",
-          "actor": "Agent"
-        },
-        {
-          "time": "14.02.2025, 08:47",
-          "event": "Buchung erstellt (Konfidenz: 94%)",
-          "actor": "Agent"
-        },
-        {
-          "time": "14.02.2025, 09:12",
-          "event": "Buchung automatisch bestätigt",
-          "actor": "System"
-        }
-      ]
-    }
   },
   "security": {
-    "title": "Ihre Daten. In Deutschland. Geschützt.",
+    "title": "Ihre Mandantendaten. In der EU. Geschützt.",
     "items": [
-      "Deutsche Rechenzentren",
-      "DSGVO-konform",
+      "KI-Verarbeitung in der EU",
+      "Zero Data Retention",
+      "Zertifiziert nach ISO/IEC 42001:2023",
       "Verschlüsselte Kommunikation",
-      "GoBD-konform",
-      "Keine US-Cloud"
+      "Keine US-Cloud für KI und Mandantendaten"
     ]
   },
-  "comparison": {
-    "title": "Klassische Software vs. FinRobotics Agent",
-    "headers": {
-      "feature": "Feature",
-      "classic": "Klassische Software",
-      "finrobotics": "FinRobotics"
-    },
-    "rows": [
-      "Proaktive Mandantenkommunikation",
-      "24/7 Erreichbarkeit",
-      "WhatsApp & E-Mail Integration",
-      "Mandantenindividuelle Agenten",
-      "Setup-Zeit",
-      "Lernfähig pro Mandant",
-      "DATEV-kompatibel"
-    ],
-    "values": {
-      "hoursDays": "Stunden–Tage",
-      "threeMinutes": "3 Minuten",
-      "partial": "Teilweise"
-    }
-  },
   "cta": {
-    "title": "Demo für Ihre Kanzlei vereinbaren",
-    "text": "In einem persönlichen Gespräch zeigen wir Ihnen, wie FinRobotics in Ihre Kanzlei passt und welche Mandate zuerst profitieren."
+    "title": "Pilot mit einem Mandanten vereinbaren",
+    "text": "Im Gespräch klären wir den nächsten Schritt: ein Pilot mit einem Mandanten und einem messbaren Vergleich. Wir geben keine festen Versprechen zu Zeit oder Kosten."
   }
 }

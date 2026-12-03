@@ -2,11 +2,12 @@ import type { TFunction } from "i18next";
 import { DEFAULT_LANG, LANGUAGES, localizedPath, type Lang } from "./languages";
 
 export const SITE_URL = "https://finrobotics.de";
+export const OG_IMAGE_URL = `${SITE_URL}/images/og-image.png`;
 
 /**
  * Every public page, in every language. Used for the browser tab title, the
  * pre-rendered HTML files (scripts/prerender.mjs) and the sitemap.
- * `titleKey` is the translation used as the page title ("<title> – FinRobotics");
+ * `titleKey` is the translation used as the page title ("<title>: FinRobotics");
  * the home page uses meta.title instead.
  */
 export const PAGES = [
@@ -23,6 +24,7 @@ export const OG_LOCALES: Record<Lang, string> = { de: "de_DE", en: "en_GB", it: 
 export interface PageHead {
   title: string;
   description: string;
+  keywords: string;
   ogTitle: string;
   ogDescription: string;
   twitterTitle: string;
@@ -36,15 +38,16 @@ export function pageHead(t: TFunction, path: string): PageHead {
     return {
       title: t("meta.title"),
       description: t("meta.description"),
+      keywords: t("meta.keywords"),
       ogTitle: t("meta.ogTitle"),
       ogDescription: t("meta.ogDescription"),
       twitterTitle: t("meta.twitterTitle"),
       twitterDescription: t("meta.twitterDescription"),
     };
   }
-  const title = `${t(page.titleKey)} – FinRobotics`;
+  const title = `${t(page.titleKey)}: FinRobotics`;
   const ogDescription = t("meta.ogDescription");
-  return { title, description: t("meta.description"), ogTitle: title, ogDescription, twitterTitle: title, twitterDescription: ogDescription };
+  return { title, description: t("meta.description"), keywords: t("meta.keywords"), ogTitle: title, ogDescription, twitterTitle: title, twitterDescription: ogDescription };
 }
 
 /** Absolute URL of a page in a language, e.g. https://finrobotics.de/en/kontakt */

@@ -1,9 +1,9 @@
 {
   "hero": {
     "imageAlt": "NOI Techpark Bolzano con panorama alpino",
-    "badge": "NOI Techpark Bolzano · iNEST Accelerator 2025",
+    "badge": "iNEST Accelerator 2025",
     "title": "Nati all'incrocio tra scienza e innovazione.",
-    "subtitle": "FinRobotics è uno spin-off della Libera Università di Bolzano. Sviluppiamo agenti di IA che sollevano consulenti fiscali, studi di contabilità e imprenditori dal lavoro di routine."
+    "subtitle": "FinRobotics è uno spin-off della Libera Università di Bolzano. Con Luca sviluppiamo un collaboratore digitale che supporta gli studi fiscali nel lavoro preparatorio."
   },
   "origin": {
     "title": "Da dove veniamo",
@@ -11,14 +11,14 @@
     "research": "FinRobotics nasce dalla ricerca in contabilità e intelligenza artificiale presso la <hl>Libera Università di Bolzano</hl>. La domanda che ci ha spinti: perché consulenti fiscali, contabili e imprenditori passano ancora ore su attività di routine che un'IA potrebbe svolgere?",
     "campusAlt": "Campus del NOI Techpark con vista sulle Alpi",
     "plazaAlt": "Piazza del NOI Techpark con la scultura NOI",
-    "location": "La nostra sede è il <hl>NOI Techpark</hl> di Bolzano, il polo dell'innovazione dell'Alto Adige. Come parte del <hl>programma iNEST Accelerator</hl> (finanziato dal PNRR) riceviamo coaching mirato, accesso a investitori e una rete di ricercatori e fondatori nel Nord-Est italiano.",
+    "location": "Come parte del <hl>programma iNEST Accelerator</hl> (finanziato dal PNRR) riceviamo coaching mirato, accesso a investitori e una rete di ricercatori e fondatori nel nord-est Italia.",
     "funding": "Con un contributo alla ricerca FSE+ abbiamo gettato le basi. Ora portiamo la nostra tecnologia agli studi, agli uffici e alle imprese che ne hanno più bisogno."
   },
   "mission": {
     "title": "La nostra missione",
-    "p1": "L'80% del lavoro contabile è routine: raccogliere documenti, abbinarli, registrarli, sollecitarli. Che sia in uno studio, in un ufficio contabile o nella propria impresa. È tempo che manca per le cose più importanti.",
-    "p2": "Costruiamo agenti di IA che si fanno carico di questo lavoro. Non come uno strumento passivo che attende input, ma come un collaboratore digitale proattivo che comunica in autonomia, richiede i documenti e prepara proposte di registrazione.",
-    "goal": "Il nostro obiettivo: meno burocrazia. Più tempo per ciò che conta."
+    "p1": "Gran parte del lavoro contabile è di routine. Questo richiede tempo che può mancare per la verifica da parte dello studio.",
+    "p2": "Luca prepara questo lavoro preliminare. Lo studio verifica i risultati e approva.",
+    "goal": "La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale."
   },
   "differentiators": {
     "title": "Cosa ci distingue",
@@ -26,15 +26,15 @@
     "items": [
       {
         "title": "La ricerca incontra la pratica",
-        "description": "La nostra tecnologia non nasce nel vuoto. Si basa su anni di ricerca in contabilità e IA presso la Libera Università di Bolzano e viene validata direttamente sul mercato."
+        "description": "Il lavoro nasce dalla ricerca in contabilità e IA presso la Libera Università di Bolzano e viene verificato nella pratica."
       },
       {
-        "title": "Server in Germania. Conforme ai GoBD.",
-        "description": "Tutti i dati restano su server tedeschi. I nostri agenti di IA operano fin dall'inizio in conformità ai GoBD e soddisfano i requisiti dell'amministrazione finanziaria tedesca."
+        "title": "Dati dei clienti nell'UE. Conformità alla GoBD, i principi tedeschi sulla tenuta digitale delle scritture.",
+        "description": "L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione duratura dei contenuti IA (Zero Data Retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023."
       },
       {
-        "title": "Proattivi, non passivi",
-        "description": "La nostra IA non aspetta input. Richiede i documenti in autonomia, comunica con i clienti via WhatsApp o e-mail e prepara proposte di registrazione."
+        "title": "Preparare, verificare, approvare",
+        "description": "Luca prepara richieste di documenti, registrazioni e riconciliazioni. L'invio ai clienti avviene via e-mail dopo l'approvazione dello studio."
       }
     ]
   },
@@ -44,16 +44,20 @@
     "linkedinLabel": "Profilo LinkedIn di {{name}}",
     "members": [
       {
-        "role": "Fondatore & Strategia",
+        "role": "Cofondatore · Contabilità & Strategia",
         "description": "Professore di Accounting e IA presso la Libera Università di Bolzano. Unisce la ricerca accademica alla pratica imprenditoriale."
       },
       {
-        "role": "IA & Architettura",
+        "role": "Cofondatore · IA & Architettura",
         "description": "Senior architect con 18 anni di esperienza nell'IT. ML/IA nel settore finanziario. Associate Professor di ML presso ESCP Parigi."
       },
       {
-        "role": "Operations & Data Engineering",
-        "description": "Specialista in data engineering e IA. Certificato IHK come Master Professional, Business Data Professional e Big Data Engineer."
+        "role": "Analisi dei dati & implementazione",
+        "description": "Machine learning e modelli statistici. Segue progetti con studi tributari tedeschi. Attualmente iscritto al master in Data Analytics for Economics and Management presso la Libera Università di Bolzano."
+      },
+      {
+        "role": "Finanza & pratica degli studi italiani",
+        "description": "Ingegnere e CFA charterholder. Esperienza in fondi di investimento e ottimizzazione dei processi presso le Nazioni Unite. Attualmente iscritto al master in Data Analytics for Economics and Management presso la Libera Università di Bolzano."
       }
     ]
   },
@@ -63,27 +67,22 @@
       {
         "year": "2024",
         "title": "Progetto di ricerca",
-        "event": "Avvio come progetto di ricerca presso la Libera Università di Bolzano. Contributo FSE+ per l'automazione contabile basata sull'IA."
+        "event": "Avvio come progetto di ricerca presso la Libera Università di Bolzano, con un contributo FSE+."
       },
       {
         "year": "2025",
         "title": "iNEST Accelerator",
-        "event": "Ammissione al programma iNEST Accelerator dell'università. Sviluppo dell'architettura multi-agente."
+        "event": "Ammissione al programma iNEST Accelerator dell'università."
       },
       {
         "year": "2026",
-        "title": "Fase pilota",
-        "event": "Primi progetti pilota con studi e imprese. Lancio della piattaforma con integrazione bancaria e comunicazione proattiva."
-      },
-      {
-        "year": "Futuro",
-        "title": "Crescita",
-        "event": "Espansione nell'area DACH. Mercati internazionali. Creazione di un ecosistema per la consulenza fiscale digitale."
+        "title": "Pilota",
+        "event": "Il passo successivo è un pilota con un cliente e un confronto misurabile. Luca prepara, lo studio verifica e approva."
       }
     ]
   },
   "cta": {
     "title": "Parliamone",
-    "text": "Vuole automatizzare la Sua contabilità? Che si tratti di uno studio, di un ufficio contabile o di un'impresa. Le mostriamo come."
+    "text": "Desidera provare Luca nel Suo studio? Siamo lieti di fissare un colloquio su un pilota con un cliente."
   }
 }

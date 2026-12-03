@@ -7,7 +7,7 @@ export default function AGBEn() {
       {/* § 1 Scope */}
       <h2 className="text-xl font-semibold mt-8 mb-4">§ 1 Scope</h2>
       <p className="text-muted-foreground mb-4">
-        (1) These terms of use (hereinafter "Terms and Conditions") apply to all contracts between FinRobotics, represented by Prof. Dr. Paul Pronobis, c/o Free University of Bozen-Bolzano, Universitätsplatz 1, 39100 Bozen-Bolzano, South Tyrol, Italy (hereinafter "Provider"), and the respective tax advisory firm, business or self-employed person (hereinafter "Customer") concerning the use of the FinRobotics platform and its AI agents.
+        (1) These terms of use (hereinafter "Terms and Conditions") apply to all contracts between FinRobotics GmbH i.G., represented by its managing director Tobias Ferguson-Lämmle, Pforzheimer Str. 112, 76275 Ettlingen, Germany (hereinafter "Provider"), and the respective tax advisory firm, business or self-employed person (hereinafter "Customer") concerning the use of the FinRobotics platform and its AI agents.
       </p>
       <p className="text-muted-foreground mb-4">
         (2) These Terms and Conditions are addressed exclusively to entrepreneurs within the meaning of § 14 BGB (German Civil Code) or Art. 2082 Codice Civile (Italian Civil Code), in particular tax advisory firms, businesses and self-employed persons. FinRobotics does not offer services to consumers.
@@ -24,7 +24,7 @@ export default function AGBEn() {
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Automated bank data synchronisation via PSD2 Open Banking</li>
         <li>Categorisation and matching of bank transactions</li>
-        <li>Automated client communication (WhatsApp, email)</li>
+        <li>Preparation of client communication by email after approval by the firm</li>
         <li>Processing and matching of receipts</li>
         <li>Preparation of preliminary bookkeeping documents</li>
       </ul>
@@ -60,7 +60,7 @@ export default function AGBEn() {
       </p>
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Linking bank accounts via PSD2 Open Banking</li>
-        <li>Automated communication via WhatsApp or email</li>
+        <li>Communication with clients by email after approval by the firm</li>
         <li>Processing of receipts and financial data</li>
       </ul>
       <p className="text-muted-foreground mb-4">
@@ -139,7 +139,7 @@ export default function AGBEn() {
         (1) For Customers with their registered office in Germany or another EU Member State (except Italy), the law of the Federal Republic of Germany shall apply, excluding the UN Convention on Contracts for the International Sale of Goods (CISG). For Customers with their registered office in Italy, Italian law shall apply. The choice of law is made pursuant to Art. 3 of Regulation (EC) No 593/2008 (Rome I).
       </p>
       <p className="text-muted-foreground mb-4">
-        (2) The exclusive place of jurisdiction for all disputes arising out of or in connection with this contract is Bozen-Bolzano (Italy), to the extent permitted by law. For Customers with their registered office in Germany, Karlsruhe may also be agreed as the place of jurisdiction.
+        (2) The exclusive place of jurisdiction for all disputes arising out of or in connection with this contract is Karlsruhe, Germany, to the extent permitted by law.
       </p>
       <p className="text-muted-foreground mb-4">
         (3) Should individual provisions of these Terms and Conditions be or become invalid in whole or in part, this shall not affect the validity of the remaining provisions. The invalid provision shall be replaced by a provision that comes closest to the economic purpose of the invalid provision (severability clause).
@@ -149,7 +149,7 @@ export default function AGBEn() {
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">
-        <em>Last updated: March 2026</em>
+        <em>Last updated: December 2026</em>
       </p>
     </div>
   );

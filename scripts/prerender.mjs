@@ -1,7 +1,7 @@
 /**
  * Runs after `vite build`. For every page in every language it writes a ready-made
  * HTML file (real content + translated <head>, canonical and hreflang tags), so
- * search engines and link previews (WhatsApp, LinkedIn…) see the right language
+ * search engines and social link previews see the right language
  * without running JavaScript. Also writes sitemap.xml with all language versions.
  *
  *   /            -> dist/public/index.html        /en/          -> dist/public/en/index.html
@@ -62,6 +62,7 @@ function pageHtml(lang, pagePath, { html, head }) {
   out = replaceOnce(out, /<title>[^<]*<\/title>/, `<title>${esc(head.title)}</title>`, "<title>");
   const meta = [
     [/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${esc(head.description)}" />`],
+    [/<meta name="keywords" content="[^"]*" \/>/, `<meta name="keywords" content="${esc(head.keywords)}" />`],
     [/<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${esc(head.ogTitle)}" />`],
     [/<meta property="og:description" content="[^"]*" \/>/, `<meta property="og:description" content="${esc(head.ogDescription)}" />`],
     [/<meta property="og:locale" content="[^"]*" \/>/, `<meta property="og:locale" content="${OG_LOCALES[lang]}" />`],

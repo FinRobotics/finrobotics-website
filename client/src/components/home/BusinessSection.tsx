@@ -3,7 +3,6 @@ import { useTranslation } from "react-i18next";
 import type { ParseKeys } from "i18next";
 import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
-import HeroChatbot from "@/components/HeroChatbot";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { Camera, Building2, Bot, BarChart3, MessageSquare, FileOutput, Check, ArrowRight, Shield } from "lucide-react";
@@ -111,8 +110,7 @@ export default function BusinessSection() {
           </div>
 
       <div className="container mt-16">
-        <div className="grid lg:grid-cols-[1fr_auto] gap-12 items-start">
-          <div>
+        <div>
             <h3 className="text-2xl font-semibold text-foreground mb-2">{t("home.features.title")}</h3>
             <p className="text-muted-foreground mb-10">{t("home.features.subtitle")}</p>
 
@@ -159,10 +157,6 @@ export default function BusinessSection() {
                 {t("home.deliverables.legalNote")}
               </p>
             </motion.div>
-          </div>
-          <div className="flex justify-center lg:justify-end">
-            <HeroChatbot />
-          </div>
         </div>
       </div>
 
@@ -200,7 +194,8 @@ export default function BusinessSection() {
             </motion.div>
 
             {/* Nächster Schritt für Unternehmen (sie kommen über ihre Kanzlei) */}
-            <div className="max-w-3xl mx-auto mt-12 rounded-xl border border-border bg-background p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6">
+            <Card className="max-w-3xl mx-auto mt-12">
+              <CardContent className="p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6">
               <div className="flex-1">
                 <h3 className="text-lg font-semibold text-foreground mb-1">{t("home.businessCta.title")}</h3>
                 <p className="text-muted-foreground text-sm">{t("home.businessCta.text")}</p>
@@ -211,7 +206,8 @@ export default function BusinessSection() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-            </div>
+              </CardContent>
+            </Card>
           </div>
       </div>
     </section>

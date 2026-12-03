@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Contact us",
-    "subtitle": "Got questions about FinRobotics? Would you like a demo? We look forward to hearing from you."
+    "subtitle": "Do you have questions about FinRobotics? We are happy to arrange an initial meeting about a pilot with one client."
   },
   "mail": {
     "defaultSubject": "Contact request via finrobotics.de",
@@ -9,10 +9,10 @@
     "email": "Email",
     "company": "Company"
   },
-  "toast": "Email client opened! Alternatively, write to us directly at paul.pronobis@finrobotics.de",
+  "toast": "Email client opened! Alternatively, write to us directly at kontakt@finrobotics.de",
   "success": {
     "title": "Your email client has been opened!",
-    "text": "Please send the pre-filled email. If your email client didn't open, write to us directly at <link>paul.pronobis@finrobotics.de</link>",
+    "text": "Please send the pre-filled email. If your email client did not open, write to us directly at <link>kontakt@finrobotics.de</link>",
     "again": "Send another message"
   },
   "form": {
@@ -25,7 +25,7 @@
     "company": "Company (optional)",
     "companyPlaceholder": "Your company",
     "subject": "Subject",
-    "subjectPlaceholder": "What's it about?",
+    "subjectPlaceholder": "What is it about?",
     "message": "Message",
     "messagePlaceholder": "Your message to us...",
     "sending": "Sending...",
@@ -33,24 +33,20 @@
   },
   "info": {
     "title": "Contact information",
-    "text": "We're here to help. Get in touch via the form or directly by email.",
+    "text": "We are here to help. Get in touch via the form or directly by email.",
     "items": [
       {
         "title": "Email",
-        "value": "paul.pronobis@finrobotics.de"
+        "value": "kontakt@finrobotics.de"
       },
       {
         "title": "Address",
-        "value": "Free University of Bozen-Bolzano, South Tyrol, Italy"
-      },
-      {
-        "title": "Response time",
-        "value": "Within 24 hours"
+        "value": "FinRobotics GmbH i.G., Pforzheimer Str. 112, 76275 Ettlingen, Germany"
       }
     ]
   },
-  "demo": {
-    "title": "Free demo",
-    "text": "In a personal conversation, we'll show you how FinRobotics fits into your firm and which clients will benefit first."
+  "pilot": {
+    "title": "Initial meeting about the pilot",
+    "text": "In a personal initial meeting we clarify the next step: a pilot with one client and a measurable comparison."
   }
 }

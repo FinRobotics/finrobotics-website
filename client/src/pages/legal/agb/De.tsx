@@ -7,7 +7,7 @@ export default function AGBDe() {
       {/* § 1 Geltungsbereich */}
       <h2 className="text-xl font-semibold mt-8 mb-4">§ 1 Geltungsbereich</h2>
       <p className="text-muted-foreground mb-4">
-        (1) Diese Nutzungsbedingungen (nachfolgend „AGB") gelten für sämtliche Verträge zwischen FinRobotics, vertreten durch Prof. Dr. Paul Pronobis, c/o Freie Universität Bozen, Universitätsplatz 1, 39100 Bozen, Südtirol, Italien (nachfolgend „Anbieter"), und der jeweiligen Steuerberatungskanzlei, dem Unternehmen oder Selbstständigen (nachfolgend „Kunde") über die Nutzung der FinRobotics-Plattform und deren KI-Agenten.
+        (1) Diese Nutzungsbedingungen (nachfolgend „AGB") gelten für sämtliche Verträge zwischen FinRobotics GmbH i.G., vertreten durch den Geschäftsführer Tobias Ferguson-Lämmle, Pforzheimer Str. 112, 76275 Ettlingen, Deutschland (nachfolgend „Anbieter"), und der jeweiligen Steuerberatungskanzlei, dem Unternehmen oder Selbstständigen (nachfolgend „Kunde") über die Nutzung der FinRobotics-Plattform und deren KI-Agenten.
       </p>
       <p className="text-muted-foreground mb-4">
         (2) Diese AGB richten sich ausschließlich an Unternehmer im Sinne des § 14 BGB bzw. Art. 2082 Codice Civile, insbesondere Steuerberatungskanzleien, Unternehmen und Selbstständige. FinRobotics bietet keine Leistungen für Verbraucher an.
@@ -24,7 +24,7 @@ export default function AGBDe() {
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Automatisierte Bankdatensynchronisation über PSD2 Open Banking</li>
         <li>Kategorisierung und Zuordnung von Banktransaktionen</li>
-        <li>Automatisierte Mandantenkommunikation (WhatsApp, E-Mail)</li>
+        <li>Vorbereitung der Mandantenkommunikation per E-Mail nach Freigabe durch die Kanzlei</li>
         <li>Belegverarbeitung und -zuordnung</li>
         <li>Erstellung vorbereitender Buchhaltungsunterlagen</li>
       </ul>
@@ -60,7 +60,7 @@ export default function AGBDe() {
       </p>
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Die Verknüpfung von Bankkonten über PSD2 Open Banking</li>
-        <li>Die automatisierte Kommunikation über WhatsApp oder E-Mail</li>
+        <li>Die Kommunikation mit Mandanten per E-Mail nach Freigabe durch die Kanzlei</li>
         <li>Die Verarbeitung von Belegen und Finanzdaten</li>
       </ul>
       <p className="text-muted-foreground mb-4">
@@ -139,7 +139,7 @@ export default function AGBDe() {
         (1) Für Kunden mit Sitz in Deutschland oder einem anderen EU-Mitgliedstaat (außer Italien) gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts (CISG). Für Kunden mit Sitz in Italien gilt italienisches Recht. Die Rechtswahl erfolgt gemäß Art. 3 der Verordnung (EG) Nr. 593/2008 (Rom I).
       </p>
       <p className="text-muted-foreground mb-4">
-        (2) Ausschließlicher Gerichtsstand für alle Streitigkeiten aus oder im Zusammenhang mit diesem Vertrag ist Bozen (Italien), soweit gesetzlich zulässig. Bei Kunden mit Sitz in Deutschland kann auch der Gerichtsstand Karlsruhe vereinbart werden.
+        (2) Ausschließlicher Gerichtsstand für alle Streitigkeiten aus oder im Zusammenhang mit diesem Vertrag ist Karlsruhe, soweit gesetzlich zulässig.
       </p>
       <p className="text-muted-foreground mb-4">
         (3) Sollten einzelne Bestimmungen dieser AGB ganz oder teilweise unwirksam sein oder werden, so wird die Wirksamkeit der übrigen Bestimmungen hierdurch nicht berührt. Anstelle der unwirksamen Bestimmung gilt eine Regelung, die dem wirtschaftlichen Zweck der unwirksamen Bestimmung am nächsten kommt (salvatorische Klausel).
@@ -149,7 +149,7 @@ export default function AGBDe() {
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">
-        <em>Stand: März 2026</em>
+        <em>Stand: Dezember 2026</em>
       </p>
     </div>
   );

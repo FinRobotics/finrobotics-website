@@ -1,11 +1,12 @@
 {
   "meta": {
-    "title": "FinRobotics – Collaboratori digitali per la consulenza fiscale del futuro",
-    "description": "Un agente IA per ogni cliente — il Suo collaboratore digitale che comunica in autonomia, richiede i documenti e li registra. Via WhatsApp o e-mail. Per conto del Suo studio.",
-    "ogTitle": "FinRobotics – Collaboratori digitali per la consulenza fiscale del futuro",
-    "ogDescription": "Un agente IA per ogni cliente — il Suo collaboratore digitale che comunica in autonomia, richiede i documenti e li registra. Via WhatsApp o e-mail. Per conto del Suo studio.",
-    "twitterTitle": "FinRobotics – Collaboratori digitali per la consulenza fiscale del futuro",
-    "twitterDescription": "Un agente IA per ogni cliente — il Suo collaboratore digitale che comunica in autonomia, richiede i documenti e li registra. Via WhatsApp o e-mail. Per conto del Suo studio."
+    "title": "FinRobotics: Collaboratori digitali per la consulenza fiscale",
+    "description": "Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica e approva. Elaborazione IA nell'UE. DATEV resta il sistema di contabilità.",
+    "ogTitle": "FinRobotics: Collaboratori digitali per la consulenza fiscale",
+    "ogDescription": "Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica e approva. Elaborazione IA nell'UE. DATEV resta il sistema di contabilità.",
+    "twitterTitle": "FinRobotics: Collaboratori digitali per la consulenza fiscale",
+    "twitterDescription": "Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica e approva. Elaborazione IA nell'UE. DATEV resta il sistema di contabilità.",
+    "keywords": "studio fiscale, Luca, IA, contabilità, DATEV, FinRobotics, consulenza fiscale"
   },
   "language": {
     "switcherLabel": "Scegli la lingua",
@@ -19,7 +20,8 @@
     "forBusinesses": "Per le aziende",
     "aboutUs": "Chi siamo",
     "contact": "Contatti",
-    "toggleMenu": "Apri/chiudi menu"
+    "toggleMenu": "Apri/chiudi menu",
+    "menu": "Menu"
   },
   "common": {
     "badges": {
@@ -32,194 +34,131 @@
     }
   },
   "footer": {
-    "tagline": "Agenti IA per studi fiscali e i loro clienti.",
+    "tagline": "Agenti IA per gli studi fiscali e i loro clienti.",
     "navigation": "Navigazione",
     "legal": "Note legali",
     "imprint": "Note legali (Impressum)",
     "privacy": "Privacy",
     "terms": "Condizioni generali",
-    "copyright": "© {{year}} FinRobotics GmbH. Spin-off della Libera Università di Bolzano.",
-    "status": "Tutti i sistemi operativi"
+    "copyright": "© {{year}} FinRobotics GmbH i.G. Spin-off della Libera Università di Bolzano.",
+    "home": "Pagina iniziale"
   },
   "home": {
     "problem": {
-      "title": "La contabilità è una seccatura. Lo sappiamo.",
+      "title": "La contabilità richiede tempo. Lo sappiamo.",
       "without": {
         "label": "Senza FinRobotics",
-        "heading": "Ore passate a rincorrere i documenti",
+        "heading": "Inseguire i documenti e chiarire gli abbinamenti",
         "items": [
-          "Documenti mancanti? Chiedere a mano, aspettare, sollecitare di nuovo",
-          "Dubbi sulle registrazioni — categoria giusta? Aliquota giusta?",
-          "Informazioni sparse tra e-mail, WhatsApp e carta",
-          "Fine mese: una corsa frenetica ai documenti invece di una chiusura tranquilla"
+          "Richiedere a mano i documenti mancanti, aspettare e sollecitare di nuovo",
+          "Incertezza nella registrazione: quale categoria, quale aliquota?",
+          "Informazioni sparse tra e-mail e carta",
+          "A fine mese una corsa ai documenti invece di una chiusura ordinata"
         ]
       },
       "with": {
-        "label": "Con FinRobotics",
-        "heading": "Il Suo collaboratore digitale fa il lavoro preparatorio",
+        "label": "Con Luca",
+        "heading": "Luca svolge il lavoro preparatorio. Il Suo studio decide.",
         "items": [
-          "Il Suo agente richiede in modo proattivo i documenti mancanti — via WhatsApp o e-mail",
-          "Categorizzazione e registrazione automatiche secondo i piani dei conti tedeschi SKR03/04",
-          "Tutto in un unico posto: documenti, registrazioni, comunicazione",
-          "Export DATEV con un clic — il Suo consulente fiscale riceve tutto già pronto"
+          "Dopo l'approvazione dello studio, Luca richiede i documenti mancanti via e-mail",
+          "Proposte di registrazione con motivazione e ripartizione per aliquota IVA",
+          "I movimenti bancari vengono riconciliati con le fatture e sottoposti a verifica",
+          "Un pacchetto di consegna va a DATEV. DATEV resta il sistema di contabilità"
         ]
       }
     },
-    "founders": {
-      "title": "Le persone dietro FinRobotics",
-      "text": "FinRobotics è stata fondata dal Prof. Dr. Paul Pronobis e da Tobias Lämmle, laureato in informatica aziendale, che portano decenni di esperienza nella revisione contabile, nell'industria e nella ricerca sull'IA. Come spin-off della Libera Università di Bolzano, uniamo il rigore accademico a una tecnologia concreta.",
-      "quote": "«Creato da professori che insegnano contabilità. Non da sviluppatori che la cercano su Google.»",
-      "imageAlt": "Prof. Dr. Paul Pronobis e Tobias Lämmle – fondatori di FinRobotics"
-    },
     "features": {
-      "title": "Tutto a colpo d'occhio",
-      "subtitle": "Le funzioni principali che automatizzano la Sua contabilità.",
+      "title": "Cosa significa per le imprese",
+      "subtitle": "Luca lavora per il Suo studio fiscale. Lei fornisce i documenti quando lo studio approva l'invio.",
       "items": [
         {
-          "title": "Acquisizione automatica dei documenti",
-          "text": "Fotografi le ricevute o inoltri le fatture via e-mail. Il Suo agente riconosce automaticamente importo, data e categoria."
+          "title": "Fornire i documenti",
+          "text": "Quando il Suo studio approva una richiesta, riceve il messaggio via e-mail. Invia il documento come risposta."
         },
         {
-          "title": "Integrazione bancaria",
-          "text": "Colleghi il Suo conto aziendale. Le transazioni vengono abbinate e categorizzate automaticamente."
+          "title": "Collegare il conto in autonomia",
+          "text": "Luca prepara l'invito. Il Suo studio approva. Lei collega il conto aziendale in autonomia."
         },
         {
-          "title": "Impara le Sue abitudini",
-          "text": "Il Suo collaboratore digitale impara i Suoi schemi di registrazione e diventa più preciso a ogni transazione."
+          "title": "Registrazioni da verificare",
+          "text": "Luca propone la registrazione e la motiva, anche con ripartizione su più conti in base all'aliquota IVA. Il Suo studio verifica."
         },
         {
-          "title": "Visione completa — sempre",
-          "text": "Utile, liquidità, acconti IVA – sempre aggiornati, sempre sotto controllo."
+          "title": "Abbinare i pagamenti",
+          "text": "Luca riconcilia i movimenti bancari con le fatture e propone un abbinamento."
         },
         {
-          "title": "Chieda al Suo agente",
-          "text": "Faccia domande come 'Quanto ho fatturato nel terzo trimestre?' — e riceva subito una risposta."
+          "title": "Richieste di chiarimento sul documento",
+          "text": "Se mancano fatti che il documento non mostra, Luca può richiederli. L'invio avviene dopo l'approvazione dello studio, via e-mail."
         },
         {
-          "title": "Pronto per il Suo studio",
-          "text": "Documenti e proposte di registrazione arrivano direttamente in DATEV. Il Suo studio prende tutto in carico – senza richieste e senza lavoro aggiuntivo."
+          "title": "Consegna a DATEV",
+          "text": "Luca prepara un pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità del Suo studio."
         }
       ]
     },
     "deliverables": {
-      "legalNote": "Assistenza contabile ai sensi del § 6 n. 4 della legge tedesca sulla consulenza fiscale (StBerG)"
-    },
-    "beta": {
-      "benefits": [
-        {
-          "title": "Filo diretto con i fondatori",
-          "desc": "Supporto personale da Paul e Tobi via WhatsApp"
-        },
-        {
-          "title": "Il Suo agente, il Suo feedback",
-          "desc": "Decide direttamente come lavora il Suo collaboratore digitale"
-        },
-        {
-          "title": "Il Suo feedback dà forma al prodotto",
-          "desc": "Influisce direttamente sulle prossime funzionalità"
-        }
-      ],
-      "banner": {
-        "badge": "Closed beta"
-      }
-    },
-    "taxAdvisorTeaser": {
-      "title": "Più clienti, meno lavoro",
-      "text": "I Suoi clienti usano FinRobotics per il lavoro preparatorio. Lei riceve export DATEV perfettamente preparati. Vantaggio per tutti."
+      "legalNote": "Supporto alla contabilità. Bilancio e dichiarazione fiscale restano di competenza del commercialista."
     },
     "faq": {
       "title": "Domande frequenti",
       "items": [
         {
-          "q": "FinRobotics sostituisce il mio consulente fiscale?",
-          "a": "No. FinRobotics prepara la Sua contabilità in modo che il Suo consulente fiscale abbia molto meno lavoro. Risparmia tempo e denaro sulla consulenza fiscale – ma per il bilancio annuale e la dichiarazione dei redditi continuiamo a consigliare un consulente fiscale."
+          "q": "FinRobotics sostituisce il mio commercialista?",
+          "a": "No. Luca svolge il lavoro preparatorio. Il Suo studio verifica e approva. DATEV resta il sistema di contabilità. Per il bilancio e la dichiarazione fiscale resta competente il Suo commercialista."
         },
         {
           "q": "Quanto sono sicuri i miei dati finanziari?",
-          "a": "Molto sicuri. Tutti i dati sono ospitati in Europa nel rispetto del GDPR e trasmessi in forma crittografata. Non abbiamo accesso al Suo conto bancario – l'integrazione bancaria avviene tramite interfacce certificate con accesso in sola lettura."
+          "a": "L'elaborazione IA e i dati dei clienti di FinRobotics vengono trattati nell'UE e trasmessi in forma crittografata, senza conservazione duratura dei contenuti IA (Zero Data Retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023. Il sito stesso viene erogato negli Stati Uniti. FinRobotics non ha accesso al Suo conto bancario. Il collegamento bancario avviene tramite interfacce certificate con solo accesso in lettura, dopo che lo studio ha approvato l'invito e Lei ha collegato il conto in autonomia."
         },
         {
           "q": "Cosa succede ai miei dati se disdico?",
-          "a": "I Suoi dati appartengono a Lei. In caso di disdetta può esportare tutto (DATEV, CSV). Dopo un periodo di transizione, i Suoi dati vengono cancellati completamente."
+          "a": "I Suoi dati Le appartengono. In caso di disdetta può esportare tutto, ad esempio verso DATEV o in CSV. Dopo un periodo transitorio i Suoi dati vengono cancellati completamente."
         },
         {
-          "q": "In cosa si differenzia FinRobotics da software di contabilità come sevDesk o lexoffice?",
-          "a": "Con un software di contabilità tradizionale il lavoro lo fa Lei — categorizza, registra, esporta. Con FinRobotics ha un collaboratore digitale che fa questo lavoro per Lei. Lei carica i documenti, al resto pensa il Suo agente."
+          "q": "In che cosa Luca si distingue da un software contabile classico?",
+          "a": "Il software classico attende i Suoi inserimenti. Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Lo studio verifica e approva. La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale."
         }
       ]
     },
     "businessCta": {
-      "title": "Il Suo studio non usa ancora FinRobotics?",
-      "text": "Parli di FinRobotics con il Suo consulente fiscale – oppure ci scriva se ha domande."
+      "title": "Il Suo studio non lavora ancora con FinRobotics?",
+      "text": "Parli di FinRobotics con il Suo commercialista oppure ci scriva se ha domande."
+    },
+    "team": {
+      "title": "Il team",
+      "link": "Scopra di più su di noi"
     }
   },
   "chatbot": {
     "name": "Assistente FinRobotics",
     "online": "Online",
-    "welcome": "👋 Buongiorno! Sono l'assistente di FinRobotics. La aiuto a capire la Sua contabilità – e ad automatizzarla.\n\nDi cosa desidera sapere di più?",
-    "placeholder": "Mi chieda qualcosa su FinRobotics…",
+    "welcome": "Buongiorno. Sono l'assistente FinRobotics. Rispondo alle domande su Luca, il collaboratore digitale per gli studi fiscali. Il Suo studio verifica e approva. Su cosa desidera saperne di più?",
+    "placeholder": "La Sua domanda",
     "send": "Invia",
-    "whatsappLink": "Ci scriva su WhatsApp 💬",
-    "errorTimeout": "Mi scusi, al momento non sono raggiungibile. Ci scriva su WhatsApp (https://wa.me/491721084289) per un aiuto immediato! 💬",
-    "errorGeneric": "Mi scusi, qualcosa è andato storto. Ci scriva su WhatsApp (https://wa.me/491721084289) per un aiuto immediato! 💬",
-    "limitReached": "Ha raggiunto il limite di messaggi per questa sessione. Ci scriva su WhatsApp (https://wa.me/491721084289) o via e-mail (paul.pronobis@finrobotics.de) per altre domande! 💬",
+    "errorTimeout": "Mi dispiace, al momento non sono raggiungibile. Ci scriva pure a kontakt@finrobotics.de.",
+    "errorGeneric": "Mi dispiace, si è verificato un problema. Ci scriva pure a kontakt@finrobotics.de.",
+    "limitReached": "Ha raggiunto il limite di messaggi per questa sessione. Ci scriva pure a kontakt@finrobotics.de oppure prenoti un colloquio su https://cal.com/team/finrobotics/finrobotics.",
     "quickReplies": [
       {
-        "q": "Come funziona l'agente IA?",
-        "a": "Il Suo collaboratore digitale acquisisce i documenti automaticamente, crea proposte di registrazione e comunica con Lei in modo proattivo — via WhatsApp o e-mail. Lei carica i documenti o inoltra le fatture, al resto pensa il Suo agente. 🤖"
+        "q": "Cosa può fare Luca?",
+        "a": "Luca crea i clienti nella conversazione e prepara il collegamento bancario, in entrambi i casi con approvazione dello studio. Riconcilia i movimenti bancari con le fatture, propone la registrazione dei documenti con motivazione e ripartizione per aliquota IVA, richiede i documenti mancanti via e-mail dopo l'approvazione e consulta fonti giuridiche per la verifica. Prepara inoltre elenchi di pagamento e il pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità."
       },
       {
-        "q": "Come funziona l'acquisizione dei documenti?",
-        "a": "Fotografi le ricevute o inoltri le fatture via e-mail. Il Suo agente riconosce automaticamente importo, data, categoria e IVA. I dati finiscono direttamente nella Sua contabilità — niente più digitazione. ✨"
+        "q": "Chi approva?",
+        "a": "Lo studio verifica e approva. Luca prepara e non decide da solo. La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale."
       },
       {
-        "q": "FinRobotics è compatibile con DATEV?",
-        "a": "Sì! FinRobotics crea proposte di registrazione pronte che arrivano direttamente in DATEV Unternehmen Online. Il Suo consulente fiscale può acquisire i dati senza problemi – senza lavoro aggiuntivo. 🔗"
+        "q": "Come entra in gioco DATEV?",
+        "a": "Luca prepara un pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità del Suo studio."
       },
       {
-        "q": "Ho ancora bisogno di un consulente fiscale?",
-        "a": "FinRobotics non sostituisce un consulente fiscale. Il Suo collaboratore digitale si occupa del lavoro preparatorio — acquisire e categorizzare i documenti, preparare l'export DATEV. Il Suo consulente fiscale riceve tutto pronto e ha molto meno lavoro di routine. 🤝"
+        "q": "Quanto sono sicuri i dati?",
+        "a": "L'elaborazione IA e i dati dei clienti vengono trattati nell'UE, senza conservazione duratura dei contenuti IA (Zero Data Retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023. Il sito stesso viene erogato negli Stati Uniti. I dettagli sono nell'informativa sulla privacy: https://finrobotics.de/it/datenschutz"
       },
       {
-        "q": "Quanto sono sicuri i miei dati?",
-        "a": "I Suoi dati sono ospitati su server tedeschi nel rispetto del GDPR e trasmessi in forma crittografata. Prendiamo molto sul serio la protezione dei dati — dopotutto si tratta di dati finanziari sensibili. 🔒"
-      }
-    ]
-  },
-  "hub": {
-    "center": "Agent",
-    "nodes": [
-      {
-        "label": "WhatsApp & e-mail",
-        "sublabel": "Comunicazione con i clienti"
-      },
-      {
-        "label": "Banking",
-        "sublabel": "Saldi e transazioni"
-      },
-      {
-        "label": "Documenti & OCR",
-        "sublabel": "Scansione fatture"
-      },
-      {
-        "label": "Export DATEV",
-        "sublabel": "Scritture contabili"
-      },
-      {
-        "label": "Modelli IA",
-        "sublabel": "GPT · Claude · Gemini"
-      },
-      {
-        "label": "Scadenze",
-        "sublabel": "Promemoria proattivi"
-      },
-      {
-        "label": "Cliente",
-        "sublabel": "Self-service"
-      },
-      {
-        "label": "Studio",
-        "sublabel": "Dashboard e controllo"
+        "q": "Qual è il passo successivo?",
+        "a": "Il passo successivo è un pilota con un cliente e un confronto misurabile. Può prenotare un colloquio (https://cal.com/team/finrobotics/finrobotics) oppure scriverci a kontakt@finrobotics.de."
       }
     ]
   },

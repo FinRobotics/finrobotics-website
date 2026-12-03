@@ -1,9 +1,9 @@
 {
   "hero": {
     "imageAlt": "NOI Techpark Bolzano with Alpine panorama",
-    "badge": "NOI Techpark Bolzano · iNEST Accelerator 2025",
+    "badge": "iNEST Accelerator 2025",
     "title": "Born at the intersection of science and innovation.",
-    "subtitle": "FinRobotics is a spin-off of the Free University of Bozen-Bolzano. We develop AI agents that take routine work off the hands of tax advisors, bookkeeping offices and business owners."
+    "subtitle": "FinRobotics is a spin-off of the Free University of Bozen-Bolzano. With Luca we are building a digital colleague that supports tax firms with preparatory work."
   },
   "origin": {
     "title": "Where we come from",
@@ -11,14 +11,14 @@
     "research": "FinRobotics grew out of research in accounting and artificial intelligence at the <hl>Free University of Bozen-Bolzano</hl>. The question that drove us: why do tax advisors, bookkeepers and business owners still spend hours on routine work that an AI could take over?",
     "campusAlt": "NOI Techpark campus with a view of the Alps",
     "plazaAlt": "NOI Techpark plaza with the NOI sculpture",
-    "location": "We are based at the <hl>NOI Techpark</hl> in Bolzano, South Tyrol's innovation hub. As part of the <hl>iNEST Accelerator programme</hl> (funded by the PNRR), we receive targeted coaching, access to investors and a network of researchers and founders in north-eastern Italy.",
+    "location": "As part of the <hl>iNEST Accelerator programme</hl> (funded by the PNRR), we receive targeted coaching, access to investors and a network of researchers and founders in north-east Italy.",
     "funding": "An ESF+ research grant allowed us to lay the foundations. Now we are bringing our technology to the firms, offices and businesses that need it most."
   },
   "mission": {
     "title": "Our mission",
-    "p1": "80% of bookkeeping work is routine: collecting receipts, matching them, posting entries, following up. Whether in a tax advisory firm, a bookkeeping office or your own business. It takes time that is missing for more important things.",
-    "p2": "We build AI agents that take over this work. Not as a passive tool that waits for input, but as a proactive digital employee that communicates on its own, requests receipts and prepares booking suggestions.",
-    "goal": "Our goal: less admin. More time for what matters."
+    "p1": "A large part of bookkeeping work is routine. That takes time that may be missing for review by the firm.",
+    "p2": "Luca prepares this groundwork. The firm reviews the results and approves.",
+    "goal": "Autonomous bookkeeping is our development goal, not the current state."
   },
   "differentiators": {
     "title": "What sets us apart",
@@ -26,15 +26,15 @@
     "items": [
       {
         "title": "Research meets practice",
-        "description": "Our technology is not developed in a vacuum. It is based on years of research in accounting and AI at the Free University of Bozen-Bolzano and is validated directly in the market."
+        "description": "The work comes from research in accounting and AI at the Free University of Bozen-Bolzano and is reviewed in practice."
       },
       {
-        "title": "German servers. GoBD-compliant.",
-        "description": "All data stays on German servers. Our AI agents are GoBD-compliant from day one and meet the requirements of the German tax authorities."
+        "title": "Client data in the EU. GoBD-compliant (German principles on electronic bookkeeping).",
+        "description": "AI processing runs regionally in the EU, without lasting storage of AI content (Zero Data Retention), on AI infrastructure certified to ISO/IEC 42001:2023."
       },
       {
-        "title": "Proactive, not passive",
-        "description": "Our AI doesn't wait for input. It requests receipts on its own, communicates with clients via WhatsApp or email and prepares booking suggestions."
+        "title": "Prepare, review, approve",
+        "description": "Luca prepares document requests, postings and matching. Messages to clients are sent by email after approval by the firm."
       }
     ]
   },
@@ -44,16 +44,20 @@
     "linkedinLabel": "LinkedIn profile of {{name}}",
     "members": [
       {
-        "role": "Founder & Strategy",
+        "role": "Co-founder · Accounting & Strategy",
         "description": "Professor of Accounting and AI at the Free University of Bozen-Bolzano. Combines academic research with entrepreneurial practice."
       },
       {
-        "role": "AI & Architecture",
+        "role": "Co-founder · AI & Architecture",
         "description": "Senior architect with 18 years of IT experience. ML/AI in the financial sector. Associate Professor of ML at ESCP Paris."
       },
       {
-        "role": "Operations & Data Engineering",
-        "description": "Data engineering and AI specialist. IHK-certified Master Professional, Business Data Professional and Big Data Engineer."
+        "role": "Data analysis & implementation",
+        "description": "Machine learning and statistical models. Supports German tax-firm projects. Currently pursuing a master's degree in Data Analytics for Economics and Management at the Free University of Bozen-Bolzano."
+      },
+      {
+        "role": "Finance & Italian tax-firm practice",
+        "description": "Engineer and CFA charterholder. Experience in investment funds and process optimisation at the United Nations. Currently pursuing a master's degree in Data Analytics for Economics and Management at the Free University of Bozen-Bolzano."
       }
     ]
   },
@@ -63,27 +67,22 @@
       {
         "year": "2024",
         "title": "Research project",
-        "event": "Launched as a research project at the Free University of Bozen-Bolzano. ESF+ grant for AI-powered bookkeeping automation."
+        "event": "Launched as a research project at the Free University of Bozen-Bolzano, with an ESF+ grant."
       },
       {
         "year": "2025",
         "title": "iNEST Accelerator",
-        "event": "Admitted to the university's iNEST Accelerator programme. Development of the multi-agent architecture."
+        "event": "Admitted to the university's iNEST Accelerator programme."
       },
       {
         "year": "2026",
-        "title": "Pilot phase",
-        "event": "First pilot projects with firms and businesses. Platform launch with banking integration and proactive communication."
-      },
-      {
-        "year": "Future",
-        "title": "Scaling",
-        "event": "Expansion across the DACH region. International markets. Building an ecosystem for digital tax advisory."
+        "title": "Pilot",
+        "event": "The next step is a pilot with one client and a measurable comparison. Luca prepares, the firm reviews and approves."
       }
     ]
   },
   "cta": {
-    "title": "Let's talk",
-    "text": "Want to automate your bookkeeping? Whether you're a tax advisory firm, a bookkeeping office or a business. We'll show you how."
+    "title": "Let us talk",
+    "text": "Would you like to try Luca in your firm? We are happy to arrange a conversation about a pilot with one client."
   }
 }

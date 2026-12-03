@@ -1,9 +1,9 @@
 {
   "hero": {
     "imageAlt": "NOI Techpark Bozen mit Alpen-Panorama",
-    "badge": "NOI Techpark Bozen · iNEST Accelerator 2025",
+    "badge": "iNEST Accelerator 2025",
     "title": "Entstanden an der Schnittstelle von Wissenschaft und Innovation.",
-    "subtitle": "FinRobotics ist ein Spin-off der Freien Universität Bozen. Wir entwickeln KI-Agenten, die Steuerberatern, Buchhaltungsbüros und Unternehmern die Routinearbeit abnehmen."
+    "subtitle": "FinRobotics ist ein Spin-off der Freien Universität Bozen. Wir entwickeln mit Luca einen digitalen Mitarbeiter, der Steuerkanzleien bei der Vorarbeit unterstützt."
   },
   "origin": {
     "title": "Wo wir herkommen",
@@ -11,30 +11,30 @@
     "research": "FinRobotics entstand aus der Forschung an der <hl>Freien Universität Bozen</hl> im Bereich Accounting und Künstliche Intelligenz. Die Frage, die uns antrieb: Warum verbringen Steuerberater, Buchhalter und Unternehmer noch immer Stunden mit Routinearbeit, die eine KI übernehmen könnte?",
     "campusAlt": "NOI Techpark Campus mit Blick auf die Alpen",
     "plazaAlt": "NOI Techpark Plaza mit NOI-Skulptur",
-    "location": "Unser Standort ist der <hl>NOI Techpark</hl> in Bozen, Südtirols Innovationszentrum. Als Teil des <hl>iNEST Accelerator-Programms</hl> (gefördert durch den PNRR) erhalten wir gezieltes Coaching, Zugang zu Investoren und ein Netzwerk aus Forschern und Gründern in Nordost-Italien.",
+    "location": "Als Teil des <hl>iNEST Accelerator-Programms</hl> (gefördert durch den PNRR) erhalten wir gezieltes Coaching, Zugang zu Investoren und ein Netzwerk aus Forschern und Gründern in Nordost-Italien.",
     "funding": "Mit einem ESF+ Forschungszuschuss haben wir die Grundlagen gelegt. Jetzt bringen wir unsere Technologie zu den Kanzleien, Büros und Unternehmen, die sie am meisten brauchen."
   },
   "mission": {
     "title": "Unsere Mission",
-    "p1": "80% der Buchhaltungsarbeit ist Routine: Belege sammeln, zuordnen, buchen, nachfragen. Ob in der Kanzlei, im Buchhaltungsbüro oder im eigenen Unternehmen. Das kostet Zeit, die für Wichtigeres fehlt.",
-    "p2": "Wir bauen KI-Agenten, die diese Arbeit übernehmen. Nicht als passives Tool, das auf Eingaben wartet, sondern als proaktiver digitaler Mitarbeiter, der selbstständig kommuniziert, Belege einfordert und Buchungsvorschläge erstellt.",
-    "goal": "Unser Ziel: Weniger Verwaltung. Mehr Zeit für das, was zählt."
+    "p1": "Ein großer Teil der Buchhaltungsarbeit ist Routine. Das bindet Zeit, die für die Prüfung durch die Kanzlei fehlen kann.",
+    "p2": "Luca bereitet diese Vorarbeit vor. Die Kanzlei prüft die Ergebnisse und gibt frei.",
+    "goal": "Autonome Buchführung ist unser Entwicklungsziel, nicht der heutige Stand."
   },
   "differentiators": {
     "title": "Was uns unterscheidet",
-    "subtitle": "Drei Prinzipien, die unsere Arbeit leiten.",
+    "subtitle": "Drei Leitlinien unserer Arbeit.",
     "items": [
       {
         "title": "Forschung trifft Praxis",
-        "description": "Unsere Technologie entsteht nicht im Vakuum. Sie basiert auf jahrelanger Forschung in Accounting und KI an der Freien Universität Bozen und wird direkt am Markt validiert."
+        "description": "Die Arbeit entsteht aus der Forschung in Accounting und KI an der Freien Universität Bozen und wird in der Praxis geprüft."
       },
       {
-        "title": "Deutsche Server. GoBD-konform.",
-        "description": "Alle Daten bleiben auf deutschen Servern. Unsere KI-Agenten arbeiten von Anfang an GoBD-konform und erfüllen die Anforderungen der Finanzverwaltung."
+        "title": "Mandantendaten in der EU. GoBD-konform.",
+        "description": "Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung der KI-Inhalte (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur."
       },
       {
-        "title": "Proaktiv statt passiv",
-        "description": "Unsere KI wartet nicht auf Eingaben. Sie fordert Belege selbstständig an, kommuniziert mit Mandanten per WhatsApp oder E-Mail und erstellt Buchungsvorschläge."
+        "title": "Vorbereiten, prüfen, freigeben",
+        "description": "Luca bereitet Beleganforderungen, Kontierung und Abgleiche vor. Der Versand an Mandanten erfolgt nach Freigabe der Kanzlei per E-Mail."
       }
     ]
   },
@@ -44,16 +44,20 @@
     "linkedinLabel": "LinkedIn-Profil von {{name}}",
     "members": [
       {
-        "role": "Gründer & Strategie",
+        "role": "Mitgründer · Rechnungswesen & Strategie",
         "description": "Professor für Accounting und KI an der Freien Universität Bozen. Verbindet akademische Forschung mit unternehmerischer Praxis."
       },
       {
-        "role": "KI & Architektur",
+        "role": "Mitgründer · KI & Architektur",
         "description": "Senior Architect mit 18 Jahren IT-Erfahrung. ML/KI im Finanzsektor. Associate Prof ML an der ESCP Paris."
       },
       {
-        "role": "Operations & Data Engineering",
-        "description": "Data Engineering und KI-Spezialist. IHK-zertifiziert als Master Professional, Business Data Professional und Big Data Engineer."
+        "role": "Datenanalyse & Umsetzung",
+        "description": "Machine Learning und statistische Modelle. Begleitet deutsche Kanzleiprojekte. Im Masterstudium Data Analytics for Economics and Management an der Freien Universität Bozen."
+      },
+      {
+        "role": "Finanzen & italienische Kanzleipraxis",
+        "description": "Ingenieur und CFA Charterholder. Erfahrung mit Investmentfonds und Prozessoptimierung bei den Vereinten Nationen. Im Masterstudium Data Analytics for Economics and Management an der Freien Universität Bozen."
       }
     ]
   },
@@ -63,27 +67,22 @@
       {
         "year": "2024",
         "title": "Forschungsprojekt",
-        "event": "Start als Forschungsprojekt an der Freien Universität Bozen. ESF+ Zuschuss für KI-gestützte Buchhaltungsautomatisierung."
+        "event": "Start als Forschungsprojekt an der Freien Universität Bozen, mit einem ESF+ Zuschuss."
       },
       {
         "year": "2025",
         "title": "iNEST Accelerator",
-        "event": "Aufnahme in das iNEST Accelerator-Programm der Universität. Entwicklung der Multi-Agent-Architektur."
+        "event": "Aufnahme in das iNEST Accelerator-Programm der Universität."
       },
       {
         "year": "2026",
-        "title": "Pilotphase",
-        "event": "Erste Pilotprojekte mit Kanzleien und Unternehmen. Launch der Plattform mit Banking-Integration und proaktiver Kommunikation."
-      },
-      {
-        "year": "Zukunft",
-        "title": "Skalierung",
-        "event": "Expansion im DACH-Raum. Internationale Märkte. Aufbau eines Ökosystems für die digitale Steuerberatung."
+        "title": "Pilot",
+        "event": "Nächster Schritt ist ein Pilot mit einem Mandanten und einem messbaren Vergleich. Luca bereitet vor, die Kanzlei prüft und gibt frei."
       }
     ]
   },
   "cta": {
     "title": "Lassen Sie uns sprechen",
-    "text": "Sie wollen Ihre Buchhaltung automatisieren? Ob Kanzlei, Buchhaltungsbüro oder Unternehmen. Wir zeigen Ihnen wie."
+    "text": "Sie möchten Luca in Ihrer Kanzlei erproben? Wir vereinbaren gerne ein Gespräch zum Pilot mit einem Mandanten."
   }
 }

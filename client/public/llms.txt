@@ -1,33 +1,43 @@
 # FinRobotics
 
-> KI-Agenten für Steuerberatungskanzleien. Digitale Mitarbeiter, die proaktiv mit Mandanten kommunizieren.
+> Digitale Mitarbeiter für Steuerkanzleien. Luca bereitet vor. Die Kanzlei prüft und gibt frei.
 
 ## Was ist FinRobotics?
 
-FinRobotics ist ein B2B-SaaS für Steuerberatungskanzleien in Deutschland, Österreich und der Schweiz (DACH). Wir stellen KI-Agenten bereit, die im Namen der Kanzlei mit Mandanten kommunizieren — per WhatsApp und E-Mail. Ein Agent pro Mandant, vollständig automatisiert.
+FinRobotics ist ein Angebot für Steuerberatungskanzleien. Luca ist der digitale Mitarbeiter, der Vorarbeit in der Buchhaltung vorbereitet. Die Kanzlei prüft die Ergebnisse und gibt die vorgesehenen Schritte frei. Autonome Buchführung ist das Entwicklungsziel, nicht der heutige Stand.
 
-## Kernprodukt
+## Was Luca heute übernimmt
 
-- Ein dedizierter KI-Agent pro Mandant
-- Proaktive Kommunikation: Belege einfordern, Statusfragen beantworten, Fristen erinnern
-- Kanäle: WhatsApp + E-Mail (Mandant wählt)
-- Branding: "FinRobotics im Auftrag von [Kanzleiname]"
-- GoBD-konform, revisionssicher, DSGVO-konform
-- Hosting auf deutschen Servern (Hetzner)
+- Mandanten im Gespräch anlegen (die Kanzlei gibt frei)
+- Bankanbindung und Einladung vorbereiten (die Kanzlei gibt frei, der Mandant verbindet das Geschäftskonto selbst)
+- Bankumsätze mit Rechnungen abgleichen und eine Zuordnung vorschlagen
+- Belege kontieren, mit Begründung, und Beträge auf mehrere Konten je Steuersatz aufteilen
+- Fehlende Belege beim Mandanten anfragen, nach Freigabe der Kanzlei, per E-Mail
+- Fakten erfragen, die der Beleg nicht zeigt
+- Rechtsquellen zur Prüfung heranziehen (Deutschland: Gesetze im Internet, Italien je nach Setup: Normattiva)
+- Zahlungslisten zur Freigabe vorbereiten (Freigabe bei der Bank durch die Kanzlei)
+- Ein Übergabepaket an DATEV erstellen (DATEV bleibt das Buchhaltungssystem)
 
-## Für wen?
+Drei Wissensebenen: Mandant, Kanzlei und Prozess, Recht.
 
-- Steuerberatungskanzleien mit 50+ Mandanten
-- Kanzleien die repetitive Mandantenkommunikation automatisieren wollen
-- Steuerberater die Fachkräftemangel mit KI lösen möchten
+## Leitplanken
 
-## Differenzierung
+- Die Kanzlei prüft und gibt frei
+- Keine festen Zeit- oder Kostenersparnis-Versprechen
+- Nächster Schritt: ein Pilot mit einem Mandanten und einem messbaren Vergleich
+- WhatsApp wird nicht angeboten. Kontakt per E-Mail an kontakt@finrobotics.de oder über die Terminbuchung
 
-- Einziger Anbieter im DACH-Raum mit proaktiver Mandantenkommunikation per WhatsApp im Namen der Kanzlei
-- Agent kontaktiert Mandanten selbstständig (kein Chatbot, kein Portal)
-- Volle Transparenz: Jede Buchung mit Begründung, Konfidenz-Score, lückenloser Audit Trail
-- DATEV-Integration (Ergänzung, kein Ersatz)
-- 3-Minuten-Onboarding, kein IT-Projekt
+## Daten
+
+- KI-Verarbeitung und Mandantendaten in der EU, Zero Data Retention, KI-Infrastruktur nach ISO/IEC 42001:2023 zertifiziert
+- Keine US-Cloud für KI und Mandantendaten
+- Die Website selbst wird in den USA ausgeliefert
+- GoBD-konform, DSGVO-konform
+
+## Firma
+
+FinRobotics GmbH i.G., Pforzheimer Str. 112, 76275 Ettlingen, Deutschland.
+Spin-off der Freien Universität Bozen.
 
 ## Links
 
@@ -35,3 +45,4 @@ FinRobotics ist ein B2B-SaaS für Steuerberatungskanzleien in Deutschland, Öste
 - English: https://finrobotics.de/en/
 - Italiano: https://finrobotics.de/it/
 - Kontakt: https://finrobotics.de/kontakt
+- E-Mail: kontakt@finrobotics.de

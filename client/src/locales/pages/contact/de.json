@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Kontaktieren Sie uns",
-    "subtitle": "Haben Sie Fragen zu FinRobotics? Möchten Sie eine Demo? Wir freuen uns, von Ihnen zu hören."
+    "subtitle": "Haben Sie Fragen zu FinRobotics? Wir vereinbaren gerne ein Erstgespräch zum Pilot mit einem Mandanten."
   },
   "mail": {
     "defaultSubject": "Kontaktanfrage über finrobotics.de",
@@ -9,10 +9,10 @@
     "email": "E-Mail",
     "company": "Unternehmen"
   },
-  "toast": "E-Mail-Programm geöffnet! Alternativ schreiben Sie uns direkt an paul.pronobis@finrobotics.de",
+  "toast": "E-Mail-Programm geöffnet! Alternativ schreiben Sie uns direkt an kontakt@finrobotics.de",
   "success": {
     "title": "Ihr E-Mail-Programm wurde geöffnet!",
-    "text": "Bitte senden Sie die vorausgefüllte E-Mail ab. Falls Ihr E-Mail-Programm sich nicht geöffnet hat, schreiben Sie uns direkt an <link>paul.pronobis@finrobotics.de</link>",
+    "text": "Bitte senden Sie die vorausgefüllte E-Mail ab. Falls Ihr E-Mail-Programm sich nicht geöffnet hat, schreiben Sie uns direkt an <link>kontakt@finrobotics.de</link>",
     "again": "Weitere Nachricht senden"
   },
   "form": {
@@ -37,20 +37,16 @@
     "items": [
       {
         "title": "E-Mail",
-        "value": "paul.pronobis@finrobotics.de"
+        "value": "kontakt@finrobotics.de"
       },
       {
         "title": "Adresse",
-        "value": "Freie Universität Bozen, Südtirol, Italien"
-      },
-      {
-        "title": "Antwortzeit",
-        "value": "Innerhalb von 24 Stunden"
+        "value": "FinRobotics GmbH i.G., Pforzheimer Str. 112, 76275 Ettlingen, Deutschland"
       }
     ]
   },
-  "demo": {
-    "title": "Kostenlose Demo",
-    "text": "In einem persönlichen Gespräch zeigen wir Ihnen, wie FinRobotics in Ihre Kanzlei passt und welche Mandate zuerst profitieren."
+  "pilot": {
+    "title": "Erstgespräch zum Pilot",
+    "text": "In einem persönlichen Erstgespräch klären wir den nächsten Schritt: ein Pilot mit einem Mandanten und einem messbaren Vergleich."
   }
 }

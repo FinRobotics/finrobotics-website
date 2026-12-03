@@ -1,44 +1,31 @@
 export default function ImpressumDe() {
   return (
     <div className="prose prose-slate max-w-none">
-      <h2 className="text-xl font-semibold mt-8 mb-4">Angaben gemäß § 5 TMG / Art. 7 D.Lgs. 70/2003</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Angaben gemäß § 5 DDG</h2>
       <p className="text-muted-foreground mb-4">
-        FinRobotics<br />
-        Prof. Dr. Paul Pronobis<br />
-        c/o Freie Universität Bozen<br />
-        Universitätsplatz 1<br />
-        39100 Bozen<br />
-        Italien
+        FinRobotics GmbH i.G.<br />
+        Pforzheimer Str. 112<br />
+        76275 Ettlingen<br />
+        Deutschland
+      </p>
+
+      <h2 className="text-xl font-semibold mt-8 mb-4">Geschäftsführer</h2>
+      <p className="text-muted-foreground mb-4">
+        Tobias Ferguson-Lämmle
       </p>
       
       <h2 className="text-xl font-semibold mt-8 mb-4">Kontakt</h2>
       <p className="text-muted-foreground mb-4">
-        E-Mail: paul.pronobis@finrobotics.de
+        E-Mail: kontakt@finrobotics.de
       </p>
       
-      <h2 className="text-xl font-semibold mt-8 mb-4">Verantwortlich für den Inhalt</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
       <p className="text-muted-foreground mb-4">
         Prof. Dr. Paul Pronobis<br />
-        c/o Freie Universität Bozen<br />
-        Universitätsplatz 1<br />
-        39100 Bozen<br />
-        Italien
-      </p>
-      
-      <h2 className="text-xl font-semibold mt-8 mb-4">EU-Streitschlichtung</h2>
-      <p className="text-muted-foreground mb-4">
-        Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:{" "}
-        <a 
-          href="https://ec.europa.eu/consumers/odr/" 
-          target="_blank" 
-          rel="noopener noreferrer"
-          className="text-secondary hover:underline"
-        >
-          https://ec.europa.eu/consumers/odr/
-        </a>
-      </p>
-      <p className="text-muted-foreground mb-4">
-        Unsere E-Mail-Adresse finden Sie oben im Impressum.
+        FinRobotics GmbH i.G.<br />
+        Pforzheimer Str. 112<br />
+        76275 Ettlingen<br />
+        Deutschland
       </p>
       
       <h2 className="text-xl font-semibold mt-8 mb-4">Verbraucherstreitbeilegung/Universalschlichtungsstelle</h2>
@@ -48,7 +35,7 @@ export default function ImpressumDe() {
       
       <h2 className="text-xl font-semibold mt-8 mb-4">Haftung für Inhalte</h2>
       <p className="text-muted-foreground mb-4">
-        Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+        Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
       </p>
       <p className="text-muted-foreground mb-4">
         Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
