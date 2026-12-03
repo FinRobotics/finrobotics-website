@@ -4,7 +4,8 @@ import { useTranslation } from "react-i18next";
 import type { ParseKeys } from "i18next";
 import { ArrowRight } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
-import { TEAM_MEMBERS } from "@/lib/team";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { TEAM_MEMBERS, teamInitials } from "@/lib/team";
 
 /** Short team row on the home page: photo and role, details on the about page. */
 export default function TeamTeaser() {
@@ -39,11 +40,10 @@ export default function TeamTeaser() {
             >
               <Card className="h-full">
                 <CardContent className="p-5 flex flex-col items-center text-center">
-                  <img
-                    src={member.image}
-                    alt={member.name}
-                    className="w-20 h-20 rounded-full object-cover mb-3 border border-border"
-                  />
+                  <Avatar className="w-20 h-20 mb-3 border border-border">
+                    <AvatarImage src={member.image} alt={member.name} />
+                    <AvatarFallback>{teamInitials(member.name)}</AvatarFallback>
+                  </Avatar>
                   <p className="font-semibold text-foreground leading-snug">{member.name}</p>
                   {member.role && (
                     <p className="text-sm text-muted-foreground mt-1">{member.role}</p>

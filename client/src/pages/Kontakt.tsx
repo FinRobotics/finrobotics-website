@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
+import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
@@ -102,17 +103,19 @@ export default function Kontakt() {
                 <Card>
                   <CardContent className="p-6">
                     {isSubmitted ? (
-                      <div className="text-center py-12">
-                        <CheckCircle className="h-16 w-16 text-secondary mx-auto mb-4" />
-                        <h3 className="text-xl font-semibold mb-2">{t("contact.success.title")}</h3>
-                        <p className="text-muted-foreground mb-6">
-                          <Trans
-                            i18nKey="contact.success.text"
-                            components={{
-                              link: <a href={`mailto:${CONTACT.email}`} className="text-secondary hover:underline" />,
-                            }}
-                          />
-                        </p>
+                      <div className="py-6 space-y-6">
+                        <Alert>
+                          <CheckCircle className="h-4 w-4" />
+                          <AlertTitle>{t("contact.success.title")}</AlertTitle>
+                          <AlertDescription>
+                            <Trans
+                              i18nKey="contact.success.text"
+                              components={{
+                                link: <a href={`mailto:${CONTACT.email}`} className="text-secondary hover:underline" />,
+                              }}
+                            />
+                          </AlertDescription>
+                        </Alert>
                         <Button variant="outline" onClick={() => setIsSubmitted(false)}>
                           {t("contact.success.again")}
                         </Button>
@@ -158,7 +161,7 @@ export default function Kontakt() {
                         
                         <Button
                           type="submit"
-                          className="w-full bg-primary hover:bg-primary/90"
+                          className="w-full"
                           disabled={isSubmitting}
                         >
                           {isSubmitting ? (
@@ -215,7 +218,7 @@ export default function Kontakt() {
                   ))}
                 </div>
                 
-                <Card className="bg-secondary/5 border-secondary/20">
+                <Card>
                   <CardContent className="p-6">
                     <h3 className="font-semibold mb-2">{t("contact.pilot.title")}</h3>
                     <p className="text-muted-foreground text-sm mb-4">

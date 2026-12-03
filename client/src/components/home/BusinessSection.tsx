@@ -194,7 +194,8 @@ export default function BusinessSection() {
             </motion.div>
 
             {/* Nächster Schritt für Unternehmen (sie kommen über ihre Kanzlei) */}
-            <div className="max-w-3xl mx-auto mt-12 rounded-xl border border-border bg-background p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6">
+            <Card className="max-w-3xl mx-auto mt-12">
+              <CardContent className="p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6">
               <div className="flex-1">
                 <h3 className="text-lg font-semibold text-foreground mb-1">{t("home.businessCta.title")}</h3>
                 <p className="text-muted-foreground text-sm">{t("home.businessCta.text")}</p>
@@ -205,7 +206,8 @@ export default function BusinessSection() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-            </div>
+              </CardContent>
+            </Card>
           </div>
       </div>
     </section>

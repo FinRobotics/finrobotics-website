@@ -4,6 +4,7 @@ import BusinessSection from "@/components/home/BusinessSection";
 import TeamTeaser from "@/components/home/TeamTeaser";
 import { CONTACT } from "@/lib/contact";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -72,10 +73,10 @@ export default function Home() {
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6 }}
               >
-                <div className="inline-flex items-center gap-2 bg-secondary/10 text-secondary px-3 py-1 rounded-full text-sm font-medium mb-6">
+                <Badge variant="secondary" className="mb-6">
                   <Bot className="h-4 w-4" />
                   {t("taxAdvisors.hero.badge")}
-                </div>
+                </Badge>
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-foreground mb-6">
                   {t("taxAdvisors.hero.title")}
                 </h1>
@@ -99,22 +100,22 @@ export default function Home() {
                 </div>
 
                 <div className="flex flex-wrap gap-3">
-                  <div className="trust-badge">
+                  <Badge variant="outline">
                     <BadgeCheck className="h-4 w-4 text-secondary" />
                     {t("taxAdvisors.hero.badges.gobd")}
-                  </div>
-                  <div className="trust-badge">
+                  </Badge>
+                  <Badge variant="outline">
                     <BadgeCheck className="h-4 w-4 text-secondary" />
                     {t("common.badges.datev")}
-                  </div>
-                  <div className="trust-badge">
+                  </Badge>
+                  <Badge variant="outline">
                     <Shield className="h-4 w-4 text-secondary" />
                     {t("common.badges.gdpr")}
-                  </div>
-                  <div className="trust-badge">
+                  </Badge>
+                  <Badge variant="outline">
                     <Server className="h-4 w-4 text-secondary" />
                     {t("taxAdvisors.hero.badges.servers")}
-                  </div>
+                  </Badge>
                 </div>
               </motion.div>
 
@@ -227,8 +228,8 @@ export default function Home() {
                     <p className="text-sm text-muted-foreground">{t("taxAdvisors.communication.approval.body")}</p>
                     <p className="text-xs text-muted-foreground">{t("taxAdvisors.communication.approval.to")}</p>
                     <div className="flex gap-2 pt-2">
-                      <span className="text-xs px-3 py-1.5 rounded-md bg-secondary text-white">{t("taxAdvisors.communication.approval.approve")}</span>
-                      <span className="text-xs px-3 py-1.5 rounded-md bg-muted">{t("taxAdvisors.communication.approval.reject")}</span>
+                      <Button size="sm" disabled>{t("taxAdvisors.communication.approval.approve")}</Button>
+                      <Button size="sm" variant="outline" disabled>{t("taxAdvisors.communication.approval.reject")}</Button>
                     </div>
                   </div>
                 </CardContent>
@@ -310,7 +311,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="vertrauen" className="section bg-primary text-primary-foreground scroll-mt-16">
+        <section id="vertrauen" className="section bg-muted/30 scroll-mt-16">
           <div className="container">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -319,7 +320,7 @@ export default function Home() {
               transition={{ duration: 0.5 }}
               className="text-center mb-12"
             >
-              <h2 className="text-3xl md:text-4xl font-semibold mb-4">{t("taxAdvisors.security.title")}</h2>
+              <h2 className="section-title">{t("taxAdvisors.security.title")}</h2>
             </motion.div>
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -330,10 +331,13 @@ export default function Home() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: index * 0.08 }}
-                  className="rounded-xl border border-white/20 bg-white/5 p-5 text-center"
                 >
-                  <item.icon className="h-6 w-6 mx-auto mb-3" />
-                  <p className="text-sm font-medium text-primary-foreground/90">{item.title}</p>
+                  <Card className="h-full">
+                    <CardContent className="p-5 text-center">
+                      <item.icon className="h-6 w-6 mx-auto mb-3 text-secondary" />
+                      <p className="text-sm font-medium text-foreground">{item.title}</p>
+                    </CardContent>
+                  </Card>
                 </motion.div>
               ))}
             </div>
@@ -362,7 +366,7 @@ export default function Home() {
                     {t("common.cta.book")}
                   </a>
                 </Button>
-                <Button size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10" asChild>
+                <Button size="lg" variant="onPrimary" asChild>
                   <Link href="/kontakt">
                     {t("common.cta.contact")} <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>

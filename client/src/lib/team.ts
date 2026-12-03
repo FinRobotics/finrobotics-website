@@ -19,3 +19,13 @@ export const TEAM_MEMBERS: { name: string; image: string; linkedin?: string }[] 
     image: "/images/lorenzo-headshot.webp",
   },
 ];
+
+export function teamInitials(name: string): string {
+  const cleaned = name.replace(/^Prof\.\s*Dr\.\s*/i, "");
+  const parts = cleaned.split(/\s+/).filter(Boolean);
+  return parts
+    .slice(0, 2)
+    .map((part) => part[0])
+    .join("")
+    .toUpperCase();
+}

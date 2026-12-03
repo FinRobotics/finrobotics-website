@@ -1,8 +1,10 @@
 import { CONTACT } from "@/lib/contact";
-import { TEAM_MEMBERS } from "@/lib/team";
+import { TEAM_MEMBERS, teamInitials } from "@/lib/team";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
@@ -62,10 +64,10 @@ export default function UeberUns() {
                 transition={{ duration: 0.6 }}
                 className="max-w-3xl"
               >
-                <div className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm text-white px-3 py-1.5 rounded-full text-sm font-medium mb-5">
+                <Badge variant="media" className="mb-5">
                   <MapPin className="h-4 w-4" />
                   {t("about.hero.badge")}
-                </div>
+                </Badge>
                 <h1 className="text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight text-white mb-4">
                   {t("about.hero.title")}
                 </h1>
@@ -104,11 +106,10 @@ export default function UeberUns() {
                 >
                   <Card className="h-full">
                     <CardContent className="p-6">
-                      <img
-                        src={member.image}
-                        alt={member.name}
-                        className="w-24 h-24 rounded-full object-cover mx-auto mb-4 border border-border"
-                      />
+                      <Avatar className="w-24 h-24 mx-auto mb-4 border border-border">
+                        <AvatarImage src={member.image} alt={member.name} />
+                        <AvatarFallback>{teamInitials(member.name)}</AvatarFallback>
+                      </Avatar>
                       <h3 className="text-xl font-semibold text-center mb-1">
                         {member.name}
                       </h3>
@@ -332,7 +333,7 @@ export default function UeberUns() {
         </section>
 
         {/* CTA */}
-        <section className="section bg-slate-900 text-white">
+        <section className="section bg-primary text-primary-foreground">
           <div className="container text-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -344,26 +345,17 @@ export default function UeberUns() {
               <h2 className="text-3xl md:text-4xl font-semibold mb-4">
                 {t("about.cta.title")}
               </h2>
-              <p className="text-white/75 mb-8 text-lg">
+              <p className="text-primary-foreground/80 mb-8 text-lg">
                 {t("about.cta.text")}
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button
-                  size="lg"
-                  className="bg-secondary hover:bg-secondary/90 text-secondary-foreground"
-                  asChild
-                >
+                <Button size="lg" variant="secondary" asChild>
                   <a href={CONTACT.bookingUrl} target="_blank" rel="noopener noreferrer">
                     <CalendarCheck className="mr-2 h-4 w-4" />
                     {t("common.cta.book")}
                   </a>
                 </Button>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="border-white/30 text-white hover:bg-white/10"
-                  asChild
-                >
+                <Button size="lg" variant="onPrimary" asChild>
                   <Link href="/kontakt">
                     {t("common.cta.contact")}
                     <ArrowRight className="ml-2 h-4 w-4" />

@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Linkedin } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { LogoMark } from "@/components/icons";
+import { Separator } from "@/components/ui/separator";
 import { scrollToHash } from "@/lib/scrollToHash";
 import { CONTACT } from "@/lib/contact";
 
@@ -24,7 +25,8 @@ export default function Footer() {
   };
 
   return (
-    <footer className="border-t border-border bg-muted/30">
+    <footer className="bg-muted/30">
+      <Separator />
       <div className="container py-12 md:py-16">
         <div className="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12">
           <div className="col-span-2 md:col-span-1">
@@ -99,11 +101,10 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-8 border-t border-border">
-          <p className="text-sm text-muted-foreground">
-            {t("footer.copyright", { year: currentYear })}
-          </p>
-        </div>
+        <Separator className="my-8" />
+        <p className="text-sm text-muted-foreground">
+          {t("footer.copyright", { year: currentYear })}
+        </p>
       </div>
     </footer>
   );
