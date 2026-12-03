@@ -74,7 +74,7 @@ export default function Home() {
                 transition={{ duration: 0.6 }}
               >
                 <Badge variant="secondary" className="mb-6">
-                  <Bot className="h-4 w-4" />
+                  <img src="/images/luca-mascot.webp" alt="" aria-hidden="true" width={20} height={20} className="h-5 w-5 object-contain" />
                   {t("taxAdvisors.hero.badge")}
                 </Badge>
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-foreground mb-6">
