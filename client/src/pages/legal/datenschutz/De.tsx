@@ -8,12 +8,10 @@ export default function DatenschutzDe() {
         Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) und anderer nationaler Datenschutzgesetze sowie sonstiger datenschutzrechtlicher Bestimmungen ist:
       </p>
       <p className="text-muted-foreground mb-4">
-        FinRobotics<br />
-        Prof. Dr. Paul Pronobis<br />
-        c/o Freie Universität Bozen<br />
-        Universitätsplatz 1<br />
-        39100 Bozen, Südtirol<br />
-        Italien<br />
+        FinRobotics GmbH i.G.<br />
+        Pforzheimer Str. 112<br />
+        76275 Ettlingen<br />
+        Deutschland<br />
         E-Mail: paul.pronobis@finrobotics.de
       </p>
 
@@ -127,6 +125,16 @@ export default function DatenschutzDe() {
         Weitere Informationen: <a href="https://www.hetzner.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">hetzner.com/legal/privacy-policy</a>
       </p>
 
+      <h3 className="text-lg font-semibold mt-6 mb-3">7.4 KI-Anbieter (Chatbot)</h3>
+      <p className="text-muted-foreground mb-4">
+        Auf unserer Website steht ein KI-Chatbot zur Verfügung. Ihre Chat-Nachrichten werden zur Beantwortung an den KI-Anbieter OpenAI übermittelt und dort verarbeitet. Die Verarbeitung erfolgt nach unseren Vorgaben regional in der EU und ohne dauerhafte Speicherung (Zero Data Retention). Bitte geben Sie im Chat keine sensiblen personenbezogenen Daten ein. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (effiziente Beantwortung von Besucheranfragen).
+      </p>
+
+      <h3 className="text-lg font-semibold mt-6 mb-3">7.5 Schriftarten</h3>
+      <p className="text-muted-foreground mb-4">
+        Die auf der Website verwendeten Schriftarten werden von unserem eigenen Server ausgeliefert. Es erfolgt keine Verbindung zu Google Fonts oder anderen Schriftenanbietern.
+      </p>
+
       {/* 8. Speicherdauer */}
       <h2 className="text-xl font-semibold mt-8 mb-4">8. Speicherdauer</h2>
       <p className="text-muted-foreground mb-4">
@@ -194,7 +202,7 @@ export default function DatenschutzDe() {
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">
-        <em>Stand: März 2026</em>
+        <em>Stand: Dezember 2026</em>
       </p>
     </div>
   );

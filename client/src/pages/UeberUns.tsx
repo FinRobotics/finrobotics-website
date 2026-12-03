@@ -21,7 +21,7 @@ import {
 } from "lucide-react";
 
 // Texte (Rollen, Beschreibungen) kommen aus den Übersetzungsdateien, Reihenfolge per Index.
-const team = [
+const team: { name: string; image: string; linkedin?: string }[] = [
   {
     name: "Prof. Dr. Paul Pronobis",
     linkedin: "https://it.linkedin.com/in/paul-pronobis",
@@ -33,9 +33,12 @@ const team = [
     image: "/images/tobi-headshot.png",
   },
   {
-    name: "Martin Kusterer",
-    linkedin: "https://de.linkedin.com/in/martin-kusterer",
-    image: "/team-kusterer.png",
+    name: "Valentin Luther",
+    image: "/images/valentin-headshot.webp",
+  },
+  {
+    name: "Lorenzo Chiarion Casoni",
+    image: "/images/lorenzo-headshot.webp",
   },
 ];
 
@@ -252,7 +255,7 @@ export default function UeberUns() {
               </p>
             </motion.div>
 
-            <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8 max-w-4xl mx-auto">
+            <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-8 max-w-6xl mx-auto">
               {teamMembers.map((member, index) => (
                 <motion.div
                   key={member.name}
@@ -271,23 +274,29 @@ export default function UeberUns() {
                       <h3 className="text-xl font-semibold text-center mb-1">
                         {member.name}
                       </h3>
-                      <p className="text-secondary text-sm text-center mb-4">
-                        {member.role}
-                      </p>
-                      <p className="text-muted-foreground text-sm text-center mb-4">
-                        {member.description}
-                      </p>
-                      <div className="flex justify-center gap-2">
-                        <a
-                          href={member.linkedin}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={t("about.team.linkedinLabel", { name: member.name })}
-                          className="p-2 rounded-md bg-muted hover:bg-muted/80 transition-colors"
-                        >
-                          <Linkedin className="h-4 w-4 text-muted-foreground" />
-                        </a>
-                      </div>
+                      {member.role && (
+                        <p className="text-secondary text-sm text-center mb-4">
+                          {member.role}
+                        </p>
+                      )}
+                      {member.description && (
+                        <p className="text-muted-foreground text-sm text-center mb-4">
+                          {member.description}
+                        </p>
+                      )}
+                      {member.linkedin && (
+                        <div className="flex justify-center gap-2">
+                          <a
+                            href={member.linkedin}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={t("about.team.linkedinLabel", { name: member.name })}
+                            className="p-2 rounded-md bg-muted hover:bg-muted/80 transition-colors"
+                          >
+                            <Linkedin className="h-4 w-4 text-muted-foreground" />
+                          </a>
+                        </div>
+                      )}
                     </CardContent>
                   </Card>
                 </motion.div>

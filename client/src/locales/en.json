@@ -38,7 +38,7 @@
     "imprint": "Legal notice",
     "privacy": "Privacy policy",
     "terms": "Terms and conditions",
-    "copyright": "© {{year}} FinRobotics GmbH. Spin-off of the Free University of Bozen-Bolzano.",
+    "copyright": "© {{year}} FinRobotics GmbH i.G. Spin-off of the Free University of Bozen-Bolzano.",
     "status": "All systems operational"
   },
   "home": {
@@ -182,7 +182,7 @@
       },
       {
         "q": "How secure is my data?",
-        "a": "Your data is hosted on German servers in compliance with the GDPR and transmitted encrypted. We take data protection very seriously — after all, this is sensitive financial data. 🔒"
+        "a": "Your data is processed in compliance with the GDPR and transmitted encrypted. AI processing runs regionally in the EU, without permanent storage (zero data retention) and on ISO-certified AI infrastructure. We take data protection very seriously, after all this is sensitive financial data. 🔒"
       }
     ]
   },

@@ -3,12 +3,10 @@ export default function ImpressumEn() {
     <div className="prose prose-slate max-w-none">
       <h2 className="text-xl font-semibold mt-8 mb-4">Information pursuant to § 5 TMG (German Telemedia Act) / Art. 7 D.Lgs. 70/2003 (Italian Legislative Decree 70/2003)</h2>
       <p className="text-muted-foreground mb-4">
-        FinRobotics<br />
-        Prof. Dr. Paul Pronobis<br />
-        c/o Free University of Bozen-Bolzano<br />
-        Universitätsplatz 1<br />
-        39100 Bozen-Bolzano<br />
-        Italy
+        FinRobotics GmbH i.G.<br />
+        Pforzheimer Str. 112<br />
+        76275 Ettlingen<br />
+        Germany
       </p>
 
       <h2 className="text-xl font-semibold mt-8 mb-4">Contact</h2>
@@ -19,26 +17,10 @@ export default function ImpressumEn() {
       <h2 className="text-xl font-semibold mt-8 mb-4">Responsible for the content</h2>
       <p className="text-muted-foreground mb-4">
         Prof. Dr. Paul Pronobis<br />
-        c/o Free University of Bozen-Bolzano<br />
-        Universitätsplatz 1<br />
-        39100 Bozen-Bolzano<br />
-        Italy
-      </p>
-
-      <h2 className="text-xl font-semibold mt-8 mb-4">EU dispute resolution</h2>
-      <p className="text-muted-foreground mb-4">
-        The European Commission provides a platform for online dispute resolution (ODR):{" "}
-        <a
-          href="https://ec.europa.eu/consumers/odr/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-secondary hover:underline"
-        >
-          https://ec.europa.eu/consumers/odr/
-        </a>
-      </p>
-      <p className="text-muted-foreground mb-4">
-        Our email address can be found above in this legal notice.
+        FinRobotics GmbH i.G.<br />
+        Pforzheimer Str. 112<br />
+        76275 Ettlingen<br />
+        Germany
       </p>
 
       <h2 className="text-xl font-semibold mt-8 mb-4">Consumer dispute resolution/universal arbitration board</h2>

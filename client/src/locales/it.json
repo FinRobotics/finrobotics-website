@@ -38,7 +38,7 @@
     "imprint": "Note legali (Impressum)",
     "privacy": "Privacy",
     "terms": "Condizioni generali",
-    "copyright": "© {{year}} FinRobotics GmbH. Spin-off della Libera Università di Bolzano.",
+    "copyright": "© {{year}} FinRobotics GmbH i.G. Spin-off della Libera Università di Bolzano.",
     "status": "Tutti i sistemi operativi"
   },
   "home": {
@@ -182,7 +182,7 @@
       },
       {
         "q": "Quanto sono sicuri i miei dati?",
-        "a": "I Suoi dati sono ospitati su server tedeschi nel rispetto del GDPR e trasmessi in forma crittografata. Prendiamo molto sul serio la protezione dei dati — dopotutto si tratta di dati finanziari sensibili. 🔒"
+        "a": "I Suoi dati sono trattati nel rispetto del GDPR e trasmessi in forma crittografata. L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione permanente (zero data retention) e su un'infrastruttura IA certificata ISO. Prendiamo molto sul serio la protezione dei dati, dopotutto si tratta di dati finanziari sensibili. 🔒"
       }
     ]
   },

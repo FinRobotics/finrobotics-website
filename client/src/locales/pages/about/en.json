@@ -1,7 +1,7 @@
 {
   "hero": {
     "imageAlt": "NOI Techpark Bolzano with Alpine panorama",
-    "badge": "NOI Techpark Bolzano · iNEST Accelerator 2025",
+    "badge": "iNEST Accelerator 2025",
     "title": "Born at the intersection of science and innovation.",
     "subtitle": "FinRobotics is a spin-off of the Free University of Bozen-Bolzano. We develop AI agents that take routine work off the hands of tax advisors, bookkeeping offices and business owners."
   },
@@ -11,7 +11,7 @@
     "research": "FinRobotics grew out of research in accounting and artificial intelligence at the <hl>Free University of Bozen-Bolzano</hl>. The question that drove us: why do tax advisors, bookkeepers and business owners still spend hours on routine work that an AI could take over?",
     "campusAlt": "NOI Techpark campus with a view of the Alps",
     "plazaAlt": "NOI Techpark plaza with the NOI sculpture",
-    "location": "We are based at the <hl>NOI Techpark</hl> in Bolzano, South Tyrol's innovation hub. As part of the <hl>iNEST Accelerator programme</hl> (funded by the PNRR), we receive targeted coaching, access to investors and a network of researchers and founders in north-eastern Italy.",
+    "location": "As part of the <hl>iNEST Accelerator programme</hl> (funded by the PNRR), we receive targeted coaching, access to investors and a network of researchers and founders in north-east Italy.",
     "funding": "An ESF+ research grant allowed us to lay the foundations. Now we are bringing our technology to the firms, offices and businesses that need it most."
   },
   "mission": {
@@ -29,8 +29,8 @@
         "description": "Our technology is not developed in a vacuum. It is based on years of research in accounting and AI at the Free University of Bozen-Bolzano and is validated directly in the market."
       },
       {
-        "title": "German servers. GoBD-compliant.",
-        "description": "All data stays on German servers. Our AI agents are GoBD-compliant from day one and meet the requirements of the German tax authorities."
+        "title": "Data in the EU. GoBD-compliant.",
+        "description": "AI processing runs regionally in the EU, without permanent storage (zero data retention) and on ISO-certified AI infrastructure. Our AI agents are GoBD-compliant from day one and meet the requirements of the German tax authorities."
       },
       {
         "title": "Proactive, not passive",
@@ -52,8 +52,12 @@
         "description": "Senior architect with 18 years of IT experience. ML/AI in the financial sector. Associate Professor of ML at ESCP Paris."
       },
       {
-        "role": "Operations & Data Engineering",
-        "description": "Data engineering and AI specialist. IHK-certified Master Professional, Business Data Professional and Big Data Engineer."
+        "role": "",
+        "description": ""
+      },
+      {
+        "role": "",
+        "description": ""
       }
     ]
   },

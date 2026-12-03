@@ -1,7 +1,7 @@
 {
   "hero": {
     "imageAlt": "NOI Techpark Bozen mit Alpen-Panorama",
-    "badge": "NOI Techpark Bozen · iNEST Accelerator 2025",
+    "badge": "iNEST Accelerator 2025",
     "title": "Entstanden an der Schnittstelle von Wissenschaft und Innovation.",
     "subtitle": "FinRobotics ist ein Spin-off der Freien Universität Bozen. Wir entwickeln KI-Agenten, die Steuerberatern, Buchhaltungsbüros und Unternehmern die Routinearbeit abnehmen."
   },
@@ -11,7 +11,7 @@
     "research": "FinRobotics entstand aus der Forschung an der <hl>Freien Universität Bozen</hl> im Bereich Accounting und Künstliche Intelligenz. Die Frage, die uns antrieb: Warum verbringen Steuerberater, Buchhalter und Unternehmer noch immer Stunden mit Routinearbeit, die eine KI übernehmen könnte?",
     "campusAlt": "NOI Techpark Campus mit Blick auf die Alpen",
     "plazaAlt": "NOI Techpark Plaza mit NOI-Skulptur",
-    "location": "Unser Standort ist der <hl>NOI Techpark</hl> in Bozen, Südtirols Innovationszentrum. Als Teil des <hl>iNEST Accelerator-Programms</hl> (gefördert durch den PNRR) erhalten wir gezieltes Coaching, Zugang zu Investoren und ein Netzwerk aus Forschern und Gründern in Nordost-Italien.",
+    "location": "Als Teil des <hl>iNEST Accelerator-Programms</hl> (gefördert durch den PNRR) erhalten wir gezieltes Coaching, Zugang zu Investoren und ein Netzwerk aus Forschern und Gründern in Nordost-Italien.",
     "funding": "Mit einem ESF+ Forschungszuschuss haben wir die Grundlagen gelegt. Jetzt bringen wir unsere Technologie zu den Kanzleien, Büros und Unternehmen, die sie am meisten brauchen."
   },
   "mission": {
@@ -29,8 +29,8 @@
         "description": "Unsere Technologie entsteht nicht im Vakuum. Sie basiert auf jahrelanger Forschung in Accounting und KI an der Freien Universität Bozen und wird direkt am Markt validiert."
       },
       {
-        "title": "Deutsche Server. GoBD-konform.",
-        "description": "Alle Daten bleiben auf deutschen Servern. Unsere KI-Agenten arbeiten von Anfang an GoBD-konform und erfüllen die Anforderungen der Finanzverwaltung."
+        "title": "Daten in der EU. GoBD-konform.",
+        "description": "Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung (Zero Data Retention) und auf ISO-zertifizierter KI-Infrastruktur. Unsere KI-Agenten arbeiten von Anfang an GoBD-konform und erfüllen die Anforderungen der Finanzverwaltung."
       },
       {
         "title": "Proaktiv statt passiv",
@@ -52,8 +52,12 @@
         "description": "Senior Architect mit 18 Jahren IT-Erfahrung. ML/KI im Finanzsektor. Associate Prof ML an der ESCP Paris."
       },
       {
-        "role": "Operations & Data Engineering",
-        "description": "Data Engineering und KI-Spezialist. IHK-zertifiziert als Master Professional, Business Data Professional und Big Data Engineer."
+        "role": "",
+        "description": ""
+      },
+      {
+        "role": "",
+        "description": ""
       }
     ]
   },

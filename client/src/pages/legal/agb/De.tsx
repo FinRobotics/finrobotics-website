@@ -7,7 +7,7 @@ export default function AGBDe() {
       {/* § 1 Geltungsbereich */}
       <h2 className="text-xl font-semibold mt-8 mb-4">§ 1 Geltungsbereich</h2>
       <p className="text-muted-foreground mb-4">
-        (1) Diese Nutzungsbedingungen (nachfolgend „AGB") gelten für sämtliche Verträge zwischen FinRobotics, vertreten durch Prof. Dr. Paul Pronobis, c/o Freie Universität Bozen, Universitätsplatz 1, 39100 Bozen, Südtirol, Italien (nachfolgend „Anbieter"), und der jeweiligen Steuerberatungskanzlei, dem Unternehmen oder Selbstständigen (nachfolgend „Kunde") über die Nutzung der FinRobotics-Plattform und deren KI-Agenten.
+        (1) Diese Nutzungsbedingungen (nachfolgend „AGB") gelten für sämtliche Verträge zwischen FinRobotics GmbH i.G., Pforzheimer Str. 112, 76275 Ettlingen, Deutschland (nachfolgend „Anbieter"), und der jeweiligen Steuerberatungskanzlei, dem Unternehmen oder Selbstständigen (nachfolgend „Kunde") über die Nutzung der FinRobotics-Plattform und deren KI-Agenten.
       </p>
       <p className="text-muted-foreground mb-4">
         (2) Diese AGB richten sich ausschließlich an Unternehmer im Sinne des § 14 BGB bzw. Art. 2082 Codice Civile, insbesondere Steuerberatungskanzleien, Unternehmen und Selbstständige. FinRobotics bietet keine Leistungen für Verbraucher an.
@@ -149,7 +149,7 @@ export default function AGBDe() {
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">
-        <em>Stand: März 2026</em>
+        <em>Stand: Dezember 2026</em>
       </p>
     </div>
   );

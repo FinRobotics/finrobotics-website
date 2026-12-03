@@ -5,7 +5,7 @@
     "subtitle": "Ein KI-Agent pro Mandant — Ihr digitaler Mitarbeiter, der selbstständig kommuniziert, Belege einfordert und bucht. Per WhatsApp oder E-Mail. Im Auftrag Ihrer Kanzlei.",
     "badges": {
       "gobd": "GoBD-konform",
-      "servers": "Deutsche Server"
+      "servers": "EU-Datenverarbeitung"
     },
     "dashboard": {
       "title": "Kanzlei Müller Dashboard",
@@ -176,12 +176,12 @@
     }
   },
   "security": {
-    "title": "Ihre Daten. In Deutschland. Geschützt.",
+    "title": "Ihre Daten. In der EU. Geschützt.",
     "items": [
-      "Deutsche Rechenzentren",
-      "DSGVO-konform",
+      "KI-Verarbeitung in der EU",
+      "Zero Data Retention",
+      "ISO-zertifizierte KI-Infrastruktur",
       "Verschlüsselte Kommunikation",
-      "GoBD-konform",
       "Keine US-Cloud"
     ]
   },

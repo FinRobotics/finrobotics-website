@@ -13,7 +13,7 @@ FinRobotics ist ein B2B-SaaS für Steuerberatungskanzleien in Deutschland, Öste
 - Kanäle: WhatsApp + E-Mail (Mandant wählt)
 - Branding: "FinRobotics im Auftrag von [Kanzleiname]"
 - GoBD-konform, revisionssicher, DSGVO-konform
-- Hosting auf deutschen Servern (Hetzner)
+- KI-Verarbeitung in der EU, Zero Data Retention, ISO-zertifizierte KI-Infrastruktur
 
 ## Für wen?
 

@@ -8,12 +8,10 @@ export default function DatenschutzEn() {
         The controller within the meaning of the General Data Protection Regulation (GDPR) and other national data protection laws as well as other data protection provisions is:
       </p>
       <p className="text-muted-foreground mb-4">
-        FinRobotics<br />
-        Prof. Dr. Paul Pronobis<br />
-        c/o Free University of Bozen-Bolzano<br />
-        Universitätsplatz 1<br />
-        39100 Bozen-Bolzano, South Tyrol<br />
-        Italy<br />
+        FinRobotics GmbH i.G.<br />
+        Pforzheimer Str. 112<br />
+        76275 Ettlingen<br />
+        Germany<br />
         Email: paul.pronobis@finrobotics.de
       </p>
 
@@ -127,6 +125,16 @@ export default function DatenschutzEn() {
         Further information: <a href="https://www.hetzner.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">hetzner.com/legal/privacy-policy</a>
       </p>
 
+      <h3 className="text-lg font-semibold mt-6 mb-3">7.4 AI provider (chatbot)</h3>
+      <p className="text-muted-foreground mb-4">
+        An AI chatbot is available on our website. Your chat messages are sent to the AI provider OpenAI for processing in order to answer them. As specified by us, processing takes place regionally in the EU and without permanent storage (zero data retention). Please do not enter sensitive personal data in the chat. The legal basis is Art. 6(1)(f) GDPR (efficiently answering visitor enquiries).
+      </p>
+
+      <h3 className="text-lg font-semibold mt-6 mb-3">7.5 Fonts</h3>
+      <p className="text-muted-foreground mb-4">
+        The fonts used on the website are delivered from our own server. No connection is made to Google Fonts or other font providers.
+      </p>
+
       {/* 8. Storage period */}
       <h2 className="text-xl font-semibold mt-8 mb-4">8. Storage period</h2>
       <p className="text-muted-foreground mb-4">
@@ -194,7 +202,7 @@ export default function DatenschutzEn() {
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">
-        <em>Last updated: March 2026</em>
+        <em>Last updated: December 2026</em>
       </p>
     </div>
   );

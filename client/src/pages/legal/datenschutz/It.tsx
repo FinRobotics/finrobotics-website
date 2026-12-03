@@ -8,12 +8,10 @@ export default function DatenschutzIt() {
         Il titolare del trattamento ai sensi del Regolamento generale sulla protezione dei dati (GDPR) e di altre leggi nazionali in materia di protezione dei dati, nonché di altre disposizioni in materia di protezione dei dati, è:
       </p>
       <p className="text-muted-foreground mb-4">
-        FinRobotics<br />
-        Prof. Dr. Paul Pronobis<br />
-        c/o Libera Università di Bolzano<br />
-        Universitätsplatz 1<br />
-        39100 Bolzano, Alto Adige<br />
-        Italia<br />
+        FinRobotics GmbH i.G.<br />
+        Pforzheimer Str. 112<br />
+        76275 Ettlingen<br />
+        Germania<br />
         E-mail: paul.pronobis@finrobotics.de
       </p>
 
@@ -127,6 +125,16 @@ export default function DatenschutzIt() {
         Ulteriori informazioni: <a href="https://www.hetzner.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">hetzner.com/legal/privacy-policy</a>
       </p>
 
+      <h3 className="text-lg font-semibold mt-6 mb-3">7.4 Fornitore di IA (chatbot)</h3>
+      <p className="text-muted-foreground mb-4">
+        Sul nostro sito web è disponibile un chatbot basato su IA. I Suoi messaggi in chat vengono trasmessi al fornitore di IA OpenAI e da questo trattati per rispondere. Secondo le nostre istruzioni, il trattamento avviene a livello regionale nell'UE e senza conservazione permanente (zero data retention). La preghiamo di non inserire nella chat dati personali sensibili. La base giuridica è l'art. 6, par. 1, lett. f) GDPR (risposta efficiente alle richieste dei visitatori).
+      </p>
+
+      <h3 className="text-lg font-semibold mt-6 mb-3">7.5 Caratteri tipografici</h3>
+      <p className="text-muted-foreground mb-4">
+        I caratteri tipografici utilizzati sul sito web vengono forniti dal nostro server. Non viene stabilita alcuna connessione con Google Fonts o altri fornitori di caratteri.
+      </p>
+
       {/* 8. Periodo di conservazione */}
       <h2 className="text-xl font-semibold mt-8 mb-4">8. Periodo di conservazione</h2>
       <p className="text-muted-foreground mb-4">
@@ -194,7 +202,7 @@ export default function DatenschutzIt() {
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">
-        <em>Aggiornamento: marzo 2026</em>
+        <em>Aggiornamento: dicembre 2026</em>
       </p>
     </div>
   );

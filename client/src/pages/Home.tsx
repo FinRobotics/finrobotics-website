@@ -43,7 +43,7 @@ const agentFeatureIcons = [Send, MessageSquare, Bot, Users];
 
 const transparencyIcons = [FileSearch, Eye, History];
 
-const securityIcons = [Server, Shield, Lock, BadgeCheck, Globe];
+const securityIcons = [Globe, Shield, BadgeCheck, Lock, Server];
 
 // Beispiel-Mandanten im Dashboard-Mockup (Namen bleiben unübersetzt)
 const dashboardClients = ["Weber GmbH", "Schneider eK", "Meyer Consulting"];

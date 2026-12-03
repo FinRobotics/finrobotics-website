@@ -7,7 +7,7 @@ export default function AGBEn() {
       {/* § 1 Scope */}
       <h2 className="text-xl font-semibold mt-8 mb-4">§ 1 Scope</h2>
       <p className="text-muted-foreground mb-4">
-        (1) These terms of use (hereinafter "Terms and Conditions") apply to all contracts between FinRobotics, represented by Prof. Dr. Paul Pronobis, c/o Free University of Bozen-Bolzano, Universitätsplatz 1, 39100 Bozen-Bolzano, South Tyrol, Italy (hereinafter "Provider"), and the respective tax advisory firm, business or self-employed person (hereinafter "Customer") concerning the use of the FinRobotics platform and its AI agents.
+        (1) These terms of use (hereinafter "Terms and Conditions") apply to all contracts between FinRobotics GmbH i.G., Pforzheimer Str. 112, 76275 Ettlingen, Germany (hereinafter "Provider"), and the respective tax advisory firm, business or self-employed person (hereinafter "Customer") concerning the use of the FinRobotics platform and its AI agents.
       </p>
       <p className="text-muted-foreground mb-4">
         (2) These Terms and Conditions are addressed exclusively to entrepreneurs within the meaning of § 14 BGB (German Civil Code) or Art. 2082 Codice Civile (Italian Civil Code), in particular tax advisory firms, businesses and self-employed persons. FinRobotics does not offer services to consumers.
@@ -149,7 +149,7 @@ export default function AGBEn() {
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">
-        <em>Last updated: March 2026</em>
+        <em>Last updated: December 2026</em>
       </p>
     </div>
   );

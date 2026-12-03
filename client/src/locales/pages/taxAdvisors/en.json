@@ -5,7 +5,7 @@
     "subtitle": "One AI agent per client — your digital employee that communicates on its own, requests receipts and books them. Via WhatsApp or email. On behalf of your firm.",
     "badges": {
       "gobd": "GoBD-compliant",
-      "servers": "Servers in Germany"
+      "servers": "EU data processing"
     },
     "dashboard": {
       "title": "Müller Tax Firm Dashboard",
@@ -176,12 +176,12 @@
     }
   },
   "security": {
-    "title": "Your data. In Germany. Protected.",
+    "title": "Your data. In the EU. Protected.",
     "items": [
-      "German data centres",
-      "GDPR-compliant",
+      "AI processing in the EU",
+      "Zero data retention",
+      "ISO-certified AI infrastructure",
       "Encrypted communication",
-      "GoBD-compliant",
       "No US cloud"
     ]
   },

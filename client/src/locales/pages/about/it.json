@@ -1,7 +1,7 @@
 {
   "hero": {
     "imageAlt": "NOI Techpark Bolzano con panorama alpino",
-    "badge": "NOI Techpark Bolzano · iNEST Accelerator 2025",
+    "badge": "iNEST Accelerator 2025",
     "title": "Nati all'incrocio tra scienza e innovazione.",
     "subtitle": "FinRobotics è uno spin-off della Libera Università di Bolzano. Sviluppiamo agenti di IA che sollevano consulenti fiscali, studi di contabilità e imprenditori dal lavoro di routine."
   },
@@ -11,7 +11,7 @@
     "research": "FinRobotics nasce dalla ricerca in contabilità e intelligenza artificiale presso la <hl>Libera Università di Bolzano</hl>. La domanda che ci ha spinti: perché consulenti fiscali, contabili e imprenditori passano ancora ore su attività di routine che un'IA potrebbe svolgere?",
     "campusAlt": "Campus del NOI Techpark con vista sulle Alpi",
     "plazaAlt": "Piazza del NOI Techpark con la scultura NOI",
-    "location": "La nostra sede è il <hl>NOI Techpark</hl> di Bolzano, il polo dell'innovazione dell'Alto Adige. Come parte del <hl>programma iNEST Accelerator</hl> (finanziato dal PNRR) riceviamo coaching mirato, accesso a investitori e una rete di ricercatori e fondatori nel Nord-Est italiano.",
+    "location": "Come parte del <hl>programma iNEST Accelerator</hl> (finanziato dal PNRR) riceviamo coaching mirato, accesso a investitori e una rete di ricercatori e fondatori nel nord-est Italia.",
     "funding": "Con un contributo alla ricerca FSE+ abbiamo gettato le basi. Ora portiamo la nostra tecnologia agli studi, agli uffici e alle imprese che ne hanno più bisogno."
   },
   "mission": {
@@ -29,8 +29,8 @@
         "description": "La nostra tecnologia non nasce nel vuoto. Si basa su anni di ricerca in contabilità e IA presso la Libera Università di Bolzano e viene validata direttamente sul mercato."
       },
       {
-        "title": "Server in Germania. Conforme ai GoBD.",
-        "description": "Tutti i dati restano su server tedeschi. I nostri agenti di IA operano fin dall'inizio in conformità ai GoBD e soddisfano i requisiti dell'amministrazione finanziaria tedesca."
+        "title": "Dati nell'UE. Conforme ai GoBD.",
+        "description": "L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione permanente (zero data retention) e su un'infrastruttura IA certificata ISO. I nostri agenti di IA operano fin dall'inizio in conformità ai GoBD e soddisfano i requisiti dell'amministrazione finanziaria tedesca."
       },
       {
         "title": "Proattivi, non passivi",
@@ -52,8 +52,12 @@
         "description": "Senior architect con 18 anni di esperienza nell'IT. ML/IA nel settore finanziario. Associate Professor di ML presso ESCP Parigi."
       },
       {
-        "role": "Operations & Data Engineering",
-        "description": "Specialista in data engineering e IA. Certificato IHK come Master Professional, Business Data Professional e Big Data Engineer."
+        "role": "",
+        "description": ""
+      },
+      {
+        "role": "",
+        "description": ""
       }
     ]
   },

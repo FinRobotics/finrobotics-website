@@ -5,7 +5,7 @@
     "subtitle": "Un agente IA per ogni cliente — il Suo collaboratore digitale che comunica in autonomia, richiede i documenti e li registra. Via WhatsApp o e-mail. Per conto del Suo studio.",
     "badges": {
       "gobd": "Conforme GoBD",
-      "servers": "Server in Germania"
+      "servers": "Dati trattati nell'UE"
     },
     "dashboard": {
       "title": "Dashboard Studio Müller",
@@ -176,12 +176,12 @@
     }
   },
   "security": {
-    "title": "I Suoi dati. In Germania. Protetti.",
+    "title": "I Suoi dati. Nell'UE. Protetti.",
     "items": [
-      "Data center tedeschi",
-      "Conforme al GDPR",
+      "Elaborazione IA nell'UE",
+      "Zero data retention",
+      "Infrastruttura IA certificata ISO",
       "Comunicazione crittografata",
-      "Conforme GoBD",
       "Nessun cloud statunitense"
     ]
   },
