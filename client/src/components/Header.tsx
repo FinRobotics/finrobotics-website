@@ -96,7 +96,7 @@ export default function Header() {
           </SheetTrigger>
           <SheetContent side="right" className="flex flex-col">
             <SheetHeader>
-              <SheetTitle>{t("nav.toggleMenu")}</SheetTitle>
+              <SheetTitle>{t("nav.menu")}</SheetTitle>
             </SheetHeader>
             <nav className="mt-6 flex flex-col gap-4">
               {navLinks.map((link) => (

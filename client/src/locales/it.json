@@ -20,7 +20,8 @@
     "forBusinesses": "Per le aziende",
     "aboutUs": "Chi siamo",
     "contact": "Contatti",
-    "toggleMenu": "Apri/chiudi menu"
+    "toggleMenu": "Apri/chiudi menu",
+    "menu": "Menu"
   },
   "common": {
     "badges": {
