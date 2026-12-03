@@ -4,8 +4,8 @@ export default function AGBIt() {
   return (
     <div className="prose prose-slate max-w-none">
 
-      {/* § 1 Ambito di applicazione */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 1 Ambito di applicazione</h2>
+      {/* Articolo 1. Ambito di applicazione */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 1. Ambito di applicazione</h2>
       <p className="text-muted-foreground mb-4">
         (1) Le presenti condizioni d'uso (di seguito «Condizioni generali») si applicano a tutti i contratti tra FinRobotics GmbH i.G., rappresentata dall'amministratore Tobias Ferguson-Lämmle, Pforzheimer Str. 112, 76275 Ettlingen, Germania (di seguito «Fornitore»), e il rispettivo studio di consulenza fiscale, impresa o lavoratore autonomo (di seguito «Cliente») relativi all'utilizzo della piattaforma FinRobotics e dei relativi agenti di intelligenza artificiale.
       </p>
@@ -16,8 +16,8 @@ export default function AGBIt() {
         (3) Condizioni contrattuali del Cliente difformi, contrastanti o integrative non diventano parte del contratto, a meno che il Fornitore non ne accetti espressamente la validità per iscritto.
       </p>
 
-      {/* § 2 Descrizione dei servizi */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 2 Descrizione dei servizi</h2>
+      {/* Articolo 2. Descrizione dei servizi */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 2. Descrizione dei servizi</h2>
       <p className="text-muted-foreground mb-4">
         (1) Il Fornitore mette a disposizione del Cliente agenti basati sull'intelligenza artificiale in modalità Software-as-a-Service (SaaS). Gli agenti supportano il Cliente nelle seguenti attività:
       </p>
@@ -35,8 +35,8 @@ export default function AGBIt() {
         (3) L'esatta gamma di funzionalità dipende dal piano tariffario di volta in volta scelto e dalla descrizione dei servizi aggiornata pubblicata sul sito web del Fornitore.
       </p>
 
-      {/* § 3 Conclusione del contratto */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 3 Conclusione del contratto</h2>
+      {/* Articolo 3. Conclusione del contratto */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 3. Conclusione del contratto</h2>
       <p className="text-muted-foreground mb-4">
         (1) Il contratto è concluso tra il Fornitore e il Cliente (B2B). Il Cliente garantisce di essere legittimato a concludere il contratto e, qualora agisca in nome di un'impresa o di uno studio, di avere il potere di rappresentarli.
       </p>
@@ -47,8 +47,8 @@ export default function AGBIt() {
         (3) Con la registrazione sulla piattaforma, il Cliente presenta un'offerta vincolante per la conclusione di un contratto di utilizzo. Il contratto si conclude con la conferma della registrazione da parte del Fornitore.
       </p>
 
-      {/* § 4 Obblighi del Cliente */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 4 Obblighi del Cliente</h2>
+      {/* Articolo 4. Obblighi del Cliente */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 4. Obblighi del Cliente</h2>
       <p className="text-muted-foreground mb-4">
         (1) Il Cliente è tenuto a fornire informazioni complete e corrette al momento della registrazione e durante l'utilizzo della piattaforma e a mantenerle aggiornate.
       </p>
@@ -67,8 +67,8 @@ export default function AGBIt() {
         (4) Il Cliente non può utilizzare la piattaforma per scopi illeciti né concedere a terzi l'accesso al proprio account.
       </p>
 
-      {/* § 5 Responsabilità */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 5 Responsabilità</h2>
+      {/* Articolo 5. Responsabilità */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 5. Responsabilità</h2>
       <p className="text-muted-foreground mb-4">
         (1) Il Fornitore risponde illimitatamente dei danni derivanti dalla lesione della vita, dell'integrità fisica o della salute dovuti a una violazione dolosa o colposa degli obblighi da parte del Fornitore, nonché dei danni causati con dolo o colpa grave.
       </p>
@@ -85,8 +85,8 @@ export default function AGBIt() {
         (5) È esclusa, nei limiti consentiti dalla legge, la responsabilità per danni indiretti, danni consequenziali e mancato guadagno.
       </p>
 
-      {/* § 6 Protezione dei dati */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 6 Protezione dei dati</h2>
+      {/* Articolo 6. Protezione dei dati */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 6. Protezione dei dati</h2>
       <p className="text-muted-foreground mb-4">
         (1) Il Fornitore tratta i dati personali in conformità alle disposizioni del GDPR e delle leggi nazionali applicabili in materia di protezione dei dati. I dettagli sono riportati nell'<Link href="/datenschutz" className="text-teal-600 hover:underline">informativa sulla privacy</Link>.
       </p>
@@ -97,8 +97,8 @@ export default function AGBIt() {
         (3) Il Cliente rimane proprietario dei propri dati e può esportarli in qualsiasi momento in un formato di uso comune.
       </p>
 
-      {/* § 7 Disponibilità */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 7 Disponibilità</h2>
+      {/* Articolo 7. Disponibilità */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 7. Disponibilità</h2>
       <p className="text-muted-foreground mb-4">
         (1) Il Fornitore presta i propri servizi secondo il principio del massimo impegno (best effort). Non viene fornita alcuna garanzia di disponibilità ininterrotta della piattaforma.
       </p>
@@ -109,8 +109,8 @@ export default function AGBIt() {
         (3) Il Fornitore non risponde delle interruzioni causate da forza maggiore, malfunzionamenti presso fornitori terzi (in particolare banche o prestatori di servizi PSD2) o circostanze al di fuori della propria sfera di controllo.
       </p>
 
-      {/* § 8 Recesso */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 8 Recesso</h2>
+      {/* Articolo 8. Recesso */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 8. Recesso</h2>
       <p className="text-muted-foreground mb-4">
         (1) Ciascuna delle parti può recedere dal contratto in qualsiasi momento con un preavviso di 30 giorni con effetto dalla fine di un mese di calendario.
       </p>
@@ -121,8 +121,8 @@ export default function AGBIt() {
         (3) Alla cessazione del contratto, i dati del Cliente saranno cancellati dopo un periodo transitorio di 90 giorni, salvo che vi ostino obblighi di conservazione previsti dalla legge. Durante tale periodo il Cliente può esportare i propri dati.
       </p>
 
-      {/* § 9 Modifiche delle Condizioni generali */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 9 Modifiche delle Condizioni generali</h2>
+      {/* Articolo 9. Modifiche delle Condizioni generali */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 9. Modifiche delle Condizioni generali</h2>
       <p className="text-muted-foreground mb-4">
         (1) Il Fornitore si riserva il diritto di modificare o integrare le presenti Condizioni generali con effetto per il futuro, nella misura in cui ciò sia oggettivamente giustificato e non svantaggi il Cliente in modo irragionevole.
       </p>
@@ -133,13 +133,13 @@ export default function AGBIt() {
         (3) In caso di opposizione, il Cliente ha il diritto di recedere dal contratto con effetto dalla data di entrata in vigore della modifica.
       </p>
 
-      {/* § 10 Disposizioni finali */}
-      <h2 className="text-xl font-semibold mt-8 mb-4">§ 10 Disposizioni finali</h2>
+      {/* Articolo 10. Disposizioni finali */}
+      <h2 className="text-xl font-semibold mt-8 mb-4">Articolo 10. Disposizioni finali</h2>
       <p className="text-muted-foreground mb-4">
         (1) Ai Clienti con sede in Germania o in un altro Stato membro dell'UE (ad eccezione dell'Italia) si applica il diritto della Repubblica federale di Germania, con esclusione della Convenzione delle Nazioni Unite sui contratti di compravendita internazionale di merci (CISG). Ai Clienti con sede in Italia si applica il diritto italiano. La scelta della legge applicabile è effettuata ai sensi dell'art. 3 del Regolamento (CE) n. 593/2008 (Roma I).
       </p>
       <p className="text-muted-foreground mb-4">
-        (2) Il foro esclusivamente competente per tutte le controversie derivanti dal presente contratto o ad esso connesse è Karlsruhe, nei limiti consentiti dalla legge.
+        (2) Il foro esclusivamente competente per tutte le controversie derivanti dal presente contratto o ad esso connesse è Karlsruhe (Germania), nei limiti consentiti dalla legge.
       </p>
       <p className="text-muted-foreground mb-4">
         (3) Qualora singole disposizioni delle presenti Condizioni generali siano o divengano invalide in tutto o in parte, ciò non pregiudica la validità delle restanti disposizioni. In luogo della disposizione invalida si applica una disciplina che si avvicini il più possibile allo scopo economico della disposizione invalida (clausola di salvaguardia).

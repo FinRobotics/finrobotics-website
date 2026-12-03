@@ -5,7 +5,7 @@ export default function DatenschutzIt() {
       {/* 1. Titolare del trattamento */}
       <h2 className="text-xl font-semibold mt-8 mb-4">1. Titolare del trattamento</h2>
       <p className="text-muted-foreground mb-4">
-        Il titolare del trattamento ai sensi del Regolamento generale sulla protezione dei dati (GDPR) e di altre leggi nazionali in materia di protezione dei dati, nonché di altre disposizioni in materia di protezione dei dati, è:
+        Il titolare del trattamento ai sensi del Regolamento (UE) 2016/679 (GDPR) e del D.Lgs. 196/2003 (Codice in materia di protezione dei dati personali), nonché di altre disposizioni in materia di protezione dei dati, è:
       </p>
       <p className="text-muted-foreground mb-4">
         FinRobotics GmbH i.G.<br />
@@ -180,8 +180,10 @@ export default function DatenschutzIt() {
       {/* 12. Autorità di controllo */}
       <h2 className="text-xl font-semibold mt-8 mb-4">12. Autorità di controllo competente</h2>
       <p className="text-muted-foreground mb-4">
-        In caso di violazioni della normativa sulla protezione dei dati, l'interessato ha il diritto di proporre reclamo all'autorità di controllo competente. L'autorità di controllo competente in materia di protezione dei dati è il commissario per la protezione dei dati del Land in cui la nostra impresa ha la propria sede. Un elenco dei commissari e dei relativi recapiti è disponibile al seguente link:{' '}
+        In caso di violazioni della normativa sulla protezione dei dati, l'interessato ha il diritto di proporre reclamo all'autorità di controllo competente. Per il titolare del trattamento, l'autorità di controllo competente in Germania è il commissario per la protezione dei dati del Land in cui la nostra impresa ha la propria sede. Un elenco dei commissari e dei relativi recapiti è disponibile al seguente link:{' '}
         <a href="https://www.bfdi.bund.de/DE/Infothek/Anschriften_Links/anschriften_links-node.html" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.bfdi.bund.de</a>.
+        Gli interessati che risiedono in Italia possono inoltre rivolgersi al Garante per la protezione dei dati personali (
+        <a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">www.garanteprivacy.it</a>).
       </p>
 
       <p className="text-muted-foreground mb-4 mt-8">

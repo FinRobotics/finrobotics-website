@@ -139,7 +139,7 @@ export default function AGBEn() {
         (1) For Customers with their registered office in Germany or another EU Member State (except Italy), the law of the Federal Republic of Germany shall apply, excluding the UN Convention on Contracts for the International Sale of Goods (CISG). For Customers with their registered office in Italy, Italian law shall apply. The choice of law is made pursuant to Art. 3 of Regulation (EC) No 593/2008 (Rome I).
       </p>
       <p className="text-muted-foreground mb-4">
-        (2) The exclusive place of jurisdiction for all disputes arising out of or in connection with this contract is Karlsruhe, to the extent permitted by law.
+        (2) The exclusive place of jurisdiction for all disputes arising out of or in connection with this contract is Karlsruhe, Germany, to the extent permitted by law.
       </p>
       <p className="text-muted-foreground mb-4">
         (3) Should individual provisions of these Terms and Conditions be or become invalid in whole or in part, this shall not affect the validity of the remaining provisions. The invalid provision shall be replaced by a provision that comes closest to the economic purpose of the invalid provision (severability clause).
