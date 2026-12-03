@@ -182,7 +182,7 @@
       },
       {
         "q": "How secure is my data?",
-        "a": "Your data is processed in compliance with the GDPR and transmitted encrypted. AI processing runs regionally in the EU, without permanent storage (zero data retention) and on ISO-certified AI infrastructure. We take data protection very seriously, after all this is sensitive financial data. 🔒"
+        "a": "Your data is processed in compliance with the GDPR and transmitted encrypted. AI processing runs regionally in the EU, without permanent storage (zero data retention) and on AI infrastructure certified to ISO/IEC 42001:2023. We take data protection very seriously, after all this is sensitive financial data. 🔒"
       }
     ]
   },

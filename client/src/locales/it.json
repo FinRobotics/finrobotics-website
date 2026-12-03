@@ -182,7 +182,7 @@
       },
       {
         "q": "Quanto sono sicuri i miei dati?",
-        "a": "I Suoi dati sono trattati nel rispetto del GDPR e trasmessi in forma crittografata. L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione permanente (zero data retention) e su un'infrastruttura IA certificata ISO. Prendiamo molto sul serio la protezione dei dati, dopotutto si tratta di dati finanziari sensibili. 🔒"
+        "a": "I Suoi dati sono trattati nel rispetto del GDPR e trasmessi in forma crittografata. L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione permanente (zero data retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023. Prendiamo molto sul serio la protezione dei dati, dopotutto si tratta di dati finanziari sensibili. 🔒"
       }
     ]
   },

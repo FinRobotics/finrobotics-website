@@ -182,7 +182,7 @@
       },
       {
         "q": "Wie sicher sind meine Daten?",
-        "a": "Ihre Daten werden DSGVO-konform verarbeitet und verschlüsselt übertragen. Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung (Zero Data Retention) und auf ISO-zertifizierter KI-Infrastruktur. Wir nehmen Datenschutz sehr ernst, schließlich geht es um sensible Finanzdaten. 🔒"
+        "a": "Ihre Daten werden DSGVO-konform verarbeitet und verschlüsselt übertragen. Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Wir nehmen Datenschutz sehr ernst, schließlich geht es um sensible Finanzdaten. 🔒"
       }
     ]
   },

@@ -9,6 +9,11 @@ export default function ImpressumIt() {
         Germania
       </p>
 
+      <h2 className="text-xl font-semibold mt-8 mb-4">Amministratore</h2>
+      <p className="text-muted-foreground mb-4">
+        Tobias Ferguson-Lämmle
+      </p>
+
       <h2 className="text-xl font-semibold mt-8 mb-4">Contatti</h2>
       <p className="text-muted-foreground mb-4">
         E-mail: paul.pronobis@finrobotics.de

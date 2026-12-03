@@ -9,6 +9,11 @@ export default function ImpressumEn() {
         Germany
       </p>
 
+      <h2 className="text-xl font-semibold mt-8 mb-4">Managing director</h2>
+      <p className="text-muted-foreground mb-4">
+        Tobias Ferguson-Lämmle
+      </p>
+
       <h2 className="text-xl font-semibold mt-8 mb-4">Contact</h2>
       <p className="text-muted-foreground mb-4">
         Email: paul.pronobis@finrobotics.de

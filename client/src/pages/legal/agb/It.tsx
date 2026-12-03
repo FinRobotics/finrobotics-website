@@ -7,7 +7,7 @@ export default function AGBIt() {
       {/* § 1 Ambito di applicazione */}
       <h2 className="text-xl font-semibold mt-8 mb-4">§ 1 Ambito di applicazione</h2>
       <p className="text-muted-foreground mb-4">
-        (1) Le presenti condizioni d'uso (di seguito «Condizioni generali») si applicano a tutti i contratti tra FinRobotics GmbH i.G., Pforzheimer Str. 112, 76275 Ettlingen, Germania (di seguito «Fornitore»), e il rispettivo studio di consulenza fiscale, impresa o lavoratore autonomo (di seguito «Cliente») relativi all'utilizzo della piattaforma FinRobotics e dei relativi agenti di intelligenza artificiale.
+        (1) Le presenti condizioni d'uso (di seguito «Condizioni generali») si applicano a tutti i contratti tra FinRobotics GmbH i.G., rappresentata dall'amministratore Tobias Ferguson-Lämmle, Pforzheimer Str. 112, 76275 Ettlingen, Germania (di seguito «Fornitore»), e il rispettivo studio di consulenza fiscale, impresa o lavoratore autonomo (di seguito «Cliente») relativi all'utilizzo della piattaforma FinRobotics e dei relativi agenti di intelligenza artificiale.
       </p>
       <p className="text-muted-foreground mb-4">
         (2) Le presenti Condizioni generali si rivolgono esclusivamente a imprenditori ai sensi del § 14 BGB (codice civile tedesco) o dell'art. 2082 del Codice Civile, in particolare studi di consulenza fiscale, imprese e lavoratori autonomi. FinRobotics non offre servizi ai consumatori.

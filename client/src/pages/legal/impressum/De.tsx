@@ -8,6 +8,11 @@ export default function ImpressumDe() {
         76275 Ettlingen<br />
         Deutschland
       </p>
+
+      <h2 className="text-xl font-semibold mt-8 mb-4">Geschäftsführer</h2>
+      <p className="text-muted-foreground mb-4">
+        Tobias Ferguson-Lämmle
+      </p>
       
       <h2 className="text-xl font-semibold mt-8 mb-4">Kontakt</h2>
       <p className="text-muted-foreground mb-4">
