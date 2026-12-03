@@ -76,7 +76,6 @@ export default function DatenschutzIt() {
         Nell'ambito dell'assistenza ai clienti dello studio fornita dai nostri agenti di intelligenza artificiale possono essere trattati i seguenti dati di comunicazione:
       </p>
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
-        <li>Messaggi WhatsApp (nell'ambito della comunicazione automatizzata con i clienti dello studio)</li>
         <li>Corrispondenza e-mail</li>
         <li>Dati di contatto (nome, numero di telefono, indirizzo e-mail)</li>
       </ul>
@@ -103,7 +102,7 @@ export default function DatenschutzIt() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.1 Enable Banking Oy</h3>
       <p className="text-muted-foreground mb-4">
-        Per l'accesso ai dati bancari tramite PSD2 Open Banking utilizziamo il servizio di Enable Banking Oy, prestatore di servizi di pagamento con sede in Finlandia e soggetto alla vigilanza dell'Autorità di vigilanza finanziaria finlandese (FIN-FSA). Enable Banking opera come intermediario tecnico (AISP — Account Information Service Provider, prestatore di servizi di informazione sui conti) ed è soggetta ai rigorosi requisiti della direttiva PSD2. Il trattamento dei dati avviene all'interno dell'Unione europea.
+        Per l'accesso ai dati bancari tramite PSD2 Open Banking utilizziamo il servizio di Enable Banking Oy, prestatore di servizi di pagamento con sede in Finlandia e soggetto alla vigilanza dell'Autorità di vigilanza finanziaria finlandese (FIN-FSA). Enable Banking opera come intermediario tecnico (AISP, Account Information Service Provider, prestatore di servizi di informazione sui conti) ed è soggetta ai rigorosi requisiti della direttiva PSD2. Il trattamento dei dati avviene all'interno dell'Unione europea.
       </p>
       <p className="text-muted-foreground mb-4">
         Ulteriori informazioni: <a href="https://enablebanking.com/privacy" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">enablebanking.com/privacy</a>

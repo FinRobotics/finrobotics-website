@@ -76,7 +76,6 @@ export default function DatenschutzDe() {
         Im Rahmen der Mandantenbetreuung durch unsere KI-Agenten können folgende Kommunikationsdaten verarbeitet werden:
       </p>
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
-        <li>WhatsApp-Nachrichten (im Rahmen der automatisierten Mandantenkommunikation)</li>
         <li>E-Mail-Korrespondenz</li>
         <li>Kontaktdaten (Name, Telefonnummer, E-Mail-Adresse)</li>
       </ul>
@@ -103,7 +102,7 @@ export default function DatenschutzDe() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.1 Enable Banking Oy</h3>
       <p className="text-muted-foreground mb-4">
-        Für den Zugriff auf Bankdaten über PSD2 Open Banking nutzen wir den Dienst der Enable Banking Oy, einem in Finnland ansässigen und durch die finnische Finanzaufsichtsbehörde (FIN-FSA) regulierten Zahlungsdienstleister. Enable Banking fungiert als technischer Vermittler (AISP — Account Information Service Provider) und unterliegt den strengen Anforderungen der PSD2-Richtlinie. Die Datenverarbeitung erfolgt innerhalb der Europäischen Union.
+        Für den Zugriff auf Bankdaten über PSD2 Open Banking nutzen wir den Dienst der Enable Banking Oy, einem in Finnland ansässigen und durch die finnische Finanzaufsichtsbehörde (FIN-FSA) regulierten Zahlungsdienstleister. Enable Banking fungiert als technischer Vermittler (AISP, Account Information Service Provider) und unterliegt den strengen Anforderungen der PSD2-Richtlinie. Die Datenverarbeitung erfolgt innerhalb der Europäischen Union.
       </p>
       <p className="text-muted-foreground mb-4">
         Weitere Informationen: <a href="https://enablebanking.com/privacy" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">enablebanking.com/privacy</a>

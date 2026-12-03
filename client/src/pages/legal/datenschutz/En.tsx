@@ -76,7 +76,6 @@ export default function DatenschutzEn() {
         In the course of client support provided by our AI agents, the following communication data may be processed:
       </p>
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
-        <li>WhatsApp messages (as part of automated client communication)</li>
         <li>Email correspondence</li>
         <li>Contact details (name, telephone number, email address)</li>
       </ul>
@@ -103,7 +102,7 @@ export default function DatenschutzEn() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.1 Enable Banking Oy</h3>
       <p className="text-muted-foreground mb-4">
-        To access bank data via PSD2 Open Banking, we use the service of Enable Banking Oy, a payment service provider based in Finland and regulated by the Finnish Financial Supervisory Authority (FIN-FSA). Enable Banking acts as a technical intermediary (AISP — Account Information Service Provider) and is subject to the strict requirements of the PSD2 Directive. The data is processed within the European Union.
+        To access bank data via PSD2 Open Banking, we use the service of Enable Banking Oy, a payment service provider based in Finland and regulated by the Finnish Financial Supervisory Authority (FIN-FSA). Enable Banking acts as a technical intermediary (AISP, Account Information Service Provider) and is subject to the strict requirements of the PSD2 Directive. The data is processed within the European Union.
       </p>
       <p className="text-muted-foreground mb-4">
         Further information: <a href="https://enablebanking.com/privacy" target="_blank" rel="noopener noreferrer" className="text-teal-600 hover:underline">enablebanking.com/privacy</a>

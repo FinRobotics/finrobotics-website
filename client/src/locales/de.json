@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "FinRobotics – Digitale Mitarbeiter für die Steuerberatung der Zukunft",
-    "description": "Ein KI-Agent pro Mandant — Ihr digitaler Mitarbeiter, der selbstständig kommuniziert, Belege einfordert und bucht. Per WhatsApp oder E-Mail. Im Auftrag Ihrer Kanzlei.",
-    "ogTitle": "FinRobotics – Digitale Mitarbeiter für die Steuerberatung der Zukunft",
-    "ogDescription": "Ein KI-Agent pro Mandant — Ihr digitaler Mitarbeiter, der selbstständig kommuniziert, Belege einfordert und bucht. Per WhatsApp oder E-Mail. Im Auftrag Ihrer Kanzlei.",
-    "twitterTitle": "FinRobotics – Digitale Mitarbeiter für die Steuerberatung der Zukunft",
-    "twitterDescription": "Ein KI-Agent pro Mandant — Ihr digitaler Mitarbeiter, der selbstständig kommuniziert, Belege einfordert und bucht. Per WhatsApp oder E-Mail. Im Auftrag Ihrer Kanzlei."
+    "title": "FinRobotics: Digitale Mitarbeiter für die Steuerberatung",
+    "description": "Luca bereitet Mandantenanlage, Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft und gibt frei. KI-Verarbeitung in der EU. DATEV bleibt das Buchhaltungssystem.",
+    "ogTitle": "FinRobotics: Digitale Mitarbeiter für die Steuerberatung",
+    "ogDescription": "Luca bereitet Mandantenanlage, Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft und gibt frei. KI-Verarbeitung in der EU. DATEV bleibt das Buchhaltungssystem.",
+    "twitterTitle": "FinRobotics: Digitale Mitarbeiter für die Steuerberatung",
+    "twitterDescription": "Luca bereitet Mandantenanlage, Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft und gibt frei. KI-Verarbeitung in der EU. DATEV bleibt das Buchhaltungssystem."
   },
   "language": {
     "switcherLabel": "Sprache wählen",
@@ -43,25 +43,25 @@
   },
   "home": {
     "problem": {
-      "title": "Buchhaltung nervt. Das wissen wir.",
+      "title": "Buchhaltung bindet Zeit. Das kennen wir.",
       "without": {
         "label": "Ohne FinRobotics",
-        "heading": "Stundenlang Belegen hinterherlaufen",
+        "heading": "Belegen hinterherlaufen und Zuordnungen klären",
         "items": [
-          "Fehlende Belege? Manuell nachfragen, warten, erneut erinnern",
-          "Unsicherheit bei Buchungen — richtige Kategorie? Richtiger Steuersatz?",
-          "Informationen verstreut über E-Mail, WhatsApp und Papier",
-          "Monatsende: Hektischer Belegmarathon statt ruhiger Abschluss"
+          "Fehlende Belege manuell nachfragen, warten und erneut erinnern",
+          "Unsicherheit bei der Kontierung: Welche Kategorie, welcher Steuersatz?",
+          "Informationen verstreut über E-Mail und Papier",
+          "Am Monatsende ein Belegmarathon statt eines geordneten Abschlusses"
         ]
       },
       "with": {
-        "label": "Mit FinRobotics",
-        "heading": "Ihr digitaler Mitarbeiter erledigt die Vorarbeit",
+        "label": "Mit Luca",
+        "heading": "Luca erledigt die Vorarbeit. Ihre Kanzlei entscheidet.",
         "items": [
-          "Ihr Agent fordert fehlende Belege proaktiv an — per WhatsApp oder E-Mail",
-          "Automatische Kategorisierung und Verbuchung nach SKR03/04",
-          "Alles an einem Ort: Belege, Buchungen, Kommunikation",
-          "DATEV-Export per Klick — Ihr Steuerberater bekommt alles fertig aufbereitet"
+          "Nach Freigabe der Kanzlei fragt Luca fehlende Belege per E-Mail an",
+          "Kontierungsvorschläge mit Begründung und Aufteilung je Steuersatz",
+          "Bankumsätze werden mit Rechnungen abgeglichen und zur Prüfung vorgelegt",
+          "Ein Übergabepaket geht an DATEV. DATEV bleibt das Buchhaltungssystem"
         ]
       }
     },
@@ -69,35 +69,35 @@
       "title": "Die Menschen hinter FinRobotics",
       "text": "FinRobotics wurde von Prof. Dr. Paul Pronobis und Dipl.-Wirtschaftsinformatiker Tobias Lämmle gegründet. Dabei haben wir unsere jahrzehntelange Erfahrung in Wirtschaftsprüfung, Industrie und KI-Forschung eingebracht. Als Spin-off der Freien Universität Bozen verbinden wir akademische Präzision mit praxisnaher Technologie.",
       "quote": "„Von Professoren gebaut, die Rechnungswesen lehren. Nicht von Entwicklern, die es googeln.\"",
-      "imageAlt": "Prof. Dr. Paul Pronobis und Dipl.-Wirtsch.-Inf. Tobias Lämmle – Gründer von FinRobotics"
+      "imageAlt": "Prof. Dr. Paul Pronobis und Dipl.-Wirtsch.-Inf. Tobias Lämmle, Gründer von FinRobotics"
     },
     "features": {
-      "title": "Alles auf einen Blick",
-      "subtitle": "Die wichtigsten Funktionen, die Ihre Buchhaltung automatisieren.",
+      "title": "Was das für Unternehmen bedeutet",
+      "subtitle": "Luca arbeitet für Ihre Steuerkanzlei. Sie liefern Unterlagen, wenn die Kanzlei den Versand freigibt.",
       "items": [
         {
-          "title": "Automatische Belegerfassung",
-          "text": "Fotografieren Sie Belege oder leiten Sie Rechnungen per E-Mail weiter. Ihr Agent erkennt Betrag, Datum und Kategorie automatisch."
+          "title": "Belege bereitstellen",
+          "text": "Wenn Ihre Kanzlei eine Anfrage freigibt, erreichen Sie die Bitte per E-Mail. Sie senden den Beleg als Antwort."
         },
         {
-          "title": "Bank-Integration",
-          "text": "Verbinden Sie Ihr Geschäftskonto. Transaktionen werden automatisch abgeglichen und kategorisiert."
+          "title": "Bankkonto selbst verbinden",
+          "text": "Luca bereitet die Einladung vor. Ihre Kanzlei gibt frei. Sie verbinden das Geschäftskonto selbst."
         },
         {
-          "title": "Lernt Ihre Muster",
-          "text": "Ihr digitaler Mitarbeiter lernt Ihre Buchungsmuster und wird mit jeder Transaktion genauer."
+          "title": "Kontierung zur Prüfung",
+          "text": "Luca schlägt die Kontierung vor und begründet sie, auch mit Aufteilung auf mehrere Konten je Steuersatz. Ihre Kanzlei prüft."
         },
         {
-          "title": "Voller Überblick — jederzeit",
-          "text": "Gewinn, Liquidität, USt-Vorauszahlung – immer aktuell, immer im Blick."
+          "title": "Zahlungen zuordnen",
+          "text": "Luca gleicht Bankumsätze mit Rechnungen ab und schlägt eine Zuordnung vor."
         },
         {
-          "title": "Fragen Sie Ihren Agent",
-          "text": "Stellen Sie Fragen wie 'Wie viel Umsatz habe ich im Q3 gemacht?' — und bekommen Sie sofort Antworten."
+          "title": "Rückfragen zum Beleg",
+          "text": "Fehlen Angaben, die der Beleg nicht zeigt, kann Luca danach fragen. Der Versand erfolgt nach Freigabe der Kanzlei per E-Mail."
         },
         {
-          "title": "Fertig aufbereitet für Ihre Kanzlei",
-          "text": "Belege und Buchungsvorschläge landen direkt in DATEV. Ihre Kanzlei übernimmt alles – ohne Nachfragen und Mehraufwand."
+          "title": "Übergabe an DATEV",
+          "text": "Luca erstellt ein Übergabepaket an DATEV. DATEV bleibt das Buchhaltungssystem Ihrer Kanzlei."
         }
       ]
     },
@@ -108,7 +108,7 @@
       "benefits": [
         {
           "title": "Direkter Draht zu den Gründern",
-          "desc": "Persönlicher Support von Paul und Tobi per WhatsApp"
+          "desc": "Persönlicher Support von Paul und Tobi per E-Mail"
         },
         {
           "title": "Ihr Agent, Ihr Feedback",
@@ -116,7 +116,7 @@
         },
         {
           "title": "Ihr Feedback formt das Produkt",
-          "desc": "Sie beeinflussen direkt, welche Features als nächstes kommen"
+          "desc": "Sie beeinflussen direkt, welche Funktionen als Nächstes kommen"
         }
       ],
       "banner": {
@@ -124,102 +124,105 @@
       }
     },
     "taxAdvisorTeaser": {
-      "title": "Mehr Mandanten, weniger Aufwand",
-      "text": "Ihre Mandanten nutzen FinRobotics für die Vorarbeit. Sie erhalten perfekt aufbereitete DATEV-Exporte. Win-Win."
+      "title": "Vorarbeit für Ihre Kanzlei",
+      "text": "Luca bereitet Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft die Ergebnisse und erhält ein Übergabepaket an DATEV."
     },
     "faq": {
       "title": "Häufige Fragen",
       "items": [
         {
           "q": "Ist FinRobotics ein Ersatz für meinen Steuerberater?",
-          "a": "Nein. FinRobotics bereitet Ihre Buchhaltung so auf, dass Ihr Steuerberater deutlich weniger Arbeit hat. Sie sparen Zeit und Geld bei der Steuerberatung – aber für den Jahresabschluss und die Steuererklärung empfehlen wir weiterhin einen Steuerberater."
+          "a": "Nein. Luca bereitet die Vorarbeit vor. Ihre Kanzlei prüft und gibt frei. DATEV bleibt das Buchhaltungssystem. Für Jahresabschluss und Steuererklärung bleibt Ihr Steuerberater zuständig."
         },
         {
           "q": "Wie sicher sind meine Finanzdaten?",
-          "a": "Sehr sicher. Die KI-Verarbeitung und die Mandantendaten von FinRobotics werden DSGVO-konform in der EU verarbeitet und verschlüsselt übertragen. Wir haben keinen Zugriff auf Ihr Bankkonto – die Bank-Integration läuft über zertifizierte Schnittstellen mit reinem Lesezugriff."
+          "a": "Die KI-Verarbeitung und die Mandantendaten von FinRobotics werden in der EU verarbeitet und verschlüsselt übertragen, ohne dauerhafte Speicherung der KI-Inhalte (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Die Website selbst wird in den USA ausgeliefert. FinRobotics hat keinen Zugriff auf Ihr Bankkonto. Die Bankanbindung erfolgt über zertifizierte Schnittstellen mit reinem Lesezugriff, nachdem die Kanzlei die Einladung freigegeben hat und Sie das Konto selbst verbinden."
         },
         {
           "q": "Was passiert mit meinen Daten, wenn ich kündige?",
-          "a": "Ihre Daten gehören Ihnen. Bei Kündigung können Sie alles exportieren (DATEV, CSV). Nach einer Übergangsfrist werden Ihre Daten vollständig gelöscht."
+          "a": "Ihre Daten gehören Ihnen. Bei Kündigung können Sie alles exportieren, etwa nach DATEV oder als CSV. Nach einer Übergangsfrist werden Ihre Daten vollständig gelöscht."
         },
         {
-          "q": "Was unterscheidet FinRobotics von Buchhaltungssoftware wie sevDesk oder lexoffice?",
-          "a": "Bei klassischer Buchhaltungssoftware machen Sie die Arbeit selbst — Sie kategorisieren, Sie verbuchen, Sie exportieren. Bei FinRobotics haben Sie einen digitalen Mitarbeiter, der diese Arbeit für Sie erledigt. Sie laden Belege hoch, den Rest übernimmt Ihr Agent."
+          "q": "Was unterscheidet Luca von klassischer Buchhaltungssoftware?",
+          "a": "Klassische Software wartet auf Ihre Eingaben. Luca bereitet Mandantenanlage, Kontierung, Abgleiche und Rückfragen vor. Die Kanzlei prüft und gibt frei. Autonome Buchführung ist unser Entwicklungsziel, nicht der heutige Stand."
         }
       ]
     },
     "businessCta": {
       "title": "Ihre Kanzlei arbeitet noch nicht mit FinRobotics?",
-      "text": "Sprechen Sie Ihren Steuerberater auf FinRobotics an – oder schreiben Sie uns, wenn Sie Fragen haben."
+      "text": "Sprechen Sie Ihren Steuerberater auf FinRobotics an oder schreiben Sie uns, wenn Sie Fragen haben."
+    },
+    "chatCta": {
+      "title": "Haben Sie Fragen?",
+      "text": "Nutzen Sie den Assistenten oben auf der Seite oder schreiben Sie uns eine E-Mail. Gerne vereinbaren wir auch ein Gespräch."
     }
   },
   "chatbot": {
     "name": "FinRobotics Assistent",
     "online": "Online",
-    "welcome": "👋 Guten Tag! Ich bin der FinRobotics Assistent. Ich helfe Ihnen, Ihre Buchhaltung zu verstehen – und zu automatisieren.\n\nWorüber möchten Sie mehr erfahren?",
-    "placeholder": "Fragen Sie mich etwas über FinRobotics…",
+    "welcome": "Guten Tag. Ich bin der FinRobotics Assistent. Ich beantworte Fragen zu Luca, dem digitalen Mitarbeiter für Steuerkanzleien. Ihre Kanzlei prüft und gibt frei. Worüber möchten Sie mehr erfahren?",
+    "placeholder": "Ihre Frage an uns",
     "send": "Senden",
-    "whatsappLink": "WhatsApp schreiben 💬",
-    "errorTimeout": "Entschuldigung, ich bin gerade nicht erreichbar. Schreiben Sie uns per WhatsApp (https://wa.me/491721084289) für sofortige Hilfe! 💬",
-    "errorGeneric": "Entschuldigung, da ist etwas schiefgelaufen. Schreiben Sie uns per WhatsApp (https://wa.me/491721084289) für sofortige Hilfe! 💬",
-    "limitReached": "Sie haben das Nachrichtenlimit für diese Sitzung erreicht. Schreiben Sie uns per WhatsApp (https://wa.me/491721084289) oder E-Mail (paul.pronobis@finrobotics.de) für weitere Fragen! 💬",
+    "errorTimeout": "Entschuldigung, ich bin gerade nicht erreichbar. Schreiben Sie uns bitte an paul.pronobis@finrobotics.de.",
+    "errorGeneric": "Entschuldigung, da ist etwas schiefgelaufen. Schreiben Sie uns bitte an paul.pronobis@finrobotics.de.",
+    "limitReached": "Sie haben das Nachrichtenlimit für diese Sitzung erreicht. Schreiben Sie uns bitte an paul.pronobis@finrobotics.de oder buchen Sie ein Gespräch unter https://cal.com/team/finrobotics/finrobotics.",
     "quickReplies": [
       {
-        "q": "Wie funktioniert der KI-Agent?",
-        "a": "Ihr digitaler Mitarbeiter erfasst Belege automatisch, erstellt Buchungsvorschläge und kommuniziert proaktiv mit Ihnen — per WhatsApp oder E-Mail. Sie laden Belege hoch oder leiten Rechnungen weiter, den Rest erledigt Ihr Agent. 🤖"
+        "q": "Was kann Luca?",
+        "a": "Luca legt Mandanten im Gespräch an und bereitet die Bankanbindung vor, jeweils mit Freigabe der Kanzlei. Er gleicht Bankumsätze mit Rechnungen ab, kontiert Belege mit Begründung und Aufteilung je Steuersatz, fragt fehlende Belege nach Freigabe per E-Mail an und zieht Rechtsquellen zur Prüfung heran. Außerdem bereitet er Zahlungslisten und das Übergabepaket an DATEV vor. DATEV bleibt das Buchhaltungssystem."
       },
       {
-        "q": "Wie funktioniert die Belegerfassung?",
-        "a": "Fotografieren Sie Belege oder leiten Sie Rechnungen per E-Mail weiter. Ihr Agent erkennt automatisch Betrag, Datum, Kategorie und Umsatzsteuer. Die Daten landen direkt in Ihrer Buchhaltung — kein Abtippen mehr. ✨"
+        "q": "Wer gibt frei?",
+        "a": "Die Kanzlei prüft und gibt frei. Luca bereitet vor und entscheidet nicht allein. Autonome Buchführung ist unser Entwicklungsziel, nicht der heutige Stand."
       },
       {
-        "q": "Ist FinRobotics DATEV-kompatibel?",
-        "a": "Ja! FinRobotics erstellt fertige Buchungsvorschläge, die direkt in DATEV Unternehmen Online landen. Ihr Steuerberater kann die Daten nahtlos übernehmen – ohne Mehraufwand. 🔗"
+        "q": "Wie kommt DATEV ins Spiel?",
+        "a": "Luca erstellt ein Übergabepaket an DATEV. DATEV bleibt das Buchhaltungssystem Ihrer Kanzlei."
       },
       {
-        "q": "Brauche ich noch einen Steuerberater?",
-        "a": "FinRobotics ersetzt keinen Steuerberater. Ihr digitaler Mitarbeiter übernimmt die Vorarbeit — Belege erfassen, kategorisieren, DATEV-Export vorbereiten. Ihr Steuerberater bekommt alles fertig aufbereitet und hat deutlich weniger Routinearbeit. 🤝"
+        "q": "Wie sicher sind die Daten?",
+        "a": "Die KI-Verarbeitung und die Mandantendaten werden in der EU verarbeitet, ohne dauerhafte Speicherung der KI-Inhalte (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Die Website selbst wird in den USA ausgeliefert. Details stehen in der Datenschutzerklärung: https://finrobotics.de/datenschutz"
       },
       {
-        "q": "Wie sicher sind meine Daten?",
-        "a": "Die KI-Verarbeitung und die Mandantendaten von FinRobotics werden DSGVO-konform in der EU verarbeitet und verschlüsselt übertragen. Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Wir nehmen Datenschutz sehr ernst, schließlich geht es um sensible Finanzdaten. 🔒"
+        "q": "Was ist der nächste Schritt?",
+        "a": "Der nächste Schritt ist ein Pilot mit einem Mandanten und einem messbaren Vergleich. Buchen Sie gerne ein Gespräch (https://cal.com/team/finrobotics/finrobotics) oder schreiben Sie uns an paul.pronobis@finrobotics.de."
       }
     ]
   },
   "hub": {
-    "center": "Agent",
+    "center": "Luca",
     "nodes": [
       {
-        "label": "WhatsApp & Email",
-        "sublabel": "Mandanten-Kommunikation"
+        "label": "E-Mail",
+        "sublabel": "Beleganfrage nach Freigabe"
       },
       {
         "label": "Banking",
-        "sublabel": "Kontostände & Transaktionen"
+        "sublabel": "Abgleich mit Rechnungen"
       },
       {
-        "label": "Belege & OCR",
-        "sublabel": "Rechnungen scannen"
+        "label": "Kontierung",
+        "sublabel": "Begründung und Aufteilung"
       },
       {
-        "label": "DATEV Export",
-        "sublabel": "Buchungssätze"
+        "label": "DATEV",
+        "sublabel": "Übergabepaket"
       },
       {
-        "label": "KI-Modelle",
-        "sublabel": "GPT · Claude · Gemini"
+        "label": "Recht",
+        "sublabel": "Rechtsquellen zur Prüfung"
       },
       {
-        "label": "Fristen",
-        "sublabel": "Proaktive Erinnerungen"
+        "label": "Zahlungslisten",
+        "sublabel": "Freigabe durch die Kanzlei"
       },
       {
         "label": "Mandant",
-        "sublabel": "Self-Service"
+        "sublabel": "Wissensebene Mandant"
       },
       {
         "label": "Kanzlei",
-        "sublabel": "Dashboard & Kontrolle"
+        "sublabel": "Prüfung und Freigabe"
       }
     ]
   },

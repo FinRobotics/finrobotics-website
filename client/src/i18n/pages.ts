@@ -6,7 +6,7 @@ export const SITE_URL = "https://finrobotics.de";
 /**
  * Every public page, in every language. Used for the browser tab title, the
  * pre-rendered HTML files (scripts/prerender.mjs) and the sitemap.
- * `titleKey` is the translation used as the page title ("<title> – FinRobotics");
+ * `titleKey` is the translation used as the page title ("<title>: FinRobotics");
  * the home page uses meta.title instead.
  */
 export const PAGES = [
@@ -42,7 +42,7 @@ export function pageHead(t: TFunction, path: string): PageHead {
       twitterDescription: t("meta.twitterDescription"),
     };
   }
-  const title = `${t(page.titleKey)} – FinRobotics`;
+  const title = `${t(page.titleKey)}: FinRobotics`;
   const ogDescription = t("meta.ogDescription");
   return { title, description: t("meta.description"), ogTitle: title, ogDescription, twitterTitle: title, twitterDescription: ogDescription };
 }

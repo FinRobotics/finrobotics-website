@@ -24,7 +24,7 @@ export default function AGBEn() {
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Automated bank data synchronisation via PSD2 Open Banking</li>
         <li>Categorisation and matching of bank transactions</li>
-        <li>Automated client communication (WhatsApp, email)</li>
+        <li>Preparation of client communication by email after approval by the firm</li>
         <li>Processing and matching of receipts</li>
         <li>Preparation of preliminary bookkeeping documents</li>
       </ul>
@@ -60,7 +60,7 @@ export default function AGBEn() {
       </p>
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Linking bank accounts via PSD2 Open Banking</li>
-        <li>Automated communication via WhatsApp or email</li>
+        <li>Communication with clients by email after approval by the firm</li>
         <li>Processing of receipts and financial data</li>
       </ul>
       <p className="text-muted-foreground mb-4">

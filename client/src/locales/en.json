@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "FinRobotics – Digital employees for the tax advisory firm of the future",
-    "description": "One AI agent per client — your digital employee that communicates on its own, requests receipts and books them. Via WhatsApp or email. On behalf of your firm.",
-    "ogTitle": "FinRobotics – Digital employees for the tax advisory firm of the future",
-    "ogDescription": "One AI agent per client — your digital employee that communicates on its own, requests receipts and books them. Via WhatsApp or email. On behalf of your firm.",
-    "twitterTitle": "FinRobotics – Digital employees for the tax advisory firm of the future",
-    "twitterDescription": "One AI agent per client — your digital employee that communicates on its own, requests receipts and books them. Via WhatsApp or email. On behalf of your firm."
+    "title": "FinRobotics: Digital colleagues for tax advisory firms",
+    "description": "Luca prepares client setup, postings, matching and follow-up questions. Your firm reviews and approves. AI processing in the EU. DATEV remains the accounting system.",
+    "ogTitle": "FinRobotics: Digital colleagues for tax advisory firms",
+    "ogDescription": "Luca prepares client setup, postings, matching and follow-up questions. Your firm reviews and approves. AI processing in the EU. DATEV remains the accounting system.",
+    "twitterTitle": "FinRobotics: Digital colleagues for tax advisory firms",
+    "twitterDescription": "Luca prepares client setup, postings, matching and follow-up questions. Your firm reviews and approves. AI processing in the EU. DATEV remains the accounting system."
   },
   "language": {
     "switcherLabel": "Choose language",
@@ -43,25 +43,25 @@
   },
   "home": {
     "problem": {
-      "title": "Bookkeeping is a pain. We know.",
+      "title": "Bookkeeping takes time. We know that.",
       "without": {
         "label": "Without FinRobotics",
-        "heading": "Hours spent chasing receipts",
+        "heading": "Chasing receipts and clarifying assignments",
         "items": [
-          "Missing receipts? Ask manually, wait, remind again",
-          "Unsure about bookings — right category? Right tax rate?",
-          "Information scattered across email, WhatsApp and paper",
-          "Month-end: a frantic receipt marathon instead of a calm close"
+          "Request missing documents by hand, wait and remind again",
+          "Uncertainty when posting: which category, which tax rate?",
+          "Information scattered across email and paper",
+          "A document marathon at month-end instead of an orderly close"
         ]
       },
       "with": {
-        "label": "With FinRobotics",
-        "heading": "Your digital employee does the groundwork",
+        "label": "With Luca",
+        "heading": "Luca does the preparatory work. Your firm decides.",
         "items": [
-          "Your agent proactively requests missing receipts — via WhatsApp or email",
-          "Automatic categorisation and booking according to the German SKR03/04 charts of accounts",
-          "Everything in one place: receipts, bookings, communication",
-          "DATEV export in one click — your tax advisor gets everything ready to use"
+          "After approval by the firm Luca requests missing receipts by email",
+          "Posting suggestions with reasons and a split by tax rate",
+          "Bank transactions are matched to invoices and submitted for review",
+          "A handover package goes to DATEV. DATEV remains the accounting system"
         ]
       }
     },
@@ -69,157 +69,160 @@
       "title": "The people behind FinRobotics",
       "text": "FinRobotics was founded by Prof. Dr. Paul Pronobis and business informatics graduate Tobias Lämmle, who bring decades of experience in auditing, industry and AI research. As a spin-off of the Free University of Bozen-Bolzano, we combine academic precision with practical technology.",
       "quote": "“Built by professors who teach accounting. Not by developers who google it.”",
-      "imageAlt": "Prof. Dr. Paul Pronobis and Tobias Lämmle – founders of FinRobotics"
+      "imageAlt": "Prof. Dr. Paul Pronobis and Tobias Lämmle, founders of FinRobotics"
     },
     "features": {
-      "title": "Everything at a glance",
-      "subtitle": "The key features that automate your bookkeeping.",
+      "title": "What this means for businesses",
+      "subtitle": "Luca works for your tax firm. You provide documents when the firm approves the sending.",
       "items": [
         {
-          "title": "Automatic receipt capture",
-          "text": "Take a photo of a receipt or forward invoices by email. Your agent recognises the amount, date and category automatically."
+          "title": "Provide receipts",
+          "text": "When your firm approves a request, you receive the message by email. You send the receipt as a reply."
         },
         {
-          "title": "Bank integration",
-          "text": "Connect your business account. Transactions are matched and categorised automatically."
+          "title": "Connect the bank account yourself",
+          "text": "Luca prepares the invitation. Your firm approves. You connect the business account yourself."
         },
         {
-          "title": "Learns your patterns",
-          "text": "Your digital employee learns your booking patterns and gets more accurate with every transaction."
+          "title": "Postings for review",
+          "text": "Luca suggests the posting and explains it, including a split across accounts by tax rate. Your firm reviews."
         },
         {
-          "title": "Full overview — anytime",
-          "text": "Profit, liquidity, VAT prepayments – always up to date, always in view."
+          "title": "Match payments",
+          "text": "Luca matches bank transactions to invoices and suggests an assignment."
         },
         {
-          "title": "Ask your agent",
-          "text": "Ask questions like 'How much revenue did I make in Q3?' — and get answers instantly."
+          "title": "Follow-up questions on the receipt",
+          "text": "If facts are missing that the receipt does not show, Luca can ask for them. Sending happens after approval by the firm, by email."
         },
         {
-          "title": "Ready for your tax firm",
-          "text": "Receipts and booking suggestions go straight into DATEV. Your firm takes it from there – no follow-up questions, no extra effort."
+          "title": "Handover to DATEV",
+          "text": "Luca prepares a handover package for DATEV. DATEV remains your firm's accounting system."
         }
       ]
     },
     "deliverables": {
-      "legalNote": "Bookkeeping assistance under § 6 No. 4 of the German Tax Advisory Act (StBerG)"
+      "legalNote": "Bookkeeping support under section 6 no. 4 of the German Tax Advisory Act (StBerG)"
     },
     "beta": {
       "benefits": [
         {
-          "title": "Direct line to the founders",
-          "desc": "Personal support from Paul and Tobi via WhatsApp"
+          "title": "Direct access to the founders",
+          "desc": "Personal support from Paul and Tobi by email"
         },
         {
           "title": "Your agent, your feedback",
-          "desc": "You directly shape how your digital employee works"
+          "desc": "You directly influence how your digital colleague works"
         },
         {
           "title": "Your feedback shapes the product",
-          "desc": "You directly influence which features come next"
+          "desc": "You directly influence which functions come next"
         }
       ],
       "banner": {
-        "badge": "Closed beta"
+        "badge": "Closed Beta"
       }
     },
     "taxAdvisorTeaser": {
-      "title": "More clients, less effort",
-      "text": "Your clients use FinRobotics for the groundwork. You receive perfectly prepared DATEV exports. Win-win."
+      "title": "Preparatory work for your firm",
+      "text": "Luca prepares postings, matching and follow-up questions. Your firm reviews the results and receives a handover package for DATEV."
     },
     "faq": {
       "title": "Frequently asked questions",
       "items": [
         {
-          "q": "Does FinRobotics replace my tax advisor?",
-          "a": "No. FinRobotics prepares your bookkeeping so that your tax advisor has much less work. You save time and money on tax advice – but for the annual accounts and tax return we still recommend a tax advisor."
+          "q": "Does FinRobotics replace my tax adviser?",
+          "a": "No. Luca prepares the groundwork. Your firm reviews and approves. DATEV remains the accounting system. Your tax adviser remains responsible for the annual accounts and the tax return."
         },
         {
-          "q": "How secure is my financial data?",
-          "a": "Very secure. AI processing and FinRobotics client data are processed in the EU in compliance with the GDPR and transmitted encrypted. We have no access to your bank account – the bank integration runs through certified interfaces with read-only access."
+          "q": "How safe is my financial data?",
+          "a": "FinRobotics AI processing and client data are processed in the EU and transmitted in encrypted form, without lasting storage of AI content (Zero Data Retention), on AI infrastructure certified to ISO/IEC 42001:2023. The website itself is delivered from the USA. FinRobotics has no access to your bank account. The bank connection uses certified interfaces with read-only access after the firm has approved the invitation and you have connected the account yourself."
         },
         {
           "q": "What happens to my data if I cancel?",
-          "a": "Your data belongs to you. When you cancel, you can export everything (DATEV, CSV). After a transition period, your data is deleted completely."
+          "a": "Your data belongs to you. If you cancel you can export everything, for example to DATEV or as CSV. After a transition period your data is deleted in full."
         },
         {
-          "q": "How is FinRobotics different from accounting software like sevDesk or lexoffice?",
-          "a": "With traditional accounting software, you do the work yourself — you categorise, you book, you export. With FinRobotics you have a digital employee who does this work for you. You upload receipts, your agent takes care of the rest."
+          "q": "How does Luca differ from classic accounting software?",
+          "a": "Classic software waits for your input. Luca prepares client setup, postings, matching and follow-up questions. The firm reviews and approves. Autonomous bookkeeping is our development goal, not the current state."
         }
       ]
     },
     "businessCta": {
-      "title": "Your tax firm doesn't use FinRobotics yet?",
-      "text": "Ask your tax advisor about FinRobotics – or write to us if you have any questions."
+      "title": "Does your firm not work with FinRobotics yet?",
+      "text": "Talk to your tax adviser about FinRobotics or write to us if you have questions."
+    },
+    "chatCta": {
+      "title": "Do you have questions?",
+      "text": "Use the assistant at the top of the page or write us an email. We are also happy to arrange a conversation."
     }
   },
   "chatbot": {
-    "name": "FinRobotics Assistant",
+    "name": "FinRobotics assistant",
     "online": "Online",
-    "welcome": "👋 Hi! I'm the FinRobotics assistant. I'll help you understand your bookkeeping – and automate it.\n\nWhat would you like to know more about?",
-    "placeholder": "Ask me anything about FinRobotics…",
+    "welcome": "Good day. I am the FinRobotics assistant. I answer questions about Luca, the digital colleague for tax firms. Your firm reviews and approves. What would you like to know more about?",
+    "placeholder": "Your question to us",
     "send": "Send",
-    "whatsappLink": "Message us on WhatsApp 💬",
-    "errorTimeout": "Sorry, I can't be reached right now. Message us on WhatsApp (https://wa.me/491721084289) for immediate help! 💬",
-    "errorGeneric": "Sorry, something went wrong. Message us on WhatsApp (https://wa.me/491721084289) for immediate help! 💬",
-    "limitReached": "You've reached the message limit for this session. Message us on WhatsApp (https://wa.me/491721084289) or by email (paul.pronobis@finrobotics.de) with any further questions! 💬",
+    "errorTimeout": "Sorry, I am not available at the moment. Please write to us at paul.pronobis@finrobotics.de.",
+    "errorGeneric": "Sorry, something went wrong. Please write to us at paul.pronobis@finrobotics.de.",
+    "limitReached": "You have reached the message limit for this session. Please write to us at paul.pronobis@finrobotics.de or book a conversation at https://cal.com/team/finrobotics/finrobotics.",
     "quickReplies": [
       {
-        "q": "How does the AI agent work?",
-        "a": "Your digital employee captures receipts automatically, creates booking suggestions and communicates with you proactively — via WhatsApp or email. You upload receipts or forward invoices, your agent does the rest. 🤖"
+        "q": "What can Luca do?",
+        "a": "Luca creates clients in conversation and prepares the bank connection, each with approval by the firm. He matches bank transactions to invoices, posts receipts with reasons and a split by tax rate, requests missing receipts by email after approval and consults legal sources for review. He also prepares payment lists and the handover package for DATEV. DATEV remains the accounting system."
       },
       {
-        "q": "How does receipt capture work?",
-        "a": "Take a photo of a receipt or forward invoices by email. Your agent automatically recognises the amount, date, category and VAT. The data goes straight into your bookkeeping — no more typing. ✨"
+        "q": "Who approves?",
+        "a": "The firm reviews and approves. Luca prepares and does not decide on his own. Autonomous bookkeeping is our development goal, not the current state."
       },
       {
-        "q": "Is FinRobotics DATEV-compatible?",
-        "a": "Yes! FinRobotics creates finished booking suggestions that land directly in DATEV Unternehmen Online. Your tax advisor can take over the data seamlessly – with no extra effort. 🔗"
+        "q": "How does DATEV come into play?",
+        "a": "Luca prepares a handover package for DATEV. DATEV remains your firm's accounting system."
       },
       {
-        "q": "Do I still need a tax advisor?",
-        "a": "FinRobotics doesn't replace a tax advisor. Your digital employee does the groundwork — capturing and categorising receipts, preparing the DATEV export. Your tax advisor gets everything ready to use and has far less routine work. 🤝"
+        "q": "How safe is the data?",
+        "a": "AI processing and client data are processed in the EU, without lasting storage of AI content (Zero Data Retention), on AI infrastructure certified to ISO/IEC 42001:2023. The website itself is delivered from the USA. Details are in the privacy policy: https://finrobotics.de/en/datenschutz"
       },
       {
-        "q": "How secure is my data?",
-        "a": "AI processing and FinRobotics client data are processed in the EU in compliance with the GDPR and transmitted encrypted. AI processing runs regionally in the EU, without permanent storage (zero data retention) and on AI infrastructure certified to ISO/IEC 42001:2023. We take data protection very seriously, after all this is sensitive financial data. 🔒"
+        "q": "What is the next step?",
+        "a": "The next step is a pilot with one client and a measurable comparison. You are welcome to book a conversation (https://cal.com/team/finrobotics/finrobotics) or write to us at paul.pronobis@finrobotics.de."
       }
     ]
   },
   "hub": {
-    "center": "Agent",
+    "center": "Luca",
     "nodes": [
       {
-        "label": "WhatsApp & Email",
-        "sublabel": "Client communication"
+        "label": "Email",
+        "sublabel": "Document request after approval"
       },
       {
         "label": "Banking",
-        "sublabel": "Balances & transactions"
+        "sublabel": "Matching to invoices"
       },
       {
-        "label": "Receipts & OCR",
-        "sublabel": "Invoice scanning"
+        "label": "Posting",
+        "sublabel": "Reasons and split"
       },
       {
-        "label": "DATEV Export",
-        "sublabel": "Booking entries"
+        "label": "DATEV",
+        "sublabel": "Handover package"
       },
       {
-        "label": "AI models",
-        "sublabel": "GPT · Claude · Gemini"
+        "label": "Law",
+        "sublabel": "Legal sources for review"
       },
       {
-        "label": "Deadlines",
-        "sublabel": "Proactive reminders"
+        "label": "Payment lists",
+        "sublabel": "Approval by the firm"
       },
       {
         "label": "Client",
-        "sublabel": "Self-service"
+        "sublabel": "Client knowledge layer"
       },
       {
         "label": "Firm",
-        "sublabel": "Dashboard & control"
+        "sublabel": "Review and approval"
       }
     ]
   },

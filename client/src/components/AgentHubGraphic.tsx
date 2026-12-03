@@ -146,7 +146,7 @@ function CentralHub({ cx, cy, inView }: { cx: number; cy: number; inView: boolea
         transition={{ type: "spring", stiffness: 200, damping: 20, delay: 0.1 }}
         style={{ transformOrigin: `${cx}px ${cy}px` }}
       />
-      {/* Bot icon placeholder — rendered as foreignObject */}
+      {/* Bot icon placeholder, rendered as foreignObject */}
       <foreignObject x={cx - 24} y={cy - 36} width={48} height={48}>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "center", width: "100%", height: "100%" }}>
           <Bot size={42} color="white" strokeWidth={2} />

@@ -3,8 +3,8 @@ import { useTranslation } from "react-i18next";
 import type { ParseKeys } from "i18next";
 import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
-import HeroChatbot from "@/components/HeroChatbot";
 import { Button } from "@/components/ui/button";
+import { CONTACT } from "@/lib/contact";
 import { Link } from "wouter";
 import { Camera, Building2, Bot, BarChart3, MessageSquare, FileOutput, Check, ArrowRight, Shield } from "lucide-react";
 
@@ -161,7 +161,23 @@ export default function BusinessSection() {
             </motion.div>
           </div>
           <div className="flex justify-center lg:justify-end">
-            <HeroChatbot />
+            <div className="rounded-xl border border-border bg-background p-6 max-w-md w-full">
+              <h3 className="text-lg font-semibold text-foreground mb-2">{t("home.chatCta.title")}</h3>
+              <p className="text-sm text-muted-foreground mb-4">{t("home.chatCta.text")}</p>
+              <div className="flex flex-col sm:flex-row gap-3">
+                <Button asChild>
+                  <a href={CONTACT.bookingUrl} target="_blank" rel="noopener noreferrer">
+                    {t("common.cta.book")}
+                  </a>
+                </Button>
+                <Button variant="outline" asChild>
+                  <Link href="/kontakt">
+                    {t("common.cta.contact")}
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                  </Link>
+                </Button>
+              </div>
+            </div>
           </div>
         </div>
       </div>

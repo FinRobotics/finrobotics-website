@@ -3,7 +3,7 @@
     "imageAlt": "NOI Techpark Bozen mit Alpen-Panorama",
     "badge": "iNEST Accelerator 2025",
     "title": "Entstanden an der Schnittstelle von Wissenschaft und Innovation.",
-    "subtitle": "FinRobotics ist ein Spin-off der Freien Universität Bozen. Wir entwickeln KI-Agenten, die Steuerberatern, Buchhaltungsbüros und Unternehmern die Routinearbeit abnehmen."
+    "subtitle": "FinRobotics ist ein Spin-off der Freien Universität Bozen. Wir entwickeln mit Luca einen digitalen Mitarbeiter, der Steuerkanzleien bei der Vorarbeit unterstützt."
   },
   "origin": {
     "title": "Wo wir herkommen",
@@ -16,9 +16,9 @@
   },
   "mission": {
     "title": "Unsere Mission",
-    "p1": "80% der Buchhaltungsarbeit ist Routine: Belege sammeln, zuordnen, buchen, nachfragen. Ob in der Kanzlei, im Buchhaltungsbüro oder im eigenen Unternehmen. Das kostet Zeit, die für Wichtigeres fehlt.",
-    "p2": "Wir bauen KI-Agenten, die diese Arbeit übernehmen. Nicht als passives Tool, das auf Eingaben wartet, sondern als proaktiver digitaler Mitarbeiter, der selbstständig kommuniziert, Belege einfordert und Buchungsvorschläge erstellt.",
-    "goal": "Unser Ziel: Weniger Verwaltung. Mehr Zeit für das, was zählt."
+    "p1": "Ein großer Teil der Buchhaltungsarbeit ist Routine: Belege sammeln, zuordnen, kontieren, nachfragen. Ob in der Kanzlei, im Buchhaltungsbüro oder im eigenen Unternehmen. Das bindet Zeit, die für andere Aufgaben fehlt.",
+    "p2": "Wir bauen Luca so, dass er diese Vorarbeit vorbereitet. Die Kanzlei prüft die Ergebnisse und gibt die vorgesehenen Schritte frei. Autonome Buchführung ist unser Entwicklungsziel, nicht der heutige Stand.",
+    "goal": "Unser Ziel: Weniger Routine in der Vorarbeit. Mehr Raum für die Prüfung durch die Kanzlei."
   },
   "differentiators": {
     "title": "Was uns unterscheidet",
@@ -33,8 +33,8 @@
         "description": "Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Unsere KI-Agenten arbeiten von Anfang an GoBD-konform und erfüllen die Anforderungen der Finanzverwaltung."
       },
       {
-        "title": "Proaktiv statt passiv",
-        "description": "Unsere KI wartet nicht auf Eingaben. Sie fordert Belege selbstständig an, kommuniziert mit Mandanten per WhatsApp oder E-Mail und erstellt Buchungsvorschläge."
+        "title": "Vorbereiten, prüfen, freigeben",
+        "description": "Luca wartet nicht nur auf Eingaben. Er bereitet Beleganforderungen, Kontierung und Abgleiche vor. Der Versand an Mandanten erfolgt nach Freigabe der Kanzlei per E-Mail."
       }
     ]
   },
@@ -88,6 +88,6 @@
   },
   "cta": {
     "title": "Lassen Sie uns sprechen",
-    "text": "Sie wollen Ihre Buchhaltung automatisieren? Ob Kanzlei, Buchhaltungsbüro oder Unternehmen. Wir zeigen Ihnen wie."
+    "text": "Sie möchten Luca in Ihrer Kanzlei erproben? Wir vereinbaren gerne ein Gespräch zum Pilot mit einem Mandanten."
   }
 }

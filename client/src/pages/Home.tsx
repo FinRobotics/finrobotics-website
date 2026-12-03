@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import AgentHubGraphic from "@/components/AgentHubGraphic";
+import HeroChatbot from "@/components/HeroChatbot";
 import BusinessSection from "@/components/home/BusinessSection";
 import FoundersSection from "@/components/home/FoundersSection";
 import { CONTACT } from "@/lib/contact";
@@ -45,28 +46,22 @@ const transparencyIcons = [FileSearch, Eye, History];
 
 const securityIcons = [Globe, Shield, BadgeCheck, Lock, Server];
 
-// Beispiel-Mandanten im Dashboard-Mockup (Namen bleiben unübersetzt)
-const dashboardClients = ["Weber GmbH", "Schneider eK", "Meyer Consulting"];
-
-type ComparisonValue = "hoursDays" | "threeMinutes" | "partial";
-
 // Reihenfolge entspricht taxAdvisors.comparison.rows
-const comparisonRows: { classic: boolean | ComparisonValue; finrobotics: boolean | ComparisonValue }[] = [
+const comparisonRows: { classic: boolean; finrobotics: boolean }[] = [
   { classic: false, finrobotics: true },
   { classic: false, finrobotics: true },
   { classic: false, finrobotics: true },
   { classic: false, finrobotics: true },
-  { classic: "hoursDays", finrobotics: "threeMinutes" },
   { classic: false, finrobotics: true },
-  { classic: "partial", finrobotics: true },
+  { classic: false, finrobotics: true },
+  { classic: false, finrobotics: true },
 ];
 
 export default function Home() {
   const { t } = useTranslation();
   // Arrays (lists, cards) stored in the translation files.
   const list = <T,>(key: ParseKeys<"translation", { returnObjects: true }>) => t(key as never, { returnObjects: true }) as unknown as T[];
-  const comparisonCell = (value: boolean | ComparisonValue) =>
-    typeof value === "boolean" ? value : t(`taxAdvisors.comparison.values.${value}`);
+  const comparisonCell = (value: boolean) => value;
 
   const painPoints = painIcons.map((icon, i) => ({
     icon,
@@ -154,38 +149,9 @@ export default function Home() {
                 initial={{ opacity: 0, x: 30 }}
                 animate={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6, delay: 0.2 }}
-                className="flex justify-center lg:justify-end"
+                className="flex justify-center lg:justify-end w-full"
               >
-                <Card className="w-full max-w-md border-secondary/20 shadow-2xl">
-                  <CardContent className="p-6">
-                    <div className="flex items-center gap-2 mb-5">
-                      <div className="h-8 w-8 rounded-lg bg-secondary/10 flex items-center justify-center">
-                        <Bot className="h-4 w-4 text-secondary" />
-                      </div>
-                      <div>
-                        <p className="text-sm font-semibold">{t("taxAdvisors.hero.dashboard.title")}</p>
-                        <p className="text-xs text-muted-foreground">{t("taxAdvisors.hero.dashboard.subtitle")}</p>
-                      </div>
-                      <span className="ml-auto text-xs px-2 py-1 rounded-full bg-green-100 text-green-700">
-                        {t("taxAdvisors.hero.dashboard.live")}
-                      </span>
-                    </div>
-
-                    <div className="space-y-3">
-                      {list<{ channel: string; status: string }>("taxAdvisors.hero.dashboard.entries")
-                        .map((entry, i) => ({ name: dashboardClients[i], ...entry }))
-                        .map((entry, index) => (
-                        <div key={index} className="rounded-lg bg-muted/40 border p-3">
-                          <div className="flex items-center justify-between">
-                            <p className="text-sm font-medium">{entry.name}</p>
-                            <span className="text-[11px] text-secondary font-medium">{entry.channel}</span>
-                          </div>
-                          <p className="text-xs text-muted-foreground mt-1">{entry.status}</p>
-                        </div>
-                      ))}
-                    </div>
-                  </CardContent>
-                </Card>
+                <HeroChatbot />
               </motion.div>
             </div>
           </div>
@@ -243,24 +209,19 @@ export default function Home() {
             </motion.div>
 
             <div className="grid lg:grid-cols-2 gap-8 items-stretch">
-              <Card className="border-[#25D366]/30 shadow-lg">
+              <Card className="border-secondary/20 shadow-lg">
                 <CardContent className="p-0 overflow-hidden">
-                  <div className="bg-[#128C7E] text-white px-4 py-3 flex items-center justify-between">
-                    <div>
-                      <p className="text-sm font-semibold">{t("taxAdvisors.communication.onBehalf")}</p>
-                      <p className="text-xs text-white/80">{t("taxAdvisors.communication.whatsapp.lastSeen")}</p>
-                    </div>
-                    <MessageSquare className="h-4 w-4" />
+                  <div className="bg-primary text-primary-foreground px-4 py-3">
+                    <p className="text-sm font-semibold">{t("taxAdvisors.communication.approval.badge")}</p>
+                    <p className="text-xs text-primary-foreground/80">{t("taxAdvisors.communication.approval.status")}</p>
                   </div>
-                  <div className="bg-[#ECE5DD] p-4 space-y-3 min-h-[280px]">
-                    <div className="max-w-[85%] ml-auto bg-[#DCF8C6] rounded-xl rounded-br-sm px-3 py-2 text-sm shadow-sm">
-                      {t("taxAdvisors.communication.whatsapp.request")}
-                    </div>
-                    <div className="max-w-[85%] bg-white rounded-xl rounded-bl-sm px-3 py-2 text-sm shadow-sm">
-                      {t("taxAdvisors.communication.whatsapp.attachment")}
-                    </div>
-                    <div className="max-w-[85%] ml-auto bg-[#DCF8C6] rounded-xl rounded-br-sm px-3 py-2 text-sm shadow-sm">
-                      {t("taxAdvisors.communication.whatsapp.confirmation")}
+                  <div className="p-4 space-y-3 min-h-[280px]">
+                    <p className="text-sm font-medium">{t("taxAdvisors.communication.approval.title")}</p>
+                    <p className="text-sm text-muted-foreground">{t("taxAdvisors.communication.approval.body")}</p>
+                    <p className="text-xs text-muted-foreground">{t("taxAdvisors.communication.approval.to")}</p>
+                    <div className="flex gap-2 pt-2">
+                      <span className="text-xs px-3 py-1.5 rounded-md bg-secondary text-white">{t("taxAdvisors.communication.approval.approve")}</span>
+                      <span className="text-xs px-3 py-1.5 rounded-md bg-muted">{t("taxAdvisors.communication.approval.reject")}</span>
                     </div>
                   </div>
                 </CardContent>

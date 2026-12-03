@@ -1,7 +1,7 @@
 /**
  * Runs after `vite build`. For every page in every language it writes a ready-made
  * HTML file (real content + translated <head>, canonical and hreflang tags), so
- * search engines and link previews (WhatsApp, LinkedIn…) see the right language
+ * search engines and social link previews see the right language
  * without running JavaScript. Also writes sitemap.xml with all language versions.
  *
  *   /            -> dist/public/index.html        /en/          -> dist/public/en/index.html

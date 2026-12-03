@@ -3,7 +3,7 @@
     "imageAlt": "NOI Techpark Bolzano con panorama alpino",
     "badge": "iNEST Accelerator 2025",
     "title": "Nati all'incrocio tra scienza e innovazione.",
-    "subtitle": "FinRobotics è uno spin-off della Libera Università di Bolzano. Sviluppiamo agenti di IA che sollevano consulenti fiscali, studi di contabilità e imprenditori dal lavoro di routine."
+    "subtitle": "FinRobotics è uno spin-off della Libera Università di Bolzano. Con Luca sviluppiamo un collaboratore digitale che supporta gli studi fiscali nel lavoro preparatorio."
   },
   "origin": {
     "title": "Da dove veniamo",
@@ -16,9 +16,9 @@
   },
   "mission": {
     "title": "La nostra missione",
-    "p1": "L'80% del lavoro contabile è routine: raccogliere documenti, abbinarli, registrarli, sollecitarli. Che sia in uno studio, in un ufficio contabile o nella propria impresa. È tempo che manca per le cose più importanti.",
-    "p2": "Costruiamo agenti di IA che si fanno carico di questo lavoro. Non come uno strumento passivo che attende input, ma come un collaboratore digitale proattivo che comunica in autonomia, richiede i documenti e prepara proposte di registrazione.",
-    "goal": "Il nostro obiettivo: meno burocrazia. Più tempo per ciò che conta."
+    "p1": "Gran parte del lavoro contabile è di routine: raccogliere documenti, abbinarli, registrarli, sollecitare. Che sia in uno studio, in un ufficio contabile o in un'impresa, questo richiede tempo che manca per altri compiti.",
+    "p2": "Stiamo costruendo Luca in modo che prepari questo lavoro preliminare. Lo studio verifica i risultati e approva i passi previsti. La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale.",
+    "goal": "Il nostro obiettivo: meno routine nel lavoro preparatorio. Più spazio per la verifica da parte dello studio."
   },
   "differentiators": {
     "title": "Cosa ci distingue",
@@ -33,8 +33,8 @@
         "description": "L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione permanente (zero data retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023. I nostri agenti di IA operano fin dall'inizio in conformità ai GoBD e soddisfano i requisiti dell'amministrazione finanziaria tedesca."
       },
       {
-        "title": "Proattivi, non passivi",
-        "description": "La nostra IA non aspetta input. Richiede i documenti in autonomia, comunica con i clienti via WhatsApp o e-mail e prepara proposte di registrazione."
+        "title": "Preparare, verificare, approvare",
+        "description": "Luca non si limita ad aspettare gli inserimenti. Prepara richieste di documenti, registrazioni e riconciliazioni. L'invio ai clienti avviene via e-mail dopo l'approvazione dello studio."
       }
     ]
   },
@@ -88,6 +88,6 @@
   },
   "cta": {
     "title": "Parliamone",
-    "text": "Vuole automatizzare la Sua contabilità? Che si tratti di uno studio, di un ufficio contabile o di un'impresa. Le mostriamo come."
+    "text": "Desidera provare Luca nel Suo studio? Siamo lieti di fissare un colloquio su un pilota con un cliente."
   }
 }

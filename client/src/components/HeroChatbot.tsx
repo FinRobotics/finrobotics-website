@@ -4,7 +4,7 @@ import { Send, Bot } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 // ─── Linkify helper: turns URLs and emails into clickable links ───
-function renderLinkedText(text: string, whatsappLabel: string): React.ReactNode[] {
+function renderLinkedText(text: string): React.ReactNode[] {
   const urlRegex = /(https?:\/\/[^\s,)]+)|([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g;
   const parts: React.ReactNode[] = [];
   let lastIndex = 0;
@@ -17,8 +17,7 @@ function renderLinkedText(text: string, whatsappLabel: string): React.ReactNode[
     const url = match[1];
     const email = match[2];
     if (url) {
-      // Make wa.me links show as "WhatsApp" label
-      const label = url.includes("wa.me") ? whatsappLabel : url.replace(/^https?:\/\//, "");
+      const label = url.replace(/^https?:\/\//, "");
       parts.push(
         <a key={match.index} href={url} target="_blank" rel="noopener noreferrer"
           className="text-secondary underline underline-offset-2 hover:text-secondary/80 break-all">
@@ -279,7 +278,7 @@ export default function HeroChatbot() {
           )}
         </AnimatePresence>
 
-        {/* Quick-reply chips — hidden once user sends a free-text message */}
+        {/* Quick-reply chips, hidden once user sends a free-text message */}
         {showWelcome && visibleChips > 0 && !hasFreetextMessage && (
           <div className="flex flex-wrap gap-1.5 pl-9">
             {QUICK_REPLIES.slice(0, visibleChips).map((q, i) => {
@@ -332,7 +331,7 @@ export default function HeroChatbot() {
                   <Bot className="h-4 w-4 text-secondary" />
                 </div>
                 <div className="bg-muted/60 rounded-2xl rounded-bl-md px-3.5 py-2.5 max-w-[85%] text-sm text-foreground leading-relaxed whitespace-pre-line">
-                  {renderLinkedText(msg.text, t("chatbot.whatsappLink"))}
+                  {renderLinkedText(msg.text)}
                 </div>
               </motion.div>
             )

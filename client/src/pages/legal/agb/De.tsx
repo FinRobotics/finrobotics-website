@@ -24,7 +24,7 @@ export default function AGBDe() {
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Automatisierte Bankdatensynchronisation über PSD2 Open Banking</li>
         <li>Kategorisierung und Zuordnung von Banktransaktionen</li>
-        <li>Automatisierte Mandantenkommunikation (WhatsApp, E-Mail)</li>
+        <li>Vorbereitung der Mandantenkommunikation per E-Mail nach Freigabe durch die Kanzlei</li>
         <li>Belegverarbeitung und -zuordnung</li>
         <li>Erstellung vorbereitender Buchhaltungsunterlagen</li>
       </ul>
@@ -60,7 +60,7 @@ export default function AGBDe() {
       </p>
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Die Verknüpfung von Bankkonten über PSD2 Open Banking</li>
-        <li>Die automatisierte Kommunikation über WhatsApp oder E-Mail</li>
+        <li>Die Kommunikation mit Mandanten per E-Mail nach Freigabe durch die Kanzlei</li>
         <li>Die Verarbeitung von Belegen und Finanzdaten</li>
       </ul>
       <p className="text-muted-foreground mb-4">

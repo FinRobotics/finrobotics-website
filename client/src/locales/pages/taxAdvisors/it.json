@@ -1,214 +1,188 @@
 {
   "hero": {
-    "badge": "Per consulenti fiscali e studi",
-    "title": "Collaboratori digitali per la consulenza fiscale del futuro",
-    "subtitle": "Un agente IA per ogni cliente — il Suo collaboratore digitale che comunica in autonomia, richiede i documenti e li registra. Via WhatsApp o e-mail. Per conto del Suo studio.",
+    "badge": "Per commercialisti e studi",
+    "title": "Luca. Il Suo collaboratore digitale.",
+    "subtitle": "Luca prepara l'apertura del cliente, il collegamento bancario, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica i risultati e approva i passi previsti.",
     "badges": {
-      "gobd": "Conforme GoBD",
+      "gobd": "Conforme alla GoBD",
       "servers": "Elaborazione IA nell'UE"
-    },
-    "dashboard": {
-      "title": "Dashboard Studio Müller",
-      "subtitle": "Comunicazione e follow-up",
-      "live": "Live",
-      "entries": [
-        {
-          "channel": "WhatsApp attivo",
-          "status": "ultimo messaggio: 2 h fa"
-        },
-        {
-          "channel": "E-mail attiva",
-          "status": "ultimo messaggio: 37 min fa"
-        },
-        {
-          "channel": "WhatsApp attivo",
-          "status": "risposta in attesa da 1 g"
-        }
-      ]
     }
   },
   "pain": {
-    "title": "L'80% delle richieste dei clienti è routine",
-    "subtitle": "Il Suo team passa ore a comunicare invece di fare consulenza fiscale.",
+    "title": "Passaggi ripetitivi nel lavoro contabile",
+    "subtitle": "Luca interviene dove il Suo team ripete gli stessi passaggi da un cliente all'altro.",
     "items": [
       {
-        "title": "Sollecitare i documenti mancanti",
-        "description": "I documenti mancano regolarmente — e il Suo team deve ricordarlo manualmente a ogni cliente."
+        "title": "Sollecitare documenti mancanti",
+        "description": "Luca prepara la richiesta. Il Suo studio approva l'invio. Il cliente viene raggiunto via e-mail."
       },
       {
-        "title": "Rispondere alle domande sullo stato",
-        "description": "\"A che punto è la mia contabilità?\" è una delle richieste più frequenti in studio."
+        "title": "Pagamenti senza un abbinamento chiaro",
+        "description": "Luca riconcilia i movimenti bancari con le fatture e propone un abbinamento. Il Suo studio verifica la proposta."
       },
       {
-        "title": "Inviare promemoria delle scadenze",
-        "description": "Tenere d'occhio le scadenze e inviare promemoria costa ogni giorno tempo prezioso."
+        "title": "Rendere tracciabili le registrazioni",
+        "description": "Luca motiva ogni proposta di registrazione e ripartisce gli importi su più conti in base all'aliquota IVA. Il Suo studio approva."
       }
     ]
   },
   "communication": {
-    "title": "Il Suo agente comunica. A nome del Suo studio.",
-    "onBehalf": "FinRobotics per conto dello Studio Müller",
-    "whatsapp": {
-      "lastSeen": "ultimo accesso poco fa",
-      "request": "Buongiorno sig. Weber, ci manca ancora la ricevuta del pranzo di lavoro del 14/02. Potrebbe fotografarla velocemente?",
-      "attachment": "📸 Ricevuta_Restaurant_Loewen.jpg",
-      "confirmation": "Perfetto, 142,50 € Restaurant Löwen, registrata come spese di rappresentanza. ✅"
+    "title": "Luca prepara. Il Suo studio approva.",
+    "onBehalf": "FinRobotics per conto dello studio Müller",
+    "approval": {
+      "badge": "In attesa della Sua approvazione",
+      "status": "Richiesta di documenti al cliente",
+      "title": "Richiedere un documento mancante via e-mail",
+      "body": "Luca ha preparato il messaggio e il destinatario. Dopo la Sua approvazione l'e-mail viene inviata.",
+      "to": "A: finance@restaurant-beispiel.example",
+      "approve": "Approvare",
+      "reject": "Rifiutare"
     },
     "email": {
       "fromLabel": "Da",
       "subjectLabel": "Oggetto",
-      "subject": "Ricevuta del pranzo di lavoro del 14/02 mancante",
-      "greeting": "Buongiorno sig. Weber,",
-      "body1": "per completare la contabilità ci manca ancora la ricevuta del pranzo di lavoro del 14/02.",
-      "body2": "Risponda semplicemente a questa e-mail con la foto del documento. Lo acquisiamo automaticamente e lo assegniamo subito.",
-      "closing": "Grazie mille e cordiali saluti"
+      "subject": "Documenti relativi alla fattura 2024-184",
+      "greeting": "Buongiorno,",
+      "body1": "Per conto del Suo studio fiscale Le chiediamo il documento relativo alla fattura del 12 novembre.",
+      "body2": "Può inviare il documento rispondendo a questa e-mail.",
+      "closing": "Cordiali saluti"
     },
-    "channelNote": "WhatsApp o e-mail — sono i Suoi clienti a scegliere il canale preferito."
+    "channelNote": "Luca prepara il messaggio. Dopo l'approvazione dello studio viene inviato via e-mail."
   },
   "onboarding": {
-    "title": "Operativi in 3 passaggi",
+    "title": "Come si inizia con Luca",
     "steps": [
       {
         "title": "Creare il cliente",
-        "description": "Selezioni forma giuridica, piano dei conti e periodicità IVA — il resto è già predisposto.",
+        "description": "Nella conversazione Luca crea la scheda del cliente. Il Suo studio verifica i dati e approva.",
         "details": [
-          "Forma giuridica",
-          "Piano dei conti",
-          "Periodicità IVA"
+          "Rilevare i dati nella conversazione",
+          "Approvazione da parte dello studio",
+          "Il cliente è stato creato"
         ]
       },
       {
-        "title": "Scegliere il canale di comunicazione",
-        "description": "Configuri WhatsApp o e-mail — a seconda di come il Suo cliente preferisce comunicare.",
+        "title": "Preparare il collegamento bancario",
+        "description": "Luca prepara l'invito. Il Suo studio approva l'invio. Il cliente collega il conto aziendale in autonomia.",
         "details": [
-          "Collegare WhatsApp",
-          "Attivare l'e-mail",
-          "Branding dello studio"
+          "Preparare l'invito",
+          "Approvazione da parte dello studio",
+          "Il cliente collega il conto"
         ]
       },
       {
-        "title": "L'agente lavora in modo proattivo",
-        "description": "L'agente comunica automaticamente, sollecita i documenti e mantiene i clienti sulla giusta strada.",
+        "title": "Verifica e progetto pilota",
+        "description": "Luca prepara registrazioni, riconciliazioni e richieste di chiarimento. Il Suo studio verifica. Il passo successivo è un pilota con un cliente e un confronto misurabile.",
         "details": [
-          "Sollecitare i documenti",
-          "Ricordare le scadenze",
-          "Inviare aggiornamenti di stato"
+          "Proposte con motivazione",
+          "Verifica e approvazione da parte dello studio",
+          "Pilota con un cliente"
         ]
       }
     ]
   },
   "features": {
-    "title": "Cosa rende speciale l'agente FinRobotics",
+    "title": "Cosa fa Luca oggi",
     "items": [
       {
-        "title": "Proattivo",
-        "description": "Contatta i clienti di propria iniziativa — niente più solleciti manuali."
+        "title": "Registrazione con motivazione",
+        "description": "Luca propone la registrazione, la motiva e ripartisce gli importi su più conti in base all'aliquota IVA. Il Suo studio verifica la proposta."
       },
       {
-        "title": "Interattivo",
-        "description": "I clienti rispondono direttamente via WhatsApp o e-mail e ricevono subito un riscontro."
+        "title": "Riconciliare i movimenti bancari",
+        "description": "Luca riconcilia i movimenti bancari con le fatture e propone un abbinamento."
       },
       {
-        "title": "Capace di apprendere",
-        "description": "Riconosce gli schemi di ogni cliente e migliora le proposte di registrazione a ogni interazione."
+        "title": "Richiedere documenti mancanti",
+        "description": "Dopo l'approvazione dello studio Luca richiede i documenti mancanti via e-mail. Può anche chiedere fatti che il documento non mostra."
       },
       {
-        "title": "Isolato",
-        "description": "Ogni cliente ha il proprio agente — senza commistione di dati tra i clienti."
+        "title": "Elenchi di pagamento e DATEV",
+        "description": "Luca prepara elenchi di pagamento per l'approvazione. L'autorizzazione in banca spetta allo studio. Luca prepara poi un pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità."
       }
     ]
   },
   "transparency": {
-    "title": "Piena trasparenza. Ogni registrazione verificabile.",
-    "subtitle": "La domanda più frequente: «Posso fidarmi dell'IA?» — La nostra risposta: non deve fidarsi. Può verificare.",
+    "title": "Il Suo studio verifica e decide.",
+    "subtitle": "Luca fornisce proposte con elementi di riscontro. La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale.",
     "items": [
       {
         "title": "Motivazione della registrazione",
-        "description": "Ogni registrazione è accompagnata da una motivazione chiara. L'agente spiega perché ha registrato in quel modo — in modo tracciabile e verificabile.",
-        "example": "«Spese di rappresentanza, perché riconosciuti ristorante + elenco dei partecipanti»"
+        "description": "Ogni proposta di registrazione arriva con una motivazione chiara. Lei vede su cosa si basa Luca e può verificare la proposta.",
+        "example": "Spese di rappresentanza perché sono stati riconosciuti un ristorante e un elenco dei partecipanti"
       },
       {
-        "title": "Punteggio di affidabilità",
-        "description": "Ogni registrazione ha un punteggio di affidabilità. Dal 90% in su viene registrata automaticamente, al di sotto viene segnalata per la verifica. Lei vede sempre quanto è sicura l'IA.",
-        "example": "Affidabilità: 94% → registrata automaticamente"
+        "title": "Tre livelli di conoscenza",
+        "description": "Luca utilizza conoscenze sul cliente, sullo studio e sui suoi processi e sul diritto. In Germania consulta Gesetze im Internet. In Italia, a seconda della configurazione, Normattiva.",
+        "example": "Cliente, studio e processo, diritto"
       },
       {
-        "title": "Audit trail",
-        "description": "Documentazione completa: chi ha registrato o approvato cosa e quando. Conforme ai GoBD (le norme tedesche sulla corretta tenuta digitale della contabilità) e a prova di revisione.",
-        "example": "Agente → registrata il 14/02 alle 09:12"
+        "title": "Storico tracciabile",
+        "description": "Lei vede cosa ha proposto Luca e cosa è ancora in attesa di approvazione da parte dello studio.",
+        "example": "Proposta creata, in attesa dell'approvazione dello studio"
       }
     ],
     "mockup": {
-      "title": "Dettaglio registrazione",
-      "status": "Registrata automaticamente",
+      "title": "Proposta di registrazione",
+      "status": "Proposta da verificare",
       "receiptLabel": "Documento",
       "receipt": "Restaurant Löwen, 142,50 €",
       "accountLabel": "Conto",
       "account": "4650 · Spese di rappresentanza",
       "clientLabel": "Cliente",
-      "reasoningLabel": "Motivazione della registrazione",
-      "reasoning": "<highlight>Spese di rappresentanza</highlight> — fattura del ristorante riconosciuta, elenco dei partecipanti presente nel documento. Importo di 142,50 € registrato sul conto 4650. IVA a credito 19% = 22,77 € rilevata separatamente.",
-      "confidenceLabel": "Punteggio di affidabilità",
-      "confidenceRule": "≥ 90% → registrata automaticamente · < 90% → verifica manuale",
-      "auditLabel": "Audit trail",
+      "reasoningLabel": "Motivazione",
+      "reasoning": "<highlight>Spese di rappresentanza</highlight> perché sono stati riconosciuti una fattura di un ristorante e un elenco dei partecipanti. Importo 142,50 € proposto sul conto 4650. IVA a credito 19% = 22,77 € indicata separatamente. Il Suo studio verifica la proposta.",
+      "confidenceLabel": "Tracciabilità",
+      "confidenceRule": "Il valore indica quanto la proposta è tracciabile. La registrazione avviene solo dopo la verifica da parte dello studio.",
+      "auditLabel": "Storico",
       "audit": [
         {
-          "time": "14/02/2025, 08:47",
-          "event": "Documento ricevuto via WhatsApp",
-          "actor": "Weber GmbH"
+          "time": "14.02.2026, 08:47",
+          "event": "Proposta di registrazione creata",
+          "actor": "Luca"
         },
         {
-          "time": "14/02/2025, 08:47",
-          "event": "OCR e classificazione completati",
-          "actor": "Agente"
+          "time": "14.02.2026, 08:47",
+          "event": "Motivazione e ripartizione registrate",
+          "actor": "Luca"
         },
         {
-          "time": "14/02/2025, 08:47",
-          "event": "Registrazione creata (affidabilità: 94%)",
-          "actor": "Agente"
-        },
-        {
-          "time": "14/02/2025, 09:12",
-          "event": "Registrazione confermata automaticamente",
-          "actor": "Sistema"
+          "time": "14.02.2026, 08:48",
+          "event": "In attesa di approvazione",
+          "actor": "Studio Müller"
         }
       ]
     }
   },
   "security": {
-    "title": "I dati dei clienti. Nell'UE. Protetti.",
+    "title": "I dati dei Suoi clienti. Nell'UE. Protetti.",
     "items": [
       "Elaborazione IA nell'UE",
-      "Zero data retention",
-      "Certificata secondo ISO/IEC 42001:2023",
+      "Zero Data Retention",
+      "Certificato secondo ISO/IEC 42001:2023",
       "Comunicazione crittografata",
-      "Nessun cloud USA per IA e dati dei clienti"
+      "Nessun cloud statunitense per IA e dati dei clienti"
     ]
   },
   "comparison": {
-    "title": "Software tradizionale vs. agente FinRobotics",
+    "title": "Cosa prepara Luca",
     "headers": {
-      "feature": "Funzionalità",
-      "classic": "Software tradizionale",
-      "finrobotics": "FinRobotics"
+      "feature": "Funzione",
+      "classic": "Software classico",
+      "finrobotics": "Luca"
     },
     "rows": [
-      "Comunicazione proattiva con i clienti",
-      "Raggiungibilità 24/7",
-      "Integrazione WhatsApp ed e-mail",
-      "Agente dedicato per ogni cliente",
-      "Tempo di configurazione",
-      "Apprendimento per singolo cliente",
-      "Compatibile con DATEV"
-    ],
-    "values": {
-      "hoursDays": "Ore–giorni",
-      "threeMinutes": "3 minuti",
-      "partial": "In parte"
-    }
+      "Registrazione con motivazione e ripartizione per aliquota IVA",
+      "Riconciliazione dei movimenti bancari con le fatture",
+      "Richiesta di documenti mancanti via e-mail dopo l'approvazione",
+      "Richiesta di fatti che il documento non mostra",
+      "Consultazione di fonti giuridiche per la verifica",
+      "Preparazione di elenchi di pagamento per l'approvazione",
+      "Pacchetto di consegna per DATEV"
+    ]
   },
   "cta": {
-    "title": "Richieda una demo per il Suo studio",
-    "text": "In un colloquio personale Le mostriamo come FinRobotics si inserisce nel Suo studio e quali clienti ne trarranno beneficio per primi."
+    "title": "Concordare un pilota con un cliente",
+    "text": "Nel colloquio definiamo il passo successivo: un pilota con un cliente e un confronto misurabile. Non formuliamo promesse fisse su tempi o costi."
   }
 }

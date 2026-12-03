@@ -24,7 +24,7 @@ export default function AGBIt() {
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Sincronizzazione automatizzata dei dati bancari tramite PSD2 Open Banking</li>
         <li>Categorizzazione e abbinamento delle transazioni bancarie</li>
-        <li>Comunicazione automatizzata con i clienti dello studio (WhatsApp, e-mail)</li>
+        <li>Preparazione della comunicazione con i clienti via e-mail dopo l'approvazione dello studio</li>
         <li>Elaborazione e abbinamento dei documenti contabili</li>
         <li>Predisposizione di documentazione contabile preparatoria</li>
       </ul>
@@ -60,7 +60,7 @@ export default function AGBIt() {
       </p>
       <ul className="list-disc pl-6 text-muted-foreground mb-4 space-y-1">
         <li>Il collegamento di conti bancari tramite PSD2 Open Banking</li>
-        <li>La comunicazione automatizzata tramite WhatsApp o e-mail</li>
+        <li>La comunicazione con i clienti via e-mail dopo l'approvazione dello studio</li>
         <li>Il trattamento di documenti contabili e dati finanziari</li>
       </ul>
       <p className="text-muted-foreground mb-4">
