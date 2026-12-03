@@ -12,7 +12,7 @@
   "toast": "Email client opened! Alternatively, write to us directly at kontakt@finrobotics.de",
   "success": {
     "title": "Your email client has been opened!",
-    "text": "Please send the pre-filled email. If your email client didn't open, write to us directly at <link>kontakt@finrobotics.de</link>",
+    "text": "Please send the pre-filled email. If your email client did not open, write to us directly at <link>kontakt@finrobotics.de</link>",
     "again": "Send another message"
   },
   "form": {
@@ -25,7 +25,7 @@
     "company": "Company (optional)",
     "companyPlaceholder": "Your company",
     "subject": "Subject",
-    "subjectPlaceholder": "What's it about?",
+    "subjectPlaceholder": "What is it about?",
     "message": "Message",
     "messagePlaceholder": "Your message to us...",
     "sending": "Sending...",
@@ -33,7 +33,7 @@
   },
   "info": {
     "title": "Contact information",
-    "text": "We're here to help. Get in touch via the form or directly by email.",
+    "text": "We are here to help. Get in touch via the form or directly by email.",
     "items": [
       {
         "title": "Email",

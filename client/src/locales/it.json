@@ -5,7 +5,8 @@
     "ogTitle": "FinRobotics: Collaboratori digitali per la consulenza fiscale",
     "ogDescription": "Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica e approva. Elaborazione IA nell'UE. DATEV resta il sistema di contabilità.",
     "twitterTitle": "FinRobotics: Collaboratori digitali per la consulenza fiscale",
-    "twitterDescription": "Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica e approva. Elaborazione IA nell'UE. DATEV resta il sistema di contabilità."
+    "twitterDescription": "Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica e approva. Elaborazione IA nell'UE. DATEV resta il sistema di contabilità.",
+    "keywords": "studio fiscale, Luca, IA, contabilità, DATEV, FinRobotics, consulenza fiscale"
   },
   "language": {
     "switcherLabel": "Scegli la lingua",
@@ -32,7 +33,7 @@
     }
   },
   "footer": {
-    "tagline": "Agenti IA per studi fiscali e i loro clienti.",
+    "tagline": "Agenti IA per gli studi fiscali e i loro clienti.",
     "navigation": "Navigazione",
     "legal": "Note legali",
     "imprint": "Note legali (Impressum)",
@@ -58,7 +59,7 @@
         "label": "Con Luca",
         "heading": "Luca svolge il lavoro preparatorio. Il Suo studio decide.",
         "items": [
-          "Dopo l'approvazione dello studio Luca richiede i documenti mancanti via e-mail",
+          "Dopo l'approvazione dello studio, Luca richiede i documenti mancanti via e-mail",
           "Proposte di registrazione con motivazione e ripartizione per aliquota IVA",
           "I movimenti bancari vengono riconciliati con le fatture e sottoposti a verifica",
           "Un pacchetto di consegna va a DATEV. DATEV resta il sistema di contabilità"
@@ -125,7 +126,7 @@
     },
     "team": {
       "title": "Il team",
-      "link": "Di più su di noi"
+      "link": "Scopra di più su di noi"
     }
   },
   "chatbot": {
@@ -140,7 +141,7 @@
     "quickReplies": [
       {
         "q": "Cosa può fare Luca?",
-        "a": "Luca crea i clienti nella conversazione e prepara il collegamento bancario, in entrambi i casi con approvazione dello studio. Riconcilia i movimenti bancari con le fatture, registra i documenti con motivazione e ripartizione per aliquota IVA, richiede i documenti mancanti via e-mail dopo l'approvazione e consulta fonti giuridiche per la verifica. Prepara inoltre elenchi di pagamento e il pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità."
+        "a": "Luca crea i clienti nella conversazione e prepara il collegamento bancario, in entrambi i casi con approvazione dello studio. Riconcilia i movimenti bancari con le fatture, propone la registrazione dei documenti con motivazione e ripartizione per aliquota IVA, richiede i documenti mancanti via e-mail dopo l'approvazione e consulta fonti giuridiche per la verifica. Prepara inoltre elenchi di pagamento e il pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità."
       },
       {
         "q": "Chi approva?",

@@ -33,7 +33,7 @@
       "badge": "Waiting for your approval",
       "status": "Document request to the client",
       "title": "Request a missing receipt by email",
-      "body": "Luca has prepared the message and the recipient. After your approval the email is sent.",
+      "body": "Luca has prepared the message and the recipient. After your approval, the email is sent.",
       "to": "To: finance@restaurant-beispiel.example",
       "approve": "Approve",
       "reject": "Decline"
@@ -43,7 +43,7 @@
       "subjectLabel": "Subject",
       "subject": "Documents for invoice 2024-184",
       "greeting": "Hello,",
-      "body1": "On behalf of your tax firm we kindly ask for the receipt for the invoice dated 12 November.",
+      "body1": "On behalf of your tax firm, we kindly ask for the receipt for the invoice dated 12 November.",
       "body2": "You can send the receipt as a reply to this email.",
       "closing": "Kind regards"
     },

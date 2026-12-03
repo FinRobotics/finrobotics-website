@@ -5,7 +5,8 @@
     "ogTitle": "FinRobotics: Digital colleagues for tax advisory firms",
     "ogDescription": "Luca prepares client setup, postings, matching and follow-up questions. Your firm reviews and approves. AI processing in the EU. DATEV remains the accounting system.",
     "twitterTitle": "FinRobotics: Digital colleagues for tax advisory firms",
-    "twitterDescription": "Luca prepares client setup, postings, matching and follow-up questions. Your firm reviews and approves. AI processing in the EU. DATEV remains the accounting system."
+    "twitterDescription": "Luca prepares client setup, postings, matching and follow-up questions. Your firm reviews and approves. AI processing in the EU. DATEV remains the accounting system.",
+    "keywords": "tax firm, Luca, AI, bookkeeping, DATEV, FinRobotics, tax advisory"
   },
   "language": {
     "switcherLabel": "Choose language",
@@ -27,7 +28,7 @@
       "gdpr": "GDPR-compliant"
     },
     "cta": {
-      "book": "Book an intro call",
+      "book": "Book an initial meeting",
       "contact": "Get in touch"
     }
   },
@@ -58,7 +59,7 @@
         "label": "With Luca",
         "heading": "Luca does the preparatory work. Your firm decides.",
         "items": [
-          "After approval by the firm Luca requests missing receipts by email",
+          "After approval by the firm, Luca requests missing receipts by email",
           "Posting suggestions with reasons and a split by tax rate",
           "Bank transactions are matched to invoices and submitted for review",
           "A handover package goes to DATEV. DATEV remains the accounting system"
@@ -67,7 +68,7 @@
     },
     "features": {
       "title": "What this means for businesses",
-      "subtitle": "Luca works for your tax firm. You provide documents when the firm approves the sending.",
+      "subtitle": "Luca works for your tax firm. You provide documents after the firm has approved the request.",
       "items": [
         {
           "title": "Provide receipts",
@@ -111,7 +112,7 @@
         },
         {
           "q": "What happens to my data if I cancel?",
-          "a": "Your data belongs to you. If you cancel you can export everything, for example to DATEV or as CSV. After a transition period your data is deleted in full."
+          "a": "Your data belongs to you. If you cancel, you can export everything, for example to DATEV or as CSV. After a transition period your data is deleted in full."
         },
         {
           "q": "How does Luca differ from classic accounting software?",
@@ -131,7 +132,7 @@
   "chatbot": {
     "name": "FinRobotics assistant",
     "online": "Online",
-    "welcome": "Good day. I am the FinRobotics assistant. I answer questions about Luca, the digital colleague for tax firms. Your firm reviews and approves. What would you like to know more about?",
+    "welcome": "Hello. I am the FinRobotics assistant. I answer questions about Luca, the digital colleague for tax firms. Your firm reviews and approves. What would you like to know more about?",
     "placeholder": "Your question to us",
     "send": "Send",
     "errorTimeout": "Sorry, I am not available at the moment. Please write to us at kontakt@finrobotics.de.",
@@ -140,7 +141,7 @@
     "quickReplies": [
       {
         "q": "What can Luca do?",
-        "a": "Luca creates clients in conversation and prepares the bank connection, each with approval by the firm. He matches bank transactions to invoices, posts receipts with reasons and a split by tax rate, requests missing receipts by email after approval and consults legal sources for review. He also prepares payment lists and the handover package for DATEV. DATEV remains the accounting system."
+        "a": "Luca creates clients in conversation and prepares the bank connection, each with approval by the firm. He matches bank transactions to invoices, suggests postings for receipts with reasons and a split by tax rate, requests missing receipts by email after approval and consults legal sources for review. He also prepares payment lists and the handover package for DATEV. DATEV remains the accounting system."
       },
       {
         "q": "Who approves?",
