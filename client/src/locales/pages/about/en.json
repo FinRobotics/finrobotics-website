@@ -16,9 +16,9 @@
   },
   "mission": {
     "title": "Our mission",
-    "p1": "A large part of bookkeeping work is routine: collecting documents, assigning them, posting them and following up. Whether in a tax firm, an accounting office or a company, this takes time that is needed for other tasks.",
-    "p2": "We are building Luca so that he prepares this groundwork. The firm reviews the results and approves the planned steps. Autonomous bookkeeping is our development goal, not the current state.",
-    "goal": "Our aim: less routine in the preparatory work. More room for review by the firm."
+    "p1": "A large part of bookkeeping work is routine. That takes time that may be missing for review by the firm.",
+    "p2": "Luca prepares this groundwork. The firm reviews the results and approves.",
+    "goal": "Autonomous bookkeeping is our development goal, not the current state."
   },
   "differentiators": {
     "title": "What sets us apart",
@@ -26,15 +26,15 @@
     "items": [
       {
         "title": "Research meets practice",
-        "description": "Our technology is not developed in a vacuum. It is based on years of research in accounting and AI at the Free University of Bozen-Bolzano and is validated directly in the market."
+        "description": "The work comes from research in accounting and AI at the Free University of Bozen-Bolzano and is reviewed in practice."
       },
       {
         "title": "Client data in the EU. GoBD-compliant.",
-        "description": "AI processing runs regionally in the EU, without permanent storage (zero data retention) and on AI infrastructure certified to ISO/IEC 42001:2023. Our AI agents are GoBD-compliant from day one and meet the requirements of the German tax authorities."
+        "description": "AI processing runs regionally in the EU, without lasting storage of AI content (Zero Data Retention), on AI infrastructure certified to ISO/IEC 42001:2023."
       },
       {
         "title": "Prepare, review, approve",
-        "description": "Luca does not only wait for input. He prepares document requests, postings and matching. Messages to clients are sent by email after approval by the firm."
+        "description": "Luca prepares document requests, postings and matching. Messages to clients are sent by email after approval by the firm."
       }
     ]
   },
@@ -67,22 +67,17 @@
       {
         "year": "2024",
         "title": "Research project",
-        "event": "Launched as a research project at the Free University of Bozen-Bolzano. ESF+ grant for AI-powered bookkeeping automation."
+        "event": "Launched as a research project at the Free University of Bozen-Bolzano, with an ESF+ grant."
       },
       {
         "year": "2025",
         "title": "iNEST Accelerator",
-        "event": "Admitted to the university's iNEST Accelerator programme. Development of the multi-agent architecture."
+        "event": "Admitted to the university's iNEST Accelerator programme."
       },
       {
         "year": "2026",
-        "title": "Pilot phase",
-        "event": "First pilot projects with firms and businesses. Platform launch with banking integration and proactive communication."
-      },
-      {
-        "year": "Future",
-        "title": "Scaling",
-        "event": "Expansion across the DACH region. International markets. Building an ecosystem for digital tax advisory."
+        "title": "Pilot",
+        "event": "The next step is a pilot with one client and a measurable comparison. Luca prepares, the firm reviews and approves."
       }
     ]
   },

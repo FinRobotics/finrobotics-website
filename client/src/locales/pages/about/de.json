@@ -16,25 +16,25 @@
   },
   "mission": {
     "title": "Unsere Mission",
-    "p1": "Ein großer Teil der Buchhaltungsarbeit ist Routine: Belege sammeln, zuordnen, kontieren, nachfragen. Ob in der Kanzlei, im Buchhaltungsbüro oder im eigenen Unternehmen. Das bindet Zeit, die für andere Aufgaben fehlt.",
-    "p2": "Wir bauen Luca so, dass er diese Vorarbeit vorbereitet. Die Kanzlei prüft die Ergebnisse und gibt die vorgesehenen Schritte frei. Autonome Buchführung ist unser Entwicklungsziel, nicht der heutige Stand.",
-    "goal": "Unser Ziel: Weniger Routine in der Vorarbeit. Mehr Raum für die Prüfung durch die Kanzlei."
+    "p1": "Ein großer Teil der Buchhaltungsarbeit ist Routine. Das bindet Zeit, die für die Prüfung durch die Kanzlei fehlen kann.",
+    "p2": "Luca bereitet diese Vorarbeit vor. Die Kanzlei prüft die Ergebnisse und gibt frei.",
+    "goal": "Autonome Buchführung ist unser Entwicklungsziel, nicht der heutige Stand."
   },
   "differentiators": {
     "title": "Was uns unterscheidet",
-    "subtitle": "Drei Prinzipien, die unsere Arbeit leiten.",
+    "subtitle": "Drei Leitlinien unserer Arbeit.",
     "items": [
       {
         "title": "Forschung trifft Praxis",
-        "description": "Unsere Technologie entsteht nicht im Vakuum. Sie basiert auf jahrelanger Forschung in Accounting und KI an der Freien Universität Bozen und wird direkt am Markt validiert."
+        "description": "Die Arbeit entsteht aus der Forschung in Accounting und KI an der Freien Universität Bozen und wird in der Praxis geprüft."
       },
       {
         "title": "Mandantendaten in der EU. GoBD-konform.",
-        "description": "Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Unsere KI-Agenten arbeiten von Anfang an GoBD-konform und erfüllen die Anforderungen der Finanzverwaltung."
+        "description": "Die KI-Verarbeitung läuft regional in der EU, ohne dauerhafte Speicherung der KI-Inhalte (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur."
       },
       {
         "title": "Vorbereiten, prüfen, freigeben",
-        "description": "Luca wartet nicht nur auf Eingaben. Er bereitet Beleganforderungen, Kontierung und Abgleiche vor. Der Versand an Mandanten erfolgt nach Freigabe der Kanzlei per E-Mail."
+        "description": "Luca bereitet Beleganforderungen, Kontierung und Abgleiche vor. Der Versand an Mandanten erfolgt nach Freigabe der Kanzlei per E-Mail."
       }
     ]
   },
@@ -67,22 +67,17 @@
       {
         "year": "2024",
         "title": "Forschungsprojekt",
-        "event": "Start als Forschungsprojekt an der Freien Universität Bozen. ESF+ Zuschuss für KI-gestützte Buchhaltungsautomatisierung."
+        "event": "Start als Forschungsprojekt an der Freien Universität Bozen, mit einem ESF+ Zuschuss."
       },
       {
         "year": "2025",
         "title": "iNEST Accelerator",
-        "event": "Aufnahme in das iNEST Accelerator-Programm der Universität. Entwicklung der Multi-Agent-Architektur."
+        "event": "Aufnahme in das iNEST Accelerator-Programm der Universität."
       },
       {
         "year": "2026",
-        "title": "Pilotphase",
-        "event": "Erste Pilotprojekte mit Kanzleien und Unternehmen. Launch der Plattform mit Banking-Integration und proaktiver Kommunikation."
-      },
-      {
-        "year": "Zukunft",
-        "title": "Skalierung",
-        "event": "Expansion im DACH-Raum. Internationale Märkte. Aufbau eines Ökosystems für die digitale Steuerberatung."
+        "title": "Pilot",
+        "event": "Nächster Schritt ist ein Pilot mit einem Mandanten und einem messbaren Vergleich. Luca bereitet vor, die Kanzlei prüft und gibt frei."
       }
     ]
   },

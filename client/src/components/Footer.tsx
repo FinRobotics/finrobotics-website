@@ -3,17 +3,17 @@ import { Linkedin } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { LogoMark } from "@/components/icons";
 import { scrollToHash } from "@/lib/scrollToHash";
+import { CONTACT } from "@/lib/contact";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
   const { t } = useTranslation();
 
   const footerLinks = {
-    produkt: [
-      { href: "/#fuer-unternehmen", label: t("nav.forBusinesses") },
-    ],
-    unternehmen: [
+    navigation: [
+      { href: "/", label: t("footer.home") },
       { href: "/ueber-uns", label: t("nav.aboutUs") },
+      { href: "/#fuer-unternehmen", label: t("nav.forBusinesses") },
       { href: "/kontakt", label: t("nav.contact") },
     ],
     rechtliches: [
@@ -27,7 +27,6 @@ export default function Footer() {
     <footer className="border-t border-border bg-muted/30">
       <div className="container py-12 md:py-16">
         <div className="grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12">
-          {/* Logo & Description */}
           <div className="col-span-2 md:col-span-1">
             <Link href="/" className="flex items-center gap-2 mb-4">
               <LogoMark />
@@ -36,7 +35,23 @@ export default function Footer() {
             <p className="text-sm text-muted-foreground mb-4">
               {t("footer.tagline")}
             </p>
-            <div className="flex gap-3">
+            <div className="flex flex-col gap-2 text-sm">
+              <a
+                href={`mailto:${CONTACT.email}`}
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
+                {CONTACT.email}
+              </a>
+              <a
+                href={CONTACT.bookingUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-muted-foreground hover:text-foreground transition-colors"
+              >
+                {t("common.cta.book")}
+              </a>
+            </div>
+            <div className="flex gap-3 mt-4">
               <a
                 href="https://linkedin.com/in/paulpronobis"
                 target="_blank"
@@ -49,11 +64,10 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Navigation */}
           <div>
             <h4 className="font-semibold text-foreground mb-4">{t("footer.navigation")}</h4>
             <ul className="space-y-3">
-              {[...footerLinks.produkt, ...footerLinks.unternehmen].map((link) => (
+              {footerLinks.navigation.map((link) => (
                 <li key={link.href + link.label}>
                   <Link
                     href={link.href}
@@ -67,7 +81,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Rechtliches */}
           <div>
             <h4 className="font-semibold text-foreground mb-4">{t("footer.legal")}</h4>
             <ul className="space-y-3">
@@ -86,17 +99,10 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* Bottom Bar */}
-        <div className="mt-12 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4">
+        <div className="mt-12 pt-8 border-t border-border">
           <p className="text-sm text-muted-foreground">
             {t("footer.copyright", { year: currentYear })}
           </p>
-          <div className="flex items-center gap-4 text-sm text-muted-foreground">
-            <span className="flex items-center gap-1">
-              <span className="inline-block w-2 h-2 rounded-full bg-green-500"></span>
-              {t("footer.status")}
-            </span>
-          </div>
         </div>
       </div>
     </footer>

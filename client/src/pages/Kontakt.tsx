@@ -14,7 +14,6 @@ import type { ParseKeys } from "i18next";
 import {
   Mail,
   MapPin,
-  Clock,
   Send,
   CheckCircle,
 } from "lucide-react";
@@ -60,7 +59,6 @@ export default function Kontakt() {
   const contactInfoMeta = [
     { icon: Mail, href: `mailto:${CONTACT.email}` },
     { icon: MapPin, href: null },
-    { icon: Clock, href: null },
   ];
   const contactInfo = list<{ title: string; value: string }>("contact.info.items").map((item, i) => ({
     ...contactInfoMeta[i],
@@ -219,9 +217,9 @@ export default function Kontakt() {
                 
                 <Card className="bg-secondary/5 border-secondary/20">
                   <CardContent className="p-6">
-                    <h3 className="font-semibold mb-2">{t("contact.demo.title")}</h3>
+                    <h3 className="font-semibold mb-2">{t("contact.pilot.title")}</h3>
                     <p className="text-muted-foreground text-sm mb-4">
-                      {t("contact.demo.text")}
+                      {t("contact.pilot.text")}
                     </p>
                     <Button variant="outline" className="w-full" asChild>
                       <a href={CONTACT.bookingUrl} target="_blank" rel="noopener noreferrer">

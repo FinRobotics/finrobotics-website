@@ -39,7 +39,7 @@
     "privacy": "Privacy",
     "terms": "Condizioni generali",
     "copyright": "© {{year}} FinRobotics GmbH i.G. Spin-off della Libera Università di Bolzano.",
-    "status": "Tutti i sistemi operativi"
+    "home": "Pagina iniziale"
   },
   "home": {
     "problem": {
@@ -64,12 +64,6 @@
           "Un pacchetto di consegna va a DATEV. DATEV resta il sistema di contabilità"
         ]
       }
-    },
-    "founders": {
-      "title": "Le persone dietro FinRobotics",
-      "text": "FinRobotics è stata fondata dal Prof. Dr. Paul Pronobis e da Tobias Lämmle, laureato in informatica aziendale, che portano decenni di esperienza nella revisione contabile, nell'industria e nella ricerca sull'IA. Come spin-off della Libera Università di Bolzano, uniamo il rigore accademico a una tecnologia concreta.",
-      "quote": "«Creato da professori che insegnano contabilità. Non da sviluppatori che la cercano su Google.»",
-      "imageAlt": "Prof. Dr. Paul Pronobis e Tobias Lämmle, fondatori di FinRobotics"
     },
     "features": {
       "title": "Cosa significa per le imprese",
@@ -104,29 +98,6 @@
     "deliverables": {
       "legalNote": "Supporto alla contabilità ai sensi del § 6 n. 4 StBerG"
     },
-    "beta": {
-      "benefits": [
-        {
-          "title": "Contatto diretto con i fondatori",
-          "desc": "Supporto personale di Paul e Tobi via e-mail"
-        },
-        {
-          "title": "Il Suo agente, il Suo feedback",
-          "desc": "Influisce direttamente su come lavora il Suo collaboratore digitale"
-        },
-        {
-          "title": "Il Suo feedback plasma il prodotto",
-          "desc": "Influisce direttamente sulle funzioni successive"
-        }
-      ],
-      "banner": {
-        "badge": "Closed Beta"
-      }
-    },
-    "taxAdvisorTeaser": {
-      "title": "Lavoro preparatorio per il Suo studio",
-      "text": "Luca prepara registrazioni, riconciliazioni e richieste di chiarimento. Il Suo studio verifica i risultati e riceve un pacchetto di consegna per DATEV."
-    },
     "faq": {
       "title": "Domande frequenti",
       "items": [
@@ -152,9 +123,9 @@
       "title": "Il Suo studio non lavora ancora con FinRobotics?",
       "text": "Parli di FinRobotics con il Suo commercialista oppure ci scriva se ha domande."
     },
-    "chatCta": {
-      "title": "Ha domande?",
-      "text": "Usi l'assistente in alto nella pagina oppure ci scriva un'e-mail. Siamo lieti anche di fissare un colloquio."
+    "team": {
+      "title": "Il team",
+      "link": "Di più su di noi"
     }
   },
   "chatbot": {
@@ -186,43 +157,6 @@
       {
         "q": "Qual è il passo successivo?",
         "a": "Il passo successivo è un pilota con un cliente e un confronto misurabile. Può prenotare un colloquio (https://cal.com/team/finrobotics/finrobotics) oppure scriverci a kontakt@finrobotics.de."
-      }
-    ]
-  },
-  "hub": {
-    "center": "Luca",
-    "nodes": [
-      {
-        "label": "E-mail",
-        "sublabel": "Richiesta documenti dopo l'approvazione"
-      },
-      {
-        "label": "Banking",
-        "sublabel": "Riconciliazione con le fatture"
-      },
-      {
-        "label": "Registrazione",
-        "sublabel": "Motivazione e ripartizione"
-      },
-      {
-        "label": "DATEV",
-        "sublabel": "Pacchetto di consegna"
-      },
-      {
-        "label": "Diritto",
-        "sublabel": "Fonti giuridiche per la verifica"
-      },
-      {
-        "label": "Elenchi di pagamento",
-        "sublabel": "Approvazione dello studio"
-      },
-      {
-        "label": "Cliente",
-        "sublabel": "Livello di conoscenza cliente"
-      },
-      {
-        "label": "Studio",
-        "sublabel": "Verifica e approvazione"
       }
     ]
   },

@@ -102,58 +102,6 @@
       }
     ]
   },
-  "transparency": {
-    "title": "Ihre Kanzlei prüft und entscheidet.",
-    "subtitle": "Luca liefert Vorschläge mit Nachweisen. Autonome Buchführung ist unser Entwicklungsziel, nicht der heutige Stand.",
-    "items": [
-      {
-        "title": "Buchungsbegründung",
-        "description": "Jeder Kontierungsvorschlag kommt mit einer klaren Begründung. Sie sehen, worauf sich Luca stützt, und können den Vorschlag prüfen.",
-        "example": "Bewirtungskosten, weil Restaurant und Teilnehmerliste erkannt"
-      },
-      {
-        "title": "Drei Wissensebenen",
-        "description": "Luca nutzt Wissen zum Mandanten, zur Kanzlei und zu ihren Prozessen sowie zum Recht. In Deutschland zieht er Gesetze im Internet heran, in Italien je nach Setup Normattiva.",
-        "example": "Mandant, Kanzlei und Prozess, Recht"
-      },
-      {
-        "title": "Nachvollziehbarer Verlauf",
-        "description": "Sie sehen, was Luca vorgeschlagen hat und worauf die Freigabe durch die Kanzlei noch wartet.",
-        "example": "Vorschlag erstellt, wartet auf Freigabe der Kanzlei"
-      }
-    ],
-    "mockup": {
-      "title": "Kontierungsvorschlag",
-      "status": "Vorschlag zur Prüfung",
-      "receiptLabel": "Beleg",
-      "receipt": "Restaurant Löwen, 142,50 €",
-      "accountLabel": "Konto",
-      "account": "4650 · Bewirtungskosten",
-      "clientLabel": "Mandant",
-      "reasoningLabel": "Begründung",
-      "reasoning": "<highlight>Bewirtungskosten</highlight>, weil eine Restaurant-Rechnung und eine Teilnehmerliste erkannt wurden. Betrag 142,50 € auf Konto 4650 vorgeschlagen. Vorsteuer 19% = 22,77 € gesondert ausgewiesen. Ihre Kanzlei prüft den Vorschlag.",
-      "confidenceLabel": "Nachvollziehbarkeit",
-      "confidenceRule": "Der Wert zeigt, wie nachvollziehbar der Vorschlag ist. Gebucht wird erst nach Prüfung durch die Kanzlei.",
-      "auditLabel": "Verlauf",
-      "audit": [
-        {
-          "time": "14.02.2026, 08:47",
-          "event": "Kontierungsvorschlag erstellt",
-          "actor": "Luca"
-        },
-        {
-          "time": "14.02.2026, 08:47",
-          "event": "Begründung und Aufteilung hinterlegt",
-          "actor": "Luca"
-        },
-        {
-          "time": "14.02.2026, 08:48",
-          "event": "Wartet auf Freigabe",
-          "actor": "Kanzlei Müller"
-        }
-      ]
-    }
-  },
   "security": {
     "title": "Ihre Mandantendaten. In der EU. Geschützt.",
     "items": [
@@ -162,23 +110,6 @@
       "Zertifiziert nach ISO/IEC 42001:2023",
       "Verschlüsselte Kommunikation",
       "Keine US-Cloud für KI und Mandantendaten"
-    ]
-  },
-  "comparison": {
-    "title": "Was Luca vorbereitet",
-    "headers": {
-      "feature": "Funktion",
-      "classic": "Klassische Software",
-      "finrobotics": "Luca"
-    },
-    "rows": [
-      "Kontierung mit Begründung und Aufteilung je Steuersatz",
-      "Bankumsätze mit Rechnungen abgleichen",
-      "Fehlende Belege nach Freigabe per E-Mail anfragen",
-      "Fakten erfragen, die der Beleg nicht zeigt",
-      "Rechtsquellen zur Prüfung heranziehen",
-      "Zahlungslisten zur Freigabe vorbereiten",
-      "Übergabepaket an DATEV"
     ]
   },
   "cta": {

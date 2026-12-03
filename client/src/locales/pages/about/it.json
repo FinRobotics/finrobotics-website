@@ -16,9 +16,9 @@
   },
   "mission": {
     "title": "La nostra missione",
-    "p1": "Gran parte del lavoro contabile è di routine: raccogliere documenti, abbinarli, registrarli, sollecitare. Che sia in uno studio, in un ufficio contabile o in un'impresa, questo richiede tempo che manca per altri compiti.",
-    "p2": "Stiamo costruendo Luca in modo che prepari questo lavoro preliminare. Lo studio verifica i risultati e approva i passi previsti. La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale.",
-    "goal": "Il nostro obiettivo: meno routine nel lavoro preparatorio. Più spazio per la verifica da parte dello studio."
+    "p1": "Gran parte del lavoro contabile è di routine. Questo richiede tempo che può mancare per la verifica da parte dello studio.",
+    "p2": "Luca prepara questo lavoro preliminare. Lo studio verifica i risultati e approva.",
+    "goal": "La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale."
   },
   "differentiators": {
     "title": "Cosa ci distingue",
@@ -26,15 +26,15 @@
     "items": [
       {
         "title": "La ricerca incontra la pratica",
-        "description": "La nostra tecnologia non nasce nel vuoto. Si basa su anni di ricerca in contabilità e IA presso la Libera Università di Bolzano e viene validata direttamente sul mercato."
+        "description": "Il lavoro nasce dalla ricerca in contabilità e IA presso la Libera Università di Bolzano e viene verificato nella pratica."
       },
       {
         "title": "Dati dei clienti nell'UE. Conforme ai GoBD.",
-        "description": "L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione permanente (zero data retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023. I nostri agenti di IA operano fin dall'inizio in conformità ai GoBD e soddisfano i requisiti dell'amministrazione finanziaria tedesca."
+        "description": "L'elaborazione IA avviene a livello regionale nell'UE, senza conservazione duratura dei contenuti IA (Zero Data Retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023."
       },
       {
         "title": "Preparare, verificare, approvare",
-        "description": "Luca non si limita ad aspettare gli inserimenti. Prepara richieste di documenti, registrazioni e riconciliazioni. L'invio ai clienti avviene via e-mail dopo l'approvazione dello studio."
+        "description": "Luca prepara richieste di documenti, registrazioni e riconciliazioni. L'invio ai clienti avviene via e-mail dopo l'approvazione dello studio."
       }
     ]
   },
@@ -67,22 +67,17 @@
       {
         "year": "2024",
         "title": "Progetto di ricerca",
-        "event": "Avvio come progetto di ricerca presso la Libera Università di Bolzano. Contributo FSE+ per l'automazione contabile basata sull'IA."
+        "event": "Avvio come progetto di ricerca presso la Libera Università di Bolzano, con un contributo FSE+."
       },
       {
         "year": "2025",
         "title": "iNEST Accelerator",
-        "event": "Ammissione al programma iNEST Accelerator dell'università. Sviluppo dell'architettura multi-agente."
+        "event": "Ammissione al programma iNEST Accelerator dell'università."
       },
       {
         "year": "2026",
-        "title": "Fase pilota",
-        "event": "Primi progetti pilota con studi e imprese. Lancio della piattaforma con integrazione bancaria e comunicazione proattiva."
-      },
-      {
-        "year": "Futuro",
-        "title": "Crescita",
-        "event": "Espansione nell'area DACH. Mercati internazionali. Creazione di un ecosistema per la consulenza fiscale digitale."
+        "title": "Pilota",
+        "event": "Il passo successivo è un pilota con un cliente e un confronto misurabile. Luca prepara, lo studio verifica e approva."
       }
     ]
   },

@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Contact us",
-    "subtitle": "Got questions about FinRobotics? Would you like a demo? We look forward to hearing from you."
+    "subtitle": "Do you have questions about FinRobotics? We are happy to arrange an initial meeting about a pilot with one client."
   },
   "mail": {
     "defaultSubject": "Contact request via finrobotics.de",
@@ -42,15 +42,11 @@
       {
         "title": "Address",
         "value": "FinRobotics GmbH i.G., Pforzheimer Str. 112, 76275 Ettlingen, Germany"
-      },
-      {
-        "title": "Response time",
-        "value": "Within 24 hours"
       }
     ]
   },
-  "demo": {
-    "title": "Free demo",
-    "text": "In a personal conversation, we'll show you how FinRobotics fits into your firm and which clients will benefit first."
+  "pilot": {
+    "title": "Initial meeting about the pilot",
+    "text": "In a personal initial meeting we clarify the next step: a pilot with one client and a measurable comparison."
   }
 }

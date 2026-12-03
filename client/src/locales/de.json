@@ -39,7 +39,7 @@
     "privacy": "Datenschutz",
     "terms": "AGB",
     "copyright": "© {{year}} FinRobotics GmbH i.G. Spin-off der Freien Universität Bozen.",
-    "status": "Alle Systeme operativ"
+    "home": "Startseite"
   },
   "home": {
     "problem": {
@@ -64,12 +64,6 @@
           "Ein Übergabepaket geht an DATEV. DATEV bleibt das Buchhaltungssystem"
         ]
       }
-    },
-    "founders": {
-      "title": "Die Menschen hinter FinRobotics",
-      "text": "FinRobotics wurde von Prof. Dr. Paul Pronobis und Dipl.-Wirtschaftsinformatiker Tobias Lämmle gegründet. Dabei haben wir unsere jahrzehntelange Erfahrung in Wirtschaftsprüfung, Industrie und KI-Forschung eingebracht. Als Spin-off der Freien Universität Bozen verbinden wir akademische Präzision mit praxisnaher Technologie.",
-      "quote": "„Von Professoren gebaut, die Rechnungswesen lehren. Nicht von Entwicklern, die es googeln.\"",
-      "imageAlt": "Prof. Dr. Paul Pronobis und Dipl.-Wirtsch.-Inf. Tobias Lämmle, Gründer von FinRobotics"
     },
     "features": {
       "title": "Was das für Unternehmen bedeutet",
@@ -104,29 +98,6 @@
     "deliverables": {
       "legalNote": "Buchführungshilfe nach § 6 Nr. 4 StBerG"
     },
-    "beta": {
-      "benefits": [
-        {
-          "title": "Direkter Draht zu den Gründern",
-          "desc": "Persönlicher Support von Paul und Tobi per E-Mail"
-        },
-        {
-          "title": "Ihr Agent, Ihr Feedback",
-          "desc": "Sie beeinflussen direkt, wie Ihr digitaler Mitarbeiter arbeitet"
-        },
-        {
-          "title": "Ihr Feedback formt das Produkt",
-          "desc": "Sie beeinflussen direkt, welche Funktionen als Nächstes kommen"
-        }
-      ],
-      "banner": {
-        "badge": "Closed Beta"
-      }
-    },
-    "taxAdvisorTeaser": {
-      "title": "Vorarbeit für Ihre Kanzlei",
-      "text": "Luca bereitet Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft die Ergebnisse und erhält ein Übergabepaket an DATEV."
-    },
     "faq": {
       "title": "Häufige Fragen",
       "items": [
@@ -152,9 +123,9 @@
       "title": "Ihre Kanzlei arbeitet noch nicht mit FinRobotics?",
       "text": "Sprechen Sie Ihren Steuerberater auf FinRobotics an oder schreiben Sie uns, wenn Sie Fragen haben."
     },
-    "chatCta": {
-      "title": "Haben Sie Fragen?",
-      "text": "Nutzen Sie den Assistenten oben auf der Seite oder schreiben Sie uns eine E-Mail. Gerne vereinbaren wir auch ein Gespräch."
+    "team": {
+      "title": "Das Team",
+      "link": "Mehr über uns"
     }
   },
   "chatbot": {
@@ -186,43 +157,6 @@
       {
         "q": "Was ist der nächste Schritt?",
         "a": "Der nächste Schritt ist ein Pilot mit einem Mandanten und einem messbaren Vergleich. Buchen Sie gerne ein Gespräch (https://cal.com/team/finrobotics/finrobotics) oder schreiben Sie uns an kontakt@finrobotics.de."
-      }
-    ]
-  },
-  "hub": {
-    "center": "Luca",
-    "nodes": [
-      {
-        "label": "E-Mail",
-        "sublabel": "Beleganfrage nach Freigabe"
-      },
-      {
-        "label": "Banking",
-        "sublabel": "Abgleich mit Rechnungen"
-      },
-      {
-        "label": "Kontierung",
-        "sublabel": "Begründung und Aufteilung"
-      },
-      {
-        "label": "DATEV",
-        "sublabel": "Übergabepaket"
-      },
-      {
-        "label": "Recht",
-        "sublabel": "Rechtsquellen zur Prüfung"
-      },
-      {
-        "label": "Zahlungslisten",
-        "sublabel": "Freigabe durch die Kanzlei"
-      },
-      {
-        "label": "Mandant",
-        "sublabel": "Wissensebene Mandant"
-      },
-      {
-        "label": "Kanzlei",
-        "sublabel": "Prüfung und Freigabe"
       }
     ]
   },

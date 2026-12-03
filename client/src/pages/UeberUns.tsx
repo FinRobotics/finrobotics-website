@@ -1,4 +1,5 @@
 import { CONTACT } from "@/lib/contact";
+import { TEAM_MEMBERS } from "@/lib/team";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -20,27 +21,6 @@ import {
   Zap,
 } from "lucide-react";
 
-// Texte (Rollen, Beschreibungen) kommen aus den Übersetzungsdateien, Reihenfolge per Index.
-const team: { name: string; image: string; linkedin?: string }[] = [
-  {
-    name: "Prof. Dr. Paul Pronobis",
-    linkedin: "https://it.linkedin.com/in/paul-pronobis",
-    image: "/images/paul-headshot.png",
-  },
-  {
-    name: "Tobias Lämmle",
-    linkedin: "https://de.linkedin.com/in/tobias-laemmle",
-    image: "/images/tobi-headshot.png",
-  },
-  {
-    name: "Valentin Luther",
-    image: "/images/valentin-headshot.webp",
-  },
-  {
-    name: "Lorenzo Chiarion Casoni",
-    image: "/images/lorenzo-headshot.webp",
-  },
-];
 
 const differentiatorIcons = [Microscope, Shield, Zap];
 
@@ -50,7 +30,7 @@ export default function UeberUns() {
   const list = <T,>(key: ParseKeys<"translation", { returnObjects: true }>) => t(key as never, { returnObjects: true }) as unknown as T[];
   const hl = <span className="text-foreground font-medium" />;
 
-  const teamMembers = team.map((member, i) => ({
+  const teamMembers = TEAM_MEMBERS.map((member, i) => ({
     ...member,
     ...list<{ role: string; description: string }>("about.team.members")[i],
   }));
@@ -93,6 +73,72 @@ export default function UeberUns() {
                   {t("about.hero.subtitle")}
                 </p>
               </motion.div>
+            </div>
+          </div>
+        </section>
+
+        {/* Team */}
+        <section className="section bg-muted/30">
+          <div className="container">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="text-center mb-12"
+            >
+              <h2 className="section-title">{t("about.team.title")}</h2>
+              <p className="section-subtitle mx-auto">
+                {t("about.team.subtitle")}
+              </p>
+            </motion.div>
+
+            <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-8 max-w-6xl mx-auto">
+              {teamMembers.map((member, index) => (
+                <motion.div
+                  key={member.name}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: index * 0.1 }}
+                >
+                  <Card className="h-full">
+                    <CardContent className="p-6">
+                      <img
+                        src={member.image}
+                        alt={member.name}
+                        className="w-24 h-24 rounded-full object-cover mx-auto mb-4 border border-border"
+                      />
+                      <h3 className="text-xl font-semibold text-center mb-1">
+                        {member.name}
+                      </h3>
+                      {member.role && (
+                        <p className="text-secondary text-sm text-center mb-4">
+                          {member.role}
+                        </p>
+                      )}
+                      {member.description && (
+                        <p className="text-muted-foreground text-sm text-center mb-4">
+                          {member.description}
+                        </p>
+                      )}
+                      {member.linkedin && (
+                        <div className="flex justify-center gap-2">
+                          <a
+                            href={member.linkedin}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={t("about.team.linkedinLabel", { name: member.name })}
+                            className="p-2 rounded-md bg-muted hover:bg-muted/80 transition-colors"
+                          >
+                            <Linkedin className="h-4 w-4 text-muted-foreground" />
+                          </a>
+                        </div>
+                      )}
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              ))}
             </div>
           </div>
         </section>
@@ -231,72 +277,6 @@ export default function UeberUns() {
                       <p className="text-muted-foreground text-sm">
                         {item.description}
                       </p>
-                    </CardContent>
-                  </Card>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Team */}
-        <section className="section bg-muted/30">
-          <div className="container">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5 }}
-              className="text-center mb-12"
-            >
-              <h2 className="section-title">{t("about.team.title")}</h2>
-              <p className="section-subtitle mx-auto">
-                {t("about.team.subtitle")}
-              </p>
-            </motion.div>
-
-            <div className="grid md:grid-cols-2 xl:grid-cols-4 gap-8 max-w-6xl mx-auto">
-              {teamMembers.map((member, index) => (
-                <motion.div
-                  key={member.name}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                >
-                  <Card className="h-full">
-                    <CardContent className="p-6">
-                      <img
-                        src={member.image}
-                        alt={member.name}
-                        className="w-24 h-24 rounded-full object-cover mx-auto mb-4 border border-border"
-                      />
-                      <h3 className="text-xl font-semibold text-center mb-1">
-                        {member.name}
-                      </h3>
-                      {member.role && (
-                        <p className="text-secondary text-sm text-center mb-4">
-                          {member.role}
-                        </p>
-                      )}
-                      {member.description && (
-                        <p className="text-muted-foreground text-sm text-center mb-4">
-                          {member.description}
-                        </p>
-                      )}
-                      {member.linkedin && (
-                        <div className="flex justify-center gap-2">
-                          <a
-                            href={member.linkedin}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label={t("about.team.linkedinLabel", { name: member.name })}
-                            className="p-2 rounded-md bg-muted hover:bg-muted/80 transition-colors"
-                          >
-                            <Linkedin className="h-4 w-4 text-muted-foreground" />
-                          </a>
-                        </div>
-                      )}
                     </CardContent>
                   </Card>
                 </motion.div>

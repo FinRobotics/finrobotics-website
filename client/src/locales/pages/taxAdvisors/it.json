@@ -102,58 +102,6 @@
       }
     ]
   },
-  "transparency": {
-    "title": "Il Suo studio verifica e decide.",
-    "subtitle": "Luca fornisce proposte con elementi di riscontro. La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale.",
-    "items": [
-      {
-        "title": "Motivazione della registrazione",
-        "description": "Ogni proposta di registrazione arriva con una motivazione chiara. Lei vede su cosa si basa Luca e può verificare la proposta.",
-        "example": "Spese di rappresentanza perché sono stati riconosciuti un ristorante e un elenco dei partecipanti"
-      },
-      {
-        "title": "Tre livelli di conoscenza",
-        "description": "Luca utilizza conoscenze sul cliente, sullo studio e sui suoi processi e sul diritto. In Germania consulta Gesetze im Internet. In Italia, a seconda della configurazione, Normattiva.",
-        "example": "Cliente, studio e processo, diritto"
-      },
-      {
-        "title": "Storico tracciabile",
-        "description": "Lei vede cosa ha proposto Luca e cosa è ancora in attesa di approvazione da parte dello studio.",
-        "example": "Proposta creata, in attesa dell'approvazione dello studio"
-      }
-    ],
-    "mockup": {
-      "title": "Proposta di registrazione",
-      "status": "Proposta da verificare",
-      "receiptLabel": "Documento",
-      "receipt": "Restaurant Löwen, 142,50 €",
-      "accountLabel": "Conto",
-      "account": "4650 · Spese di rappresentanza",
-      "clientLabel": "Cliente",
-      "reasoningLabel": "Motivazione",
-      "reasoning": "<highlight>Spese di rappresentanza</highlight> perché sono stati riconosciuti una fattura di un ristorante e un elenco dei partecipanti. Importo 142,50 € proposto sul conto 4650. IVA a credito 19% = 22,77 € indicata separatamente. Il Suo studio verifica la proposta.",
-      "confidenceLabel": "Tracciabilità",
-      "confidenceRule": "Il valore indica quanto la proposta è tracciabile. La registrazione avviene solo dopo la verifica da parte dello studio.",
-      "auditLabel": "Storico",
-      "audit": [
-        {
-          "time": "14.02.2026, 08:47",
-          "event": "Proposta di registrazione creata",
-          "actor": "Luca"
-        },
-        {
-          "time": "14.02.2026, 08:47",
-          "event": "Motivazione e ripartizione registrate",
-          "actor": "Luca"
-        },
-        {
-          "time": "14.02.2026, 08:48",
-          "event": "In attesa di approvazione",
-          "actor": "Studio Müller"
-        }
-      ]
-    }
-  },
   "security": {
     "title": "I dati dei Suoi clienti. Nell'UE. Protetti.",
     "items": [
@@ -162,23 +110,6 @@
       "Certificato secondo ISO/IEC 42001:2023",
       "Comunicazione crittografata",
       "Nessun cloud statunitense per IA e dati dei clienti"
-    ]
-  },
-  "comparison": {
-    "title": "Cosa prepara Luca",
-    "headers": {
-      "feature": "Funzione",
-      "classic": "Software classico",
-      "finrobotics": "Luca"
-    },
-    "rows": [
-      "Registrazione con motivazione e ripartizione per aliquota IVA",
-      "Riconciliazione dei movimenti bancari con le fatture",
-      "Richiesta di documenti mancanti via e-mail dopo l'approvazione",
-      "Richiesta di fatti che il documento non mostra",
-      "Consultazione di fonti giuridiche per la verifica",
-      "Preparazione di elenchi di pagamento per l'approvazione",
-      "Pacchetto di consegna per DATEV"
     ]
   },
   "cta": {

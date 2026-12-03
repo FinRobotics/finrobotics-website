@@ -1,7 +1,7 @@
 {
   "hero": {
     "title": "Kontaktieren Sie uns",
-    "subtitle": "Haben Sie Fragen zu FinRobotics? Möchten Sie eine Demo? Wir freuen uns, von Ihnen zu hören."
+    "subtitle": "Haben Sie Fragen zu FinRobotics? Wir vereinbaren gerne ein Erstgespräch zum Pilot mit einem Mandanten."
   },
   "mail": {
     "defaultSubject": "Kontaktanfrage über finrobotics.de",
@@ -42,15 +42,11 @@
       {
         "title": "Adresse",
         "value": "FinRobotics GmbH i.G., Pforzheimer Str. 112, 76275 Ettlingen, Deutschland"
-      },
-      {
-        "title": "Antwortzeit",
-        "value": "Innerhalb von 24 Stunden"
       }
     ]
   },
-  "demo": {
-    "title": "Kostenlose Demo",
-    "text": "In einem persönlichen Gespräch zeigen wir Ihnen, wie FinRobotics in Ihre Kanzlei passt und welche Mandate zuerst profitieren."
+  "pilot": {
+    "title": "Erstgespräch zum Pilot",
+    "text": "In einem persönlichen Erstgespräch klären wir den nächsten Schritt: ein Pilot mit einem Mandanten und einem messbaren Vergleich."
   }
 }

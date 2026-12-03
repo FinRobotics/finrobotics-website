@@ -102,58 +102,6 @@
       }
     ]
   },
-  "transparency": {
-    "title": "Your firm reviews and decides.",
-    "subtitle": "Luca delivers suggestions with supporting evidence. Autonomous bookkeeping is our development goal, not the current state.",
-    "items": [
-      {
-        "title": "Posting rationale",
-        "description": "Every posting suggestion comes with a clear reason. You see what Luca relied on and can review the suggestion.",
-        "example": "Entertainment expenses because a restaurant and an attendance list were recognised"
-      },
-      {
-        "title": "Three knowledge layers",
-        "description": "Luca uses knowledge about the client, about the firm and its processes, and about the law. In Germany he consults Gesetze im Internet. In Italy, depending on the setup, Normattiva.",
-        "example": "Client, firm and process, law"
-      },
-      {
-        "title": "Traceable history",
-        "description": "You can see what Luca suggested and what is still waiting for approval by the firm.",
-        "example": "Suggestion created, waiting for the firm's approval"
-      }
-    ],
-    "mockup": {
-      "title": "Posting suggestion",
-      "status": "Suggestion for review",
-      "receiptLabel": "Receipt",
-      "receipt": "Restaurant Löwen, €142.50",
-      "accountLabel": "Account",
-      "account": "4650 · Entertainment expenses",
-      "clientLabel": "Client",
-      "reasoningLabel": "Reason",
-      "reasoning": "<highlight>Entertainment expenses</highlight> because a restaurant invoice and an attendance list were recognised. Amount €142.50 suggested for account 4650. Input VAT 19% = €22.77 shown separately. Your firm reviews the suggestion.",
-      "confidenceLabel": "Traceability",
-      "confidenceRule": "The score shows how traceable the suggestion is. Posting happens only after review by the firm.",
-      "auditLabel": "History",
-      "audit": [
-        {
-          "time": "14 Feb 2026, 08:47",
-          "event": "Posting suggestion created",
-          "actor": "Luca"
-        },
-        {
-          "time": "14 Feb 2026, 08:47",
-          "event": "Reason and split recorded",
-          "actor": "Luca"
-        },
-        {
-          "time": "14 Feb 2026, 08:48",
-          "event": "Waiting for approval",
-          "actor": "Kanzlei Müller"
-        }
-      ]
-    }
-  },
   "security": {
     "title": "Your client data. In the EU. Protected.",
     "items": [
@@ -162,23 +110,6 @@
       "Certified to ISO/IEC 42001:2023",
       "Encrypted communication",
       "No US cloud for AI and client data"
-    ]
-  },
-  "comparison": {
-    "title": "What Luca prepares",
-    "headers": {
-      "feature": "Function",
-      "classic": "Classic software",
-      "finrobotics": "Luca"
-    },
-    "rows": [
-      "Posting with reasons and a split by tax rate",
-      "Matching bank transactions to invoices",
-      "Requesting missing receipts by email after approval",
-      "Asking for facts the receipt does not show",
-      "Consulting legal sources for review",
-      "Preparing payment lists for approval",
-      "Handover package for DATEV"
     ]
   },
   "cta": {

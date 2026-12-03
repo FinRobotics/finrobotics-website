@@ -1,8 +1,7 @@
 import { Link } from "wouter";
-import AgentHubGraphic from "@/components/AgentHubGraphic";
 import HeroChatbot from "@/components/HeroChatbot";
 import BusinessSection from "@/components/home/BusinessSection";
-import FoundersSection from "@/components/home/FoundersSection";
+import TeamTeaser from "@/components/home/TeamTeaser";
 import { CONTACT } from "@/lib/contact";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -16,24 +15,18 @@ import {
   CalendarCheck,
   Check,
   Clock,
-  Eye,
-  FileSearch,
   FileText,
   Globe,
-  History,
   Lock,
   Mail,
   MessageSquare,
   Send,
   Server,
   Shield,
-  ShieldCheck,
   UserPlus,
   Users,
-  X,
 } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
-import { useTranslation, Trans } from "react-i18next";
+import { useTranslation } from "react-i18next";
 import type { ParseKeys } from "i18next";
 
 const painIcons = [FileText, MessageSquare, Clock];
@@ -42,26 +35,11 @@ const onboardingIcons = [UserPlus, MessageSquare, Bot];
 
 const agentFeatureIcons = [Send, MessageSquare, Bot, Users];
 
-const transparencyIcons = [FileSearch, Eye, History];
-
 const securityIcons = [Globe, Shield, BadgeCheck, Lock, Server];
-
-// Reihenfolge entspricht taxAdvisors.comparison.rows
-const comparisonRows: { classic: boolean; finrobotics: boolean }[] = [
-  { classic: false, finrobotics: true },
-  { classic: false, finrobotics: true },
-  { classic: false, finrobotics: true },
-  { classic: false, finrobotics: true },
-  { classic: false, finrobotics: true },
-  { classic: false, finrobotics: true },
-  { classic: false, finrobotics: true },
-];
 
 export default function Home() {
   const { t } = useTranslation();
-  // Arrays (lists, cards) stored in the translation files.
   const list = <T,>(key: ParseKeys<"translation", { returnObjects: true }>) => t(key as never, { returnObjects: true }) as unknown as T[];
-  const comparisonCell = (value: boolean) => value;
 
   const painPoints = painIcons.map((icon, i) => ({
     icon,
@@ -76,15 +54,10 @@ export default function Home() {
     icon,
     ...list<{ title: string; description: string }>("taxAdvisors.features.items")[i],
   }));
-  const transparencyFeatures = transparencyIcons.map((icon, i) => ({
-    icon,
-    ...list<{ title: string; description: string; example: string }>("taxAdvisors.transparency.items")[i],
-  }));
   const securityFeatures = securityIcons.map((icon, i) => ({
     icon,
     title: list<string>("taxAdvisors.security.items")[i],
   }));
-  const comparisonFeatures = list<string>("taxAdvisors.comparison.rows");
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -111,7 +84,7 @@ export default function Home() {
                 </p>
 
                 <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                  <Button size="lg" className="bg-primary hover:bg-primary/90 text-white" asChild>
+                  <Button size="lg" asChild>
                     <a href={CONTACT.bookingUrl} target="_blank" rel="noopener noreferrer">
                       <CalendarCheck className="mr-2 h-4 w-4" />
                       {t("common.cta.book")}
@@ -196,7 +169,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="section">
+        <section id="loesung" className="section scroll-mt-16">
           <div className="container">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -205,7 +178,41 @@ export default function Home() {
               transition={{ duration: 0.5 }}
               className="text-center mb-12"
             >
-              <h2 className="section-title">{t("taxAdvisors.communication.title")}</h2>
+              <h2 className="section-title">{t("taxAdvisors.features.title")}</h2>
+            </motion.div>
+
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+              {agentFeatures.map((feature, index) => (
+                <motion.div
+                  key={feature.title}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: index * 0.08 }}
+                >
+                  <Card className="h-full">
+                    <CardContent className="p-6">
+                      <div className="w-11 h-11 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
+                        <feature.icon className="h-5 w-5 text-primary" />
+                      </div>
+                      <h3 className="font-semibold mb-2">{feature.title}</h3>
+                      <p className="text-sm text-muted-foreground">{feature.description}</p>
+                    </CardContent>
+                  </Card>
+                </motion.div>
+              ))}
+            </div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="text-center mb-8"
+            >
+              <h3 className="text-2xl md:text-3xl font-semibold text-foreground mb-2">
+                {t("taxAdvisors.communication.title")}
+              </h3>
             </motion.div>
 
             <div className="grid lg:grid-cols-2 gap-8 items-stretch">
@@ -237,12 +244,8 @@ export default function Home() {
                   </div>
                   <div className="p-4 text-sm text-foreground space-y-3 min-h-[280px]">
                     <p>{t("taxAdvisors.communication.email.greeting")}</p>
-                    <p>
-                      {t("taxAdvisors.communication.email.body1")}
-                    </p>
-                    <p>
-                      {t("taxAdvisors.communication.email.body2")}
-                    </p>
+                    <p>{t("taxAdvisors.communication.email.body1")}</p>
+                    <p>{t("taxAdvisors.communication.email.body2")}</p>
                     <p>
                       {t("taxAdvisors.communication.email.closing")}<br />
                       {t("taxAdvisors.communication.onBehalf")}
@@ -258,7 +261,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="section bg-muted/30">
+        <section id="ablauf" className="section bg-muted/30 scroll-mt-16">
           <div className="container">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -307,198 +310,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="section">
-          <div className="container">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5 }}
-              className="text-center mb-12"
-            >
-              <h2 className="section-title">{t("taxAdvisors.features.title")}</h2>
-            </motion.div>
-
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {agentFeatures.map((feature, index) => (
-                <motion.div
-                  key={feature.title}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.08 }}
-                >
-                  <Card className="h-full">
-                    <CardContent className="p-6">
-                      <div className="w-11 h-11 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
-                        <feature.icon className="h-5 w-5 text-primary" />
-                      </div>
-                      <h3 className="font-semibold mb-2">{feature.title}</h3>
-                      <p className="text-sm text-muted-foreground">{feature.description}</p>
-                    </CardContent>
-                  </Card>
-                </motion.div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Agent-Hub: alles, womit der Agent verbunden ist */}
-        <section className="section">
-          <div className="container">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
-              <div>
-                <h2 className="text-3xl md:text-4xl font-semibold mb-4 text-foreground">
-                  {t("home.taxAdvisorTeaser.title")}
-                </h2>
-                <p className="text-muted-foreground">{t("home.taxAdvisorTeaser.text")}</p>
-              </div>
-              <div className="flex justify-center">
-                <AgentHubGraphic />
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Transparenz Section */}
-        <section className="section bg-muted/30">
-          <div className="container">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5 }}
-              className="text-center mb-12"
-            >
-              <h2 className="section-title">{t("taxAdvisors.transparency.title")}</h2>
-              <p className="section-subtitle mx-auto">
-                {t("taxAdvisors.transparency.subtitle")}
-              </p>
-            </motion.div>
-
-            <div className="grid lg:grid-cols-2 gap-10 items-start">
-              {/* Left: 3 Feature Cards */}
-              <div className="space-y-5">
-                {transparencyFeatures.map((feature, index) => (
-                  <motion.div
-                    key={feature.title}
-                    initial={{ opacity: 0, x: -20 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.5, delay: index * 0.1 }}
-                  >
-                    <Card className="h-full">
-                      <CardContent className="p-6">
-                        <div className="flex items-start gap-4">
-                          <div className="w-11 h-11 rounded-lg bg-secondary/10 flex items-center justify-center shrink-0 mt-0.5">
-                            <feature.icon className="h-5 w-5 text-secondary" />
-                          </div>
-                          <div>
-                            <h3 className="font-semibold mb-1.5">{feature.title}</h3>
-                            <p className="text-sm text-muted-foreground mb-2">{feature.description}</p>
-                            <p className="text-xs text-secondary font-medium italic">→ {feature.example}</p>
-                          </div>
-                        </div>
-                      </CardContent>
-                    </Card>
-                  </motion.div>
-                ))}
-              </div>
-
-              {/* Right: Mockup Booking Card */}
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6, delay: 0.2 }}
-              >
-                <Card className="border-secondary/20 shadow-2xl overflow-hidden">
-                  <CardContent className="p-0">
-                    {/* Card Header */}
-                    <div className="bg-secondary/5 border-b px-5 py-3 flex items-center justify-between">
-                      <div className="flex items-center gap-2">
-                        <ShieldCheck className="h-4 w-4 text-secondary" />
-                        <span className="text-sm font-semibold">{t("taxAdvisors.transparency.mockup.title")}</span>
-                      </div>
-                      <Badge variant="secondary" className="text-[11px] font-semibold">
-                        {t("taxAdvisors.transparency.mockup.status")}
-                      </Badge>
-                    </div>
-
-                    <div className="p-5 space-y-5">
-                      {/* Booking Summary */}
-                      <div className="rounded-lg border bg-muted/30 p-4 space-y-3">
-                        <div className="flex items-center justify-between">
-                          <span className="text-sm text-muted-foreground">{t("taxAdvisors.transparency.mockup.receiptLabel")}</span>
-                          <span className="text-sm font-medium">{t("taxAdvisors.transparency.mockup.receipt")}</span>
-                        </div>
-                        <div className="flex items-center justify-between">
-                          <span className="text-sm text-muted-foreground">{t("taxAdvisors.transparency.mockup.accountLabel")}</span>
-                          <span className="text-sm font-medium">{t("taxAdvisors.transparency.mockup.account")}</span>
-                        </div>
-                        <div className="flex items-center justify-between">
-                          <span className="text-sm text-muted-foreground">{t("taxAdvisors.transparency.mockup.clientLabel")}</span>
-                          <span className="text-sm font-medium">Weber GmbH</span>
-                        </div>
-                      </div>
-
-                      {/* Begründung */}
-                      <div>
-                        <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">{t("taxAdvisors.transparency.mockup.reasoningLabel")}</p>
-                        <div className="rounded-lg bg-secondary/5 border border-secondary/15 px-4 py-3">
-                          <p className="text-sm text-foreground leading-relaxed">
-                            <Trans
-                              i18nKey="taxAdvisors.transparency.mockup.reasoning"
-                              components={{ highlight: <span className="text-secondary font-medium" /> }}
-                            />
-                          </p>
-                        </div>
-                      </div>
-
-                      {/* Konfidenz */}
-                      <div>
-                        <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">{t("taxAdvisors.transparency.mockup.confidenceLabel")}</p>
-                        <div className="flex items-center gap-3">
-                          <div className="flex-1 h-2.5 bg-muted rounded-full overflow-hidden">
-                            <motion.div
-                              className="h-full bg-green-500 rounded-full"
-                              initial={{ width: "0%" }}
-                              whileInView={{ width: "94%" }}
-                              viewport={{ once: true }}
-                              transition={{ duration: 1, delay: 0.5, ease: "easeOut" }}
-                            />
-                          </div>
-                          <span className="text-sm font-semibold text-green-600 tabular-nums">94%</span>
-                        </div>
-                        <p className="text-xs text-muted-foreground mt-1.5">
-                          {t("taxAdvisors.transparency.mockup.confidenceRule")}
-                        </p>
-                      </div>
-
-                      {/* Audit Trail */}
-                      <div>
-                        <p className="text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-2">{t("taxAdvisors.transparency.mockup.auditLabel")}</p>
-                        <div className="space-y-2">
-                          {list<{ time: string; event: string; actor: string }>("taxAdvisors.transparency.mockup.audit").map((entry, idx) => (
-                            <div key={idx} className="flex items-start gap-3 text-xs">
-                              <span className="text-muted-foreground tabular-nums whitespace-nowrap mt-0.5">{entry.time}</span>
-                              <div className="flex-1">
-                                <span className="text-foreground">{entry.event}</span>
-                                <span className="text-muted-foreground ml-1.5">· {entry.actor}</span>
-                              </div>
-                            </div>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  </CardContent>
-                </Card>
-              </motion.div>
-            </div>
-          </div>
-        </section>
-
-        <section className="section bg-primary text-primary-foreground">
+        <section id="vertrauen" className="section bg-primary text-primary-foreground scroll-mt-16">
           <div className="container">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -528,72 +340,9 @@ export default function Home() {
           </div>
         </section>
 
-        <FoundersSection />
+        <TeamTeaser />
 
-        <section className="section">
-          <div className="container">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5 }}
-              className="text-center mb-12"
-            >
-              <h2 className="section-title">{t("taxAdvisors.comparison.title")}</h2>
-            </motion.div>
-
-            <div className="overflow-x-auto">
-              <table className="w-full min-w-[680px] border-collapse">
-                <thead>
-                  <tr className="border-b">
-                    <th className="text-left p-4 text-sm text-muted-foreground">{t("taxAdvisors.comparison.headers.feature")}</th>
-                    <th className="p-4 text-sm text-muted-foreground">{t("taxAdvisors.comparison.headers.classic")}</th>
-                    <th className="p-4 text-sm text-secondary font-semibold">{t("taxAdvisors.comparison.headers.finrobotics")}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {comparisonRows
-                    .map((row, i) => ({
-                      feature: comparisonFeatures[i],
-                      classic: comparisonCell(row.classic),
-                      finrobotics: comparisonCell(row.finrobotics),
-                    }))
-                    .map((row) => (
-                    <tr key={row.feature} className="border-b last:border-b-0">
-                      <td className="p-4 text-sm font-medium">{row.feature}</td>
-                      <td className="p-4 text-center text-sm text-muted-foreground">
-                        {typeof row.classic === "boolean" ? (
-                          row.classic ? (
-                            <Check className="h-4 w-4 mx-auto text-green-600" />
-                          ) : (
-                            <X className="h-4 w-4 mx-auto text-red-500" />
-                          )
-                        ) : (
-                          row.classic
-                        )}
-                      </td>
-                      <td className="p-4 text-center text-sm font-medium text-foreground">
-                        {typeof row.finrobotics === "boolean" ? (
-                          row.finrobotics ? (
-                            <Check className="h-4 w-4 mx-auto text-green-600" />
-                          ) : (
-                            <X className="h-4 w-4 mx-auto text-red-500" />
-                          )
-                        ) : (
-                          row.finrobotics
-                        )}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
-
-        <BusinessSection />
-
-        <section className="section bg-slate-900 text-white">
+        <section id="pilot" className="section bg-primary text-primary-foreground scroll-mt-16">
           <div className="container text-center">
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -603,40 +352,27 @@ export default function Home() {
               className="max-w-3xl mx-auto"
             >
               <h2 className="text-3xl md:text-4xl font-semibold mb-4">{t("taxAdvisors.cta.title")}</h2>
-              <p className="text-white/75 mb-8 text-lg">
+              <p className="text-primary-foreground/80 mb-8 text-lg">
                 {t("taxAdvisors.cta.text")}
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button size="lg" className="bg-secondary hover:bg-secondary/90 text-secondary-foreground" asChild>
+                <Button size="lg" variant="secondary" asChild>
                   <a href={CONTACT.bookingUrl} target="_blank" rel="noopener noreferrer">
                     <CalendarCheck className="mr-2 h-4 w-4" />
                     {t("common.cta.book")}
                   </a>
                 </Button>
-                <Button size="lg" variant="outline" className="border-white/30 text-white hover:bg-white/10" asChild>
+                <Button size="lg" variant="outline" className="border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10" asChild>
                   <Link href="/kontakt">
                     {t("common.cta.contact")} <ArrowRight className="ml-2 h-4 w-4" />
                   </Link>
                 </Button>
               </div>
-
-              {/* Closed Beta: was Pilotkunden bekommen */}
-              <div className="mt-12 pt-10 border-t border-white/15 text-left">
-                <span className="inline-block px-3 py-1 bg-white/10 text-white text-xs font-semibold rounded-full mb-6">
-                  {t("home.beta.banner.badge")}
-                </span>
-                <div className="grid sm:grid-cols-3 gap-6">
-                  {list<{ title: string; desc: string }>("home.beta.benefits").map((item, i) => (
-                    <div key={i}>
-                      <h3 className="text-base font-semibold text-white mb-1">{item.title}</h3>
-                      <p className="text-sm text-white/70">{item.desc}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
             </motion.div>
           </div>
         </section>
+
+        <BusinessSection />
       </main>
 
       <Footer />
