@@ -62,6 +62,7 @@ function pageHtml(lang, pagePath, { html, head }) {
   out = replaceOnce(out, /<title>[^<]*<\/title>/, `<title>${esc(head.title)}</title>`, "<title>");
   const meta = [
     [/<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${esc(head.description)}" />`],
+    [/<meta name="keywords" content="[^"]*" \/>/, `<meta name="keywords" content="${esc(head.keywords)}" />`],
     [/<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${esc(head.ogTitle)}" />`],
     [/<meta property="og:description" content="[^"]*" \/>/, `<meta property="og:description" content="${esc(head.ogDescription)}" />`],
     [/<meta property="og:locale" content="[^"]*" \/>/, `<meta property="og:locale" content="${OG_LOCALES[lang]}" />`],

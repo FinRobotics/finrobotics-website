@@ -2,6 +2,7 @@ import type { TFunction } from "i18next";
 import { DEFAULT_LANG, LANGUAGES, localizedPath, type Lang } from "./languages";
 
 export const SITE_URL = "https://finrobotics.de";
+export const OG_IMAGE_URL = `${SITE_URL}/images/og-image.png`;
 
 /**
  * Every public page, in every language. Used for the browser tab title, the
@@ -23,6 +24,7 @@ export const OG_LOCALES: Record<Lang, string> = { de: "de_DE", en: "en_GB", it: 
 export interface PageHead {
   title: string;
   description: string;
+  keywords: string;
   ogTitle: string;
   ogDescription: string;
   twitterTitle: string;
@@ -36,6 +38,7 @@ export function pageHead(t: TFunction, path: string): PageHead {
     return {
       title: t("meta.title"),
       description: t("meta.description"),
+      keywords: t("meta.keywords"),
       ogTitle: t("meta.ogTitle"),
       ogDescription: t("meta.ogDescription"),
       twitterTitle: t("meta.twitterTitle"),
@@ -44,7 +47,7 @@ export function pageHead(t: TFunction, path: string): PageHead {
   }
   const title = `${t(page.titleKey)}: FinRobotics`;
   const ogDescription = t("meta.ogDescription");
-  return { title, description: t("meta.description"), ogTitle: title, ogDescription, twitterTitle: title, twitterDescription: ogDescription };
+  return { title, description: t("meta.description"), keywords: t("meta.keywords"), ogTitle: title, ogDescription, twitterTitle: title, twitterDescription: ogDescription };
 }
 
 /** Absolute URL of a page in a language, e.g. https://finrobotics.de/en/kontakt */
