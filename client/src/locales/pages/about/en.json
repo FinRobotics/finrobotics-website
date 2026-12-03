@@ -44,20 +44,20 @@
     "linkedinLabel": "LinkedIn profile of {{name}}",
     "members": [
       {
-        "role": "Founder & Strategy",
+        "role": "Co-founder · Accounting & Strategy",
         "description": "Professor of Accounting and AI at the Free University of Bozen-Bolzano. Combines academic research with entrepreneurial practice."
       },
       {
-        "role": "AI & Architecture",
+        "role": "Co-founder · AI & Architecture",
         "description": "Senior architect with 18 years of IT experience. ML/AI in the financial sector. Associate Professor of ML at ESCP Paris."
       },
       {
-        "role": "",
-        "description": ""
+        "role": "Data analysis & implementation",
+        "description": "Machine learning and statistical models. Supports German tax-firm projects. Currently pursuing a master's degree in Data Analytics for Economics and Management at the Free University of Bozen-Bolzano."
       },
       {
-        "role": "",
-        "description": ""
+        "role": "Finance & Italian tax-firm practice",
+        "description": "Engineer and CFA charterholder. Experience in investment funds and process optimisation at the United Nations. Currently pursuing a master's degree in Data Analytics for Economics and Management at the Free University of Bozen-Bolzano."
       }
     ]
   },

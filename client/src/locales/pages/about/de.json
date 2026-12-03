@@ -44,20 +44,20 @@
     "linkedinLabel": "LinkedIn-Profil von {{name}}",
     "members": [
       {
-        "role": "Gründer & Strategie",
+        "role": "Mitgründer · Rechnungswesen & Strategie",
         "description": "Professor für Accounting und KI an der Freien Universität Bozen. Verbindet akademische Forschung mit unternehmerischer Praxis."
       },
       {
-        "role": "KI & Architektur",
+        "role": "Mitgründer · KI & Architektur",
         "description": "Senior Architect mit 18 Jahren IT-Erfahrung. ML/KI im Finanzsektor. Associate Prof ML an der ESCP Paris."
       },
       {
-        "role": "",
-        "description": ""
+        "role": "Datenanalyse & Umsetzung",
+        "description": "Machine Learning und statistische Modelle. Begleitet deutsche Kanzleiprojekte. Im Masterstudium Data Analytics for Economics and Management an der Freien Universität Bozen."
       },
       {
-        "role": "",
-        "description": ""
+        "role": "Finanzen & italienische Kanzleipraxis",
+        "description": "Ingenieur und CFA Charterholder. Erfahrung mit Investmentfonds und Prozessoptimierung bei den Vereinten Nationen. Im Masterstudium Data Analytics for Economics and Management an der Freien Universität Bozen."
       }
     ]
   },

@@ -44,20 +44,20 @@
     "linkedinLabel": "Profilo LinkedIn di {{name}}",
     "members": [
       {
-        "role": "Fondatore & Strategia",
+        "role": "Cofondatore · Contabilità & Strategia",
         "description": "Professore di Accounting e IA presso la Libera Università di Bolzano. Unisce la ricerca accademica alla pratica imprenditoriale."
       },
       {
-        "role": "IA & Architettura",
+        "role": "Cofondatore · IA & Architettura",
         "description": "Senior architect con 18 anni di esperienza nell'IT. ML/IA nel settore finanziario. Associate Professor di ML presso ESCP Parigi."
       },
       {
-        "role": "",
-        "description": ""
+        "role": "Analisi dei dati & implementazione",
+        "description": "Machine learning e modelli statistici. Segue progetti con studi tributari tedeschi. Attualmente iscritto al master in Data Analytics for Economics and Management presso la Libera Università di Bolzano."
       },
       {
-        "role": "",
-        "description": ""
+        "role": "Finanza & pratica degli studi italiani",
+        "description": "Ingegnere e CFA charterholder. Esperienza in fondi di investimento e ottimizzazione dei processi presso le Nazioni Unite. Attualmente iscritto al master in Data Analytics for Economics and Management presso la Libera Università di Bolzano."
       }
     ]
   },
