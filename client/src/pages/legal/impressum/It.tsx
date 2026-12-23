@@ -9,9 +9,10 @@ export default function ImpressumIt() {
         Germania
       </p>
 
-      <h2 className="text-xl font-semibold mt-8 mb-4">Amministratore</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Amministratori</h2>
       <p className="text-muted-foreground mb-4">
-        Tobias Ferguson-Lämmle
+        Tobias Ferguson-Lämmle<br />
+        Prof. Dr. Paul Pronobis
       </p>
 
       <h2 className="text-xl font-semibold mt-8 mb-4">Registro commerciale (Handelsregister)</h2>
