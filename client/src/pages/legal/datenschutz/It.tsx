@@ -8,7 +8,7 @@ export default function DatenschutzIt() {
         Il titolare del trattamento ai sensi del Regolamento (UE) 2016/679 (GDPR) e del D.Lgs. 196/2003 (Codice in materia di protezione dei dati personali), nonché di altre disposizioni in materia di protezione dei dati, è:
       </p>
       <p className="text-muted-foreground mb-4">
-        FinRobotics GmbH i.G.<br />
+        FinRobotics GmbH<br />
         Pforzheimer Str. 112<br />
         76275 Ettlingen<br />
         Germania<br />

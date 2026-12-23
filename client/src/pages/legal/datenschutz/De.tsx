@@ -8,7 +8,7 @@ export default function DatenschutzDe() {
         Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO) und anderer nationaler Datenschutzgesetze sowie sonstiger datenschutzrechtlicher Bestimmungen ist:
       </p>
       <p className="text-muted-foreground mb-4">
-        FinRobotics GmbH i.G.<br />
+        FinRobotics GmbH<br />
         Pforzheimer Str. 112<br />
         76275 Ettlingen<br />
         Deutschland<br />
