@@ -3,15 +3,22 @@ export default function ImpressumIt() {
     <div className="prose prose-slate max-w-none">
       <h2 className="text-xl font-semibold mt-8 mb-4">Informazioni ai sensi del § 5 DDG (legge tedesca sui servizi digitali)</h2>
       <p className="text-muted-foreground mb-4">
-        FinRobotics GmbH i.G.<br />
+        FinRobotics GmbH<br />
         Pforzheimer Str. 112<br />
         76275 Ettlingen<br />
         Germania
       </p>
 
-      <h2 className="text-xl font-semibold mt-8 mb-4">Amministratore</h2>
+      <h2 className="text-xl font-semibold mt-8 mb-4">Amministratori</h2>
       <p className="text-muted-foreground mb-4">
-        Tobias Ferguson-Lämmle
+        Tobias Ferguson-Lämmle<br />
+        Prof. Dr. Paul Pronobis
+      </p>
+
+      <h2 className="text-xl font-semibold mt-8 mb-4">Registro commerciale (Handelsregister)</h2>
+      <p className="text-muted-foreground mb-4">
+        Tribunale del registro: Amtsgericht Mannheim<br />
+        Numero di registro: HRB 760880
       </p>
 
       <h2 className="text-xl font-semibold mt-8 mb-4">Contatti</h2>
@@ -22,7 +29,7 @@ export default function ImpressumIt() {
       <h2 className="text-xl font-semibold mt-8 mb-4">Responsabile dei contenuti ai sensi del § 18, comma 2, MStV (trattato tedesco sui media)</h2>
       <p className="text-muted-foreground mb-4">
         Prof. Dr. Paul Pronobis<br />
-        FinRobotics GmbH i.G.<br />
+        FinRobotics GmbH<br />
         Pforzheimer Str. 112<br />
         76275 Ettlingen<br />
         Germania

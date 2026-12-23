@@ -53,7 +53,7 @@ Alle Änderungen basierend auf dem Website-Review vom Juli 2026.
 ## Noch offen (aus dem Review)
 
 - [ ] USt-ID im Impressum aktualisieren (aktuell "[In Beantragung]")
-- [ ] Handelsregister im Impressum aktualisieren (aktuell "[In Gründung]")
+- [x] Handelsregister im Impressum aktualisieren (Amtsgericht Mannheim, HRB 760880)
 - [ ] LinkedIn-Profil für Tobias Lämmle verlinken (aktuell `#`)
 - [ ] Martin Stähle auf Team-Seite ergänzen?
 - [ ] Twitter/LinkedIn Firmenprofile prüfen
