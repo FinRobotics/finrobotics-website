@@ -239,10 +239,6 @@
     @apply text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto;
   }
   
-  /* Trust Badge */
-  .trust-badge {
-    @apply inline-flex items-center gap-2 px-3 py-1.5 bg-muted rounded-full text-sm font-medium text-muted-foreground;
-  }
   
   /* Feature Card */
   .feature-card {

@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "badge": "For tax advisers and firms",
+    "title": "Luca. Your digital colleague.",
+    "subtitle": "Luca prepares client setup, bank connection, postings, matching and follow-up questions. Your firm reviews the results and approves the planned steps.",
+    "badges": {
+      "gobd": "GoBD-compliant (German principles on electronic bookkeeping)",
+      "servers": "AI processing in the EU"
+    }
+  },
+  "pain": {
+    "title": "Recurring work in day-to-day bookkeeping",
+    "subtitle": "Luca steps in where your team repeats the same steps from client to client.",
+    "items": [
+      {
+        "title": "Requesting missing documents",
+        "description": "Luca prepares the request. Your firm approves the sending. The client is reached by email."
+      },
+      {
+        "title": "Payments without a clear match",
+        "description": "Luca matches bank transactions to invoices and suggests an assignment. Your firm reviews the suggestion."
+      },
+      {
+        "title": "Making postings traceable",
+        "description": "Luca explains every posting suggestion and splits amounts across accounts by tax rate. Your firm approves."
+      }
+    ]
+  },
+  "communication": {
+    "title": "Luca prepares. Your firm approves.",
+    "onBehalf": "FinRobotics on behalf of Kanzlei Müller",
+    "approval": {
+      "badge": "Waiting for your approval",
+      "status": "Document request to the client",
+      "title": "Request a missing receipt by email",
+      "body": "Luca has prepared the message and the recipient. After your approval, the email is sent.",
+      "to": "To: finance@restaurant-beispiel.example",
+      "approve": "Approve",
+      "reject": "Decline"
+    },
+    "email": {
+      "fromLabel": "From",
+      "subjectLabel": "Subject",
+      "subject": "Documents for invoice 2024-184",
+      "greeting": "Hello,",
+      "body1": "On behalf of your tax firm, we kindly ask for the receipt for the invoice dated 12 November.",
+      "body2": "You can send the receipt as a reply to this email.",
+      "closing": "Kind regards"
+    },
+    "channelNote": "Luca prepares the message. After approval by the firm, it is sent by email."
+  },
+  "onboarding": {
+    "title": "How you start with Luca",
+    "steps": [
+      {
+        "title": "Create the client",
+        "description": "In conversation Luca creates the client record. Your firm reviews the details and approves.",
+        "details": [
+          "Capture the details in conversation",
+          "Approval by the firm",
+          "The client is set up"
+        ]
+      },
+      {
+        "title": "Prepare the bank connection",
+        "description": "Luca prepares the invitation. Your firm approves the sending. The client connects the business account themselves.",
+        "details": [
+          "Prepare the invitation",
+          "Approval by the firm",
+          "The client connects the account"
+        ]
+      },
+      {
+        "title": "Review and pilot",
+        "description": "Luca prepares postings, matching and follow-up questions. Your firm reviews. The next step is a pilot with one client and a measurable comparison.",
+        "details": [
+          "Suggestions with reasons",
+          "Review and approval by the firm",
+          "Pilot with one client"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "title": "What Luca does today",
+    "items": [
+      {
+        "title": "Posting with reasons",
+        "description": "Luca suggests the posting, explains it and splits amounts across accounts by tax rate. Your firm reviews the suggestion."
+      },
+      {
+        "title": "Match bank transactions",
+        "description": "Luca matches bank transactions to invoices and suggests an assignment."
+      },
+      {
+        "title": "Request missing documents",
+        "description": "After approval by the firm Luca requests missing receipts by email. He can also ask for facts that the receipt does not show."
+      },
+      {
+        "title": "Payment lists and DATEV",
+        "description": "Luca prepares payment lists for approval. Approval at the bank is made by the firm. Luca then prepares a handover package for DATEV. DATEV remains the accounting system."
+      }
+    ]
+  },
+  "security": {
+    "title": "Your client data. In the EU. Protected.",
+    "items": [
+      "AI processing in the EU",
+      "Zero Data Retention",
+      "Certified to ISO/IEC 42001:2023",
+      "Encrypted communication",
+      "No US cloud for AI and client data"
+    ]
+  },
+  "cta": {
+    "title": "Arrange a pilot with one client",
+    "text": "In a conversation we clarify the next step: a pilot with one client and a measurable comparison. We do not make fixed promises about time or cost."
+  }
+}

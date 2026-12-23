@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "title": "FinRobotics: Collaboratori digitali per la consulenza fiscale",
+    "description": "Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica e approva. Elaborazione IA nell'UE. DATEV resta il sistema di contabilità.",
+    "ogTitle": "FinRobotics: Collaboratori digitali per la consulenza fiscale",
+    "ogDescription": "Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica e approva. Elaborazione IA nell'UE. DATEV resta il sistema di contabilità.",
+    "twitterTitle": "FinRobotics: Collaboratori digitali per la consulenza fiscale",
+    "twitterDescription": "Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica e approva. Elaborazione IA nell'UE. DATEV resta il sistema di contabilità.",
+    "keywords": "studio fiscale, Luca, IA, contabilità, DATEV, FinRobotics, consulenza fiscale"
+  },
+  "language": {
+    "switcherLabel": "Scegli la lingua",
+    "names": {
+      "de": "Deutsch",
+      "en": "English",
+      "it": "Italiano"
+    }
+  },
+  "nav": {
+    "forBusinesses": "Per le aziende",
+    "aboutUs": "Chi siamo",
+    "contact": "Contatti",
+    "toggleMenu": "Apri/chiudi menu",
+    "menu": "Menu"
+  },
+  "common": {
+    "badges": {
+      "datev": "Compatibile con DATEV",
+      "gdpr": "Conforme al GDPR"
+    },
+    "cta": {
+      "book": "Prenoti un primo colloquio",
+      "contact": "Ci contatti"
+    }
+  },
+  "footer": {
+    "tagline": "Agenti IA per gli studi fiscali e i loro clienti.",
+    "navigation": "Navigazione",
+    "legal": "Note legali",
+    "imprint": "Note legali (Impressum)",
+    "privacy": "Privacy",
+    "terms": "Condizioni generali",
+    "copyright": "© {{year}} FinRobotics GmbH. Spin-off della Libera Università di Bolzano.",
+    "home": "Pagina iniziale"
+  },
+  "home": {
+    "problem": {
+      "title": "La contabilità richiede tempo. Lo sappiamo.",
+      "without": {
+        "label": "Senza FinRobotics",
+        "heading": "Inseguire i documenti e chiarire gli abbinamenti",
+        "items": [
+          "Richiedere a mano i documenti mancanti, aspettare e sollecitare di nuovo",
+          "Incertezza nella registrazione: quale categoria, quale aliquota?",
+          "Informazioni sparse tra e-mail e carta",
+          "A fine mese una corsa ai documenti invece di una chiusura ordinata"
+        ]
+      },
+      "with": {
+        "label": "Con Luca",
+        "heading": "Luca svolge il lavoro preparatorio. Il Suo studio decide.",
+        "items": [
+          "Dopo l'approvazione dello studio, Luca richiede i documenti mancanti via e-mail",
+          "Proposte di registrazione con motivazione e ripartizione per aliquota IVA",
+          "I movimenti bancari vengono riconciliati con le fatture e sottoposti a verifica",
+          "Un pacchetto di consegna va a DATEV. DATEV resta il sistema di contabilità"
+        ]
+      }
+    },
+    "features": {
+      "title": "Cosa significa per le imprese",
+      "subtitle": "Luca lavora per il Suo studio fiscale. Lei fornisce i documenti quando lo studio approva l'invio.",
+      "items": [
+        {
+          "title": "Fornire i documenti",
+          "text": "Quando il Suo studio approva una richiesta, riceve il messaggio via e-mail. Invia il documento come risposta."
+        },
+        {
+          "title": "Collegare il conto in autonomia",
+          "text": "Luca prepara l'invito. Il Suo studio approva. Lei collega il conto aziendale in autonomia."
+        },
+        {
+          "title": "Registrazioni da verificare",
+          "text": "Luca propone la registrazione e la motiva, anche con ripartizione su più conti in base all'aliquota IVA. Il Suo studio verifica."
+        },
+        {
+          "title": "Abbinare i pagamenti",
+          "text": "Luca riconcilia i movimenti bancari con le fatture e propone un abbinamento."
+        },
+        {
+          "title": "Richieste di chiarimento sul documento",
+          "text": "Se mancano fatti che il documento non mostra, Luca può richiederli. L'invio avviene dopo l'approvazione dello studio, via e-mail."
+        },
+        {
+          "title": "Consegna a DATEV",
+          "text": "Luca prepara un pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità del Suo studio."
+        }
+      ]
+    },
+    "deliverables": {
+      "legalNote": "Supporto alla contabilità. Bilancio e dichiarazione fiscale restano di competenza del commercialista."
+    },
+    "faq": {
+      "title": "Domande frequenti",
+      "items": [
+        {
+          "q": "FinRobotics sostituisce il mio commercialista?",
+          "a": "No. Luca svolge il lavoro preparatorio. Il Suo studio verifica e approva. DATEV resta il sistema di contabilità. Per il bilancio e la dichiarazione fiscale resta competente il Suo commercialista."
+        },
+        {
+          "q": "Quanto sono sicuri i miei dati finanziari?",
+          "a": "L'elaborazione IA e i dati dei clienti di FinRobotics vengono trattati nell'UE e trasmessi in forma crittografata, senza conservazione duratura dei contenuti IA (Zero Data Retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023. Il sito stesso viene erogato negli Stati Uniti. FinRobotics non ha accesso al Suo conto bancario. Il collegamento bancario avviene tramite interfacce certificate con solo accesso in lettura, dopo che lo studio ha approvato l'invito e Lei ha collegato il conto in autonomia."
+        },
+        {
+          "q": "Cosa succede ai miei dati se disdico?",
+          "a": "I Suoi dati Le appartengono. In caso di disdetta può esportare tutto, ad esempio verso DATEV o in CSV. Dopo un periodo transitorio i Suoi dati vengono cancellati completamente."
+        },
+        {
+          "q": "In che cosa Luca si distingue da un software contabile classico?",
+          "a": "Il software classico attende i Suoi inserimenti. Luca prepara l'apertura del cliente, le registrazioni, le riconciliazioni e le richieste di chiarimento. Lo studio verifica e approva. La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale."
+        }
+      ]
+    },
+    "businessCta": {
+      "title": "Il Suo studio non lavora ancora con FinRobotics?",
+      "text": "Parli di FinRobotics con il Suo commercialista oppure ci scriva se ha domande."
+    },
+    "team": {
+      "title": "Il team",
+      "link": "Scopra di più su di noi"
+    }
+  },
+  "chatbot": {
+    "name": "Assistente FinRobotics",
+    "online": "Online",
+    "welcome": "Buongiorno. Sono l'assistente FinRobotics. Rispondo alle domande su Luca, il collaboratore digitale per gli studi fiscali. Il Suo studio verifica e approva. Su cosa desidera saperne di più?",
+    "placeholder": "La Sua domanda",
+    "send": "Invia",
+    "errorTimeout": "Mi dispiace, al momento non sono raggiungibile. Ci scriva pure a kontakt@finrobotics.de.",
+    "errorGeneric": "Mi dispiace, si è verificato un problema. Ci scriva pure a kontakt@finrobotics.de.",
+    "limitReached": "Ha raggiunto il limite di messaggi per questa sessione. Ci scriva pure a kontakt@finrobotics.de oppure prenoti un colloquio su https://cal.com/team/finrobotics/finrobotics.",
+    "quickReplies": [
+      {
+        "q": "Cosa può fare Luca?",
+        "a": "Luca crea i clienti nella conversazione e prepara il collegamento bancario, in entrambi i casi con approvazione dello studio. Riconcilia i movimenti bancari con le fatture, propone la registrazione dei documenti con motivazione e ripartizione per aliquota IVA, richiede i documenti mancanti via e-mail dopo l'approvazione e consulta fonti giuridiche per la verifica. Prepara inoltre elenchi di pagamento e il pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità."
+      },
+      {
+        "q": "Chi approva?",
+        "a": "Lo studio verifica e approva. Luca prepara e non decide da solo. La contabilità autonoma è il nostro obiettivo di sviluppo, non lo stato attuale."
+      },
+      {
+        "q": "Come entra in gioco DATEV?",
+        "a": "Luca prepara un pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità del Suo studio."
+      },
+      {
+        "q": "Quanto sono sicuri i dati?",
+        "a": "L'elaborazione IA e i dati dei clienti vengono trattati nell'UE, senza conservazione duratura dei contenuti IA (Zero Data Retention) e su un'infrastruttura IA certificata secondo ISO/IEC 42001:2023. Il sito stesso viene erogato negli Stati Uniti. I dettagli sono nell'informativa sulla privacy: https://finrobotics.de/it/datenschutz"
+      },
+      {
+        "q": "Qual è il passo successivo?",
+        "a": "Il passo successivo è un pilota con un cliente e un confronto misurabile. Può prenotare un colloquio (https://cal.com/team/finrobotics/finrobotics) oppure scriverci a kontakt@finrobotics.de."
+      }
+    ]
+  },
+  "legal": {
+    "translationNotice": "Questa è una traduzione a titolo informativo. Fa fede esclusivamente la versione tedesca.",
+    "germanVersion": "Vai alla versione tedesca"
+  }
+}

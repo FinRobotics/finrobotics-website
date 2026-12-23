@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "title": "FinRobotics: Digitale Mitarbeiter für die Steuerberatung",
+    "description": "Luca bereitet Mandantenanlage, Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft und gibt frei. KI-Verarbeitung in der EU. DATEV bleibt das Buchhaltungssystem.",
+    "ogTitle": "FinRobotics: Digitale Mitarbeiter für die Steuerberatung",
+    "ogDescription": "Luca bereitet Mandantenanlage, Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft und gibt frei. KI-Verarbeitung in der EU. DATEV bleibt das Buchhaltungssystem.",
+    "twitterTitle": "FinRobotics: Digitale Mitarbeiter für die Steuerberatung",
+    "twitterDescription": "Luca bereitet Mandantenanlage, Kontierung, Abgleiche und Rückfragen vor. Ihre Kanzlei prüft und gibt frei. KI-Verarbeitung in der EU. DATEV bleibt das Buchhaltungssystem.",
+    "keywords": "Steuerkanzlei, Luca, KI, Buchhaltung, DATEV, FinRobotics, Steuerberatung"
+  },
+  "language": {
+    "switcherLabel": "Sprache wählen",
+    "names": {
+      "de": "Deutsch",
+      "en": "English",
+      "it": "Italiano"
+    }
+  },
+  "nav": {
+    "forBusinesses": "Für Unternehmen",
+    "aboutUs": "Über uns",
+    "contact": "Kontakt",
+    "toggleMenu": "Menü öffnen/schließen",
+    "menu": "Menü"
+  },
+  "common": {
+    "badges": {
+      "datev": "DATEV-kompatibel",
+      "gdpr": "DSGVO-konform"
+    },
+    "cta": {
+      "book": "Erstgespräch buchen",
+      "contact": "Kontakt aufnehmen"
+    }
+  },
+  "footer": {
+    "tagline": "KI-Agenten für Steuerkanzleien und ihre Mandanten.",
+    "navigation": "Navigation",
+    "legal": "Rechtliches",
+    "imprint": "Impressum",
+    "privacy": "Datenschutz",
+    "terms": "AGB",
+    "copyright": "© {{year}} FinRobotics GmbH. Spin-off der Freien Universität Bozen.",
+    "home": "Startseite"
+  },
+  "home": {
+    "problem": {
+      "title": "Buchhaltung bindet Zeit. Das kennen wir.",
+      "without": {
+        "label": "Ohne FinRobotics",
+        "heading": "Belegen hinterherlaufen und Zuordnungen klären",
+        "items": [
+          "Fehlende Belege manuell nachfragen, warten und erneut erinnern",
+          "Unsicherheit bei der Kontierung: Welche Kategorie, welcher Steuersatz?",
+          "Informationen verstreut über E-Mail und Papier",
+          "Am Monatsende ein Belegmarathon statt eines geordneten Abschlusses"
+        ]
+      },
+      "with": {
+        "label": "Mit Luca",
+        "heading": "Luca erledigt die Vorarbeit. Ihre Kanzlei entscheidet.",
+        "items": [
+          "Nach Freigabe der Kanzlei fragt Luca fehlende Belege per E-Mail an",
+          "Kontierungsvorschläge mit Begründung und Aufteilung je Steuersatz",
+          "Bankumsätze werden mit Rechnungen abgeglichen und zur Prüfung vorgelegt",
+          "Ein Übergabepaket geht an DATEV. DATEV bleibt das Buchhaltungssystem"
+        ]
+      }
+    },
+    "features": {
+      "title": "Was das für Unternehmen bedeutet",
+      "subtitle": "Luca arbeitet für Ihre Steuerkanzlei. Sie liefern Unterlagen, wenn die Kanzlei den Versand freigibt.",
+      "items": [
+        {
+          "title": "Belege bereitstellen",
+          "text": "Wenn Ihre Kanzlei eine Anfrage freigibt, erreichen Sie die Bitte per E-Mail. Sie senden den Beleg als Antwort."
+        },
+        {
+          "title": "Bankkonto selbst verbinden",
+          "text": "Luca bereitet die Einladung vor. Ihre Kanzlei gibt frei. Sie verbinden das Geschäftskonto selbst."
+        },
+        {
+          "title": "Kontierung zur Prüfung",
+          "text": "Luca schlägt die Kontierung vor und begründet sie, auch mit Aufteilung auf mehrere Konten je Steuersatz. Ihre Kanzlei prüft."
+        },
+        {
+          "title": "Zahlungen zuordnen",
+          "text": "Luca gleicht Bankumsätze mit Rechnungen ab und schlägt eine Zuordnung vor."
+        },
+        {
+          "title": "Rückfragen zum Beleg",
+          "text": "Fehlen Angaben, die der Beleg nicht zeigt, kann Luca danach fragen. Der Versand erfolgt nach Freigabe der Kanzlei per E-Mail."
+        },
+        {
+          "title": "Übergabe an DATEV",
+          "text": "Luca erstellt ein Übergabepaket an DATEV. DATEV bleibt das Buchhaltungssystem Ihrer Kanzlei."
+        }
+      ]
+    },
+    "deliverables": {
+      "legalNote": "Buchführungshilfe nach § 6 Nr. 4 StBerG"
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "items": [
+        {
+          "q": "Ist FinRobotics ein Ersatz für meinen Steuerberater?",
+          "a": "Nein. Luca bereitet die Vorarbeit vor. Ihre Kanzlei prüft und gibt frei. DATEV bleibt das Buchhaltungssystem. Für Jahresabschluss und Steuererklärung bleibt Ihr Steuerberater zuständig."
+        },
+        {
+          "q": "Wie sicher sind meine Finanzdaten?",
+          "a": "Die KI-Verarbeitung und die Mandantendaten von FinRobotics werden in der EU verarbeitet und verschlüsselt übertragen, ohne dauerhafte Speicherung der KI-Inhalte (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Die Website selbst wird in den USA ausgeliefert. FinRobotics hat keinen Zugriff auf Ihr Bankkonto. Die Bankanbindung erfolgt über zertifizierte Schnittstellen mit reinem Lesezugriff, nachdem die Kanzlei die Einladung freigegeben hat und Sie das Konto selbst verbinden."
+        },
+        {
+          "q": "Was passiert mit meinen Daten, wenn ich kündige?",
+          "a": "Ihre Daten gehören Ihnen. Bei Kündigung können Sie alles exportieren, etwa nach DATEV oder als CSV. Nach einer Übergangsfrist werden Ihre Daten vollständig gelöscht."
+        },
+        {
+          "q": "Was unterscheidet Luca von klassischer Buchhaltungssoftware?",
+          "a": "Klassische Software wartet auf Ihre Eingaben. Luca bereitet Mandantenanlage, Kontierung, Abgleiche und Rückfragen vor. Die Kanzlei prüft und gibt frei. Autonome Buchführung ist unser Entwicklungsziel, nicht der heutige Stand."
+        }
+      ]
+    },
+    "businessCta": {
+      "title": "Ihre Kanzlei arbeitet noch nicht mit FinRobotics?",
+      "text": "Sprechen Sie Ihren Steuerberater auf FinRobotics an oder schreiben Sie uns, wenn Sie Fragen haben."
+    },
+    "team": {
+      "title": "Das Team",
+      "link": "Mehr über uns"
+    }
+  },
+  "chatbot": {
+    "name": "FinRobotics Assistent",
+    "online": "Online",
+    "welcome": "Guten Tag. Ich bin der FinRobotics Assistent. Ich beantworte Fragen zu Luca, dem digitalen Mitarbeiter für Steuerkanzleien. Ihre Kanzlei prüft und gibt frei. Worüber möchten Sie mehr erfahren?",
+    "placeholder": "Ihre Frage an uns",
+    "send": "Senden",
+    "errorTimeout": "Entschuldigung, ich bin gerade nicht erreichbar. Schreiben Sie uns bitte an kontakt@finrobotics.de.",
+    "errorGeneric": "Entschuldigung, da ist etwas schiefgelaufen. Schreiben Sie uns bitte an kontakt@finrobotics.de.",
+    "limitReached": "Sie haben das Nachrichtenlimit für diese Sitzung erreicht. Schreiben Sie uns bitte an kontakt@finrobotics.de oder buchen Sie ein Gespräch unter https://cal.com/team/finrobotics/finrobotics.",
+    "quickReplies": [
+      {
+        "q": "Was kann Luca?",
+        "a": "Luca legt Mandanten im Gespräch an und bereitet die Bankanbindung vor, jeweils mit Freigabe der Kanzlei. Er gleicht Bankumsätze mit Rechnungen ab, kontiert Belege mit Begründung und Aufteilung je Steuersatz, fragt fehlende Belege nach Freigabe per E-Mail an und zieht Rechtsquellen zur Prüfung heran. Außerdem bereitet er Zahlungslisten und das Übergabepaket an DATEV vor. DATEV bleibt das Buchhaltungssystem."
+      },
+      {
+        "q": "Wer gibt frei?",
+        "a": "Die Kanzlei prüft und gibt frei. Luca bereitet vor und entscheidet nicht allein. Autonome Buchführung ist unser Entwicklungsziel, nicht der heutige Stand."
+      },
+      {
+        "q": "Wie kommt DATEV ins Spiel?",
+        "a": "Luca erstellt ein Übergabepaket an DATEV. DATEV bleibt das Buchhaltungssystem Ihrer Kanzlei."
+      },
+      {
+        "q": "Wie sicher sind die Daten?",
+        "a": "Die KI-Verarbeitung und die Mandantendaten werden in der EU verarbeitet, ohne dauerhafte Speicherung der KI-Inhalte (Zero Data Retention) und auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Die Website selbst wird in den USA ausgeliefert. Details stehen in der Datenschutzerklärung: https://finrobotics.de/datenschutz"
+      },
+      {
+        "q": "Was ist der nächste Schritt?",
+        "a": "Der nächste Schritt ist ein Pilot mit einem Mandanten und einem messbaren Vergleich. Buchen Sie gerne ein Gespräch (https://cal.com/team/finrobotics/finrobotics) oder schreiben Sie uns an kontakt@finrobotics.de."
+      }
+    ]
+  },
+  "legal": {
+    "translationNotice": "",
+    "germanVersion": ""
+  }
+}

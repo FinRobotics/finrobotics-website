@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "badge": "Per commercialisti e studi",
+    "title": "Luca. Il Suo collaboratore digitale.",
+    "subtitle": "Luca prepara l'apertura del cliente, il collegamento bancario, le registrazioni, le riconciliazioni e le richieste di chiarimento. Il Suo studio verifica i risultati e approva i passi previsti.",
+    "badges": {
+      "gobd": "Conforme alla GoBD (principi tedeschi sulla tenuta digitale delle scritture)",
+      "servers": "Elaborazione IA nell'UE"
+    }
+  },
+  "pain": {
+    "title": "Passaggi ripetitivi nel lavoro contabile",
+    "subtitle": "Luca interviene dove il Suo team ripete gli stessi passaggi da un cliente all'altro.",
+    "items": [
+      {
+        "title": "Sollecitare documenti mancanti",
+        "description": "Luca prepara la richiesta. Il Suo studio approva l'invio. Il cliente viene raggiunto via e-mail."
+      },
+      {
+        "title": "Pagamenti senza un abbinamento chiaro",
+        "description": "Luca riconcilia i movimenti bancari con le fatture e propone un abbinamento. Il Suo studio verifica la proposta."
+      },
+      {
+        "title": "Rendere tracciabili le registrazioni",
+        "description": "Luca motiva ogni proposta di registrazione e ripartisce gli importi su più conti in base all'aliquota IVA. Il Suo studio approva."
+      }
+    ]
+  },
+  "communication": {
+    "title": "Luca prepara. Il Suo studio approva.",
+    "onBehalf": "FinRobotics per conto dello studio Müller",
+    "approval": {
+      "badge": "In attesa della Sua approvazione",
+      "status": "Richiesta di documenti al cliente",
+      "title": "Richiedere un documento mancante via e-mail",
+      "body": "Luca ha preparato il messaggio e il destinatario. Dopo la Sua approvazione l'e-mail viene inviata.",
+      "to": "A: finance@restaurant-beispiel.example",
+      "approve": "Approvare",
+      "reject": "Rifiutare"
+    },
+    "email": {
+      "fromLabel": "Da",
+      "subjectLabel": "Oggetto",
+      "subject": "Documenti relativi alla fattura 2024-184",
+      "greeting": "Buongiorno,",
+      "body1": "Per conto del Suo studio fiscale Le chiediamo il documento relativo alla fattura del 12 novembre.",
+      "body2": "Può inviare il documento rispondendo a questa e-mail.",
+      "closing": "Cordiali saluti"
+    },
+    "channelNote": "Luca prepara il messaggio. Dopo l'approvazione dello studio, il messaggio viene inviato via e-mail."
+  },
+  "onboarding": {
+    "title": "Come si inizia con Luca",
+    "steps": [
+      {
+        "title": "Creare il cliente",
+        "description": "Nella conversazione Luca crea la scheda del cliente. Il Suo studio verifica i dati e approva.",
+        "details": [
+          "Rilevare i dati nella conversazione",
+          "Approvazione da parte dello studio",
+          "Il cliente è stato creato"
+        ]
+      },
+      {
+        "title": "Preparare il collegamento bancario",
+        "description": "Luca prepara l'invito. Il Suo studio approva l'invio. Il cliente collega il conto aziendale in autonomia.",
+        "details": [
+          "Preparare l'invito",
+          "Approvazione da parte dello studio",
+          "Il cliente collega il conto"
+        ]
+      },
+      {
+        "title": "Verifica e progetto pilota",
+        "description": "Luca prepara registrazioni, riconciliazioni e richieste di chiarimento. Il Suo studio verifica. Il passo successivo è un pilota con un cliente e un confronto misurabile.",
+        "details": [
+          "Proposte con motivazione",
+          "Verifica e approvazione da parte dello studio",
+          "Pilota con un cliente"
+        ]
+      }
+    ]
+  },
+  "features": {
+    "title": "Cosa fa Luca oggi",
+    "items": [
+      {
+        "title": "Registrazione con motivazione",
+        "description": "Luca propone la registrazione, la motiva e ripartisce gli importi su più conti in base all'aliquota IVA. Il Suo studio verifica la proposta."
+      },
+      {
+        "title": "Riconciliare i movimenti bancari",
+        "description": "Luca riconcilia i movimenti bancari con le fatture e propone un abbinamento."
+      },
+      {
+        "title": "Richiedere documenti mancanti",
+        "description": "Dopo l'approvazione dello studio Luca richiede i documenti mancanti via e-mail. Può anche chiedere fatti che il documento non mostra."
+      },
+      {
+        "title": "Elenchi di pagamento e DATEV",
+        "description": "Luca prepara elenchi di pagamento per l'approvazione. L'autorizzazione in banca spetta allo studio. Luca prepara poi un pacchetto di consegna per DATEV. DATEV resta il sistema di contabilità."
+      }
+    ]
+  },
+  "security": {
+    "title": "I dati dei Suoi clienti. Nell'UE. Protetti.",
+    "items": [
+      "Elaborazione IA nell'UE",
+      "Zero Data Retention",
+      "Certificato secondo ISO/IEC 42001:2023",
+      "Comunicazione crittografata",
+      "Nessun cloud statunitense per IA e dati dei clienti"
+    ]
+  },
+  "cta": {
+    "title": "Concordare un pilota con un cliente",
+    "text": "Nel colloquio definiamo il passo successivo: un pilota con un cliente e un confronto misurabile. Non formuliamo promesse fisse su tempi o costi."
+  }
+}

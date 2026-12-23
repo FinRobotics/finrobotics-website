@@ -1,0 +1,52 @@
+{
+  "hero": {
+    "title": "Ci contatti",
+    "subtitle": "Ha domande su FinRobotics? Siamo lieti di fissare un primo colloquio su un pilota con un cliente."
+  },
+  "mail": {
+    "defaultSubject": "Richiesta di contatto tramite finrobotics.de",
+    "name": "Nome",
+    "email": "E-mail",
+    "company": "Azienda"
+  },
+  "toast": "Programma di posta aperto! In alternativa ci scriva direttamente a kontakt@finrobotics.de",
+  "success": {
+    "title": "Il Suo programma di posta è stato aperto!",
+    "text": "Invii l'e-mail precompilata. Se il Suo programma di posta non si è aperto, ci scriva direttamente a <link>kontakt@finrobotics.de</link>",
+    "again": "Invia un altro messaggio"
+  },
+  "form": {
+    "firstName": "Nome",
+    "firstNamePlaceholder": "Mario",
+    "lastName": "Cognome",
+    "lastNamePlaceholder": "Rossi",
+    "email": "E-mail",
+    "emailPlaceholder": "mario@esempio.it",
+    "company": "Azienda (facoltativo)",
+    "companyPlaceholder": "La Sua azienda",
+    "subject": "Oggetto",
+    "subjectPlaceholder": "Di cosa si tratta?",
+    "message": "Messaggio",
+    "messagePlaceholder": "Il Suo messaggio per noi...",
+    "sending": "Invio in corso...",
+    "submit": "Invia messaggio"
+  },
+  "info": {
+    "title": "Informazioni di contatto",
+    "text": "Siamo qui per aiutarLa. Ci contatti tramite il modulo o direttamente via e-mail.",
+    "items": [
+      {
+        "title": "E-mail",
+        "value": "kontakt@finrobotics.de"
+      },
+      {
+        "title": "Indirizzo",
+        "value": "FinRobotics GmbH, Pforzheimer Str. 112, 76275 Ettlingen, Germania"
+      }
+    ]
+  },
+  "pilot": {
+    "title": "Primo colloquio sul pilota",
+    "text": "In un primo colloquio personale definiamo il passo successivo: un pilota con un cliente e un confronto misurabile."
+  }
+}

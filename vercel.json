@@ -3,7 +3,26 @@
   "outputDirectory": "dist/public",
   "framework": "vite",
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/$1" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/api/(.*)",
+      "destination": "/api/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/spa-fallback.html"
+    }
+  ],
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/fuer-steuerberater",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|it)/fuer-steuerberater",
+      "destination": "/:lang/",
+      "permanent": true
+    }
   ]
 }

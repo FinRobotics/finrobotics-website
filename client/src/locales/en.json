@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "title": "FinRobotics: Digital colleagues for tax advisory firms",
+    "description": "Luca prepares client setup, postings, matching and follow-up questions. Your firm reviews and approves. AI processing in the EU. DATEV remains the accounting system.",
+    "ogTitle": "FinRobotics: Digital colleagues for tax advisory firms",
+    "ogDescription": "Luca prepares client setup, postings, matching and follow-up questions. Your firm reviews and approves. AI processing in the EU. DATEV remains the accounting system.",
+    "twitterTitle": "FinRobotics: Digital colleagues for tax advisory firms",
+    "twitterDescription": "Luca prepares client setup, postings, matching and follow-up questions. Your firm reviews and approves. AI processing in the EU. DATEV remains the accounting system.",
+    "keywords": "tax firm, Luca, AI, bookkeeping, DATEV, FinRobotics, tax advisory"
+  },
+  "language": {
+    "switcherLabel": "Choose language",
+    "names": {
+      "de": "Deutsch",
+      "en": "English",
+      "it": "Italiano"
+    }
+  },
+  "nav": {
+    "forBusinesses": "For businesses",
+    "aboutUs": "About us",
+    "contact": "Contact",
+    "toggleMenu": "Open/close menu",
+    "menu": "Menu"
+  },
+  "common": {
+    "badges": {
+      "datev": "DATEV-compatible",
+      "gdpr": "GDPR-compliant"
+    },
+    "cta": {
+      "book": "Book an initial meeting",
+      "contact": "Get in touch"
+    }
+  },
+  "footer": {
+    "tagline": "AI agents for tax firms and their clients.",
+    "navigation": "Navigation",
+    "legal": "Legal",
+    "imprint": "Legal notice",
+    "privacy": "Privacy policy",
+    "terms": "Terms and conditions",
+    "copyright": "© {{year}} FinRobotics GmbH. Spin-off of the Free University of Bozen-Bolzano.",
+    "home": "Home"
+  },
+  "home": {
+    "problem": {
+      "title": "Bookkeeping takes time. We know that.",
+      "without": {
+        "label": "Without FinRobotics",
+        "heading": "Chasing receipts and clarifying assignments",
+        "items": [
+          "Request missing documents by hand, wait and remind again",
+          "Uncertainty when posting: which category, which tax rate?",
+          "Information scattered across email and paper",
+          "A document marathon at month-end instead of an orderly close"
+        ]
+      },
+      "with": {
+        "label": "With Luca",
+        "heading": "Luca does the preparatory work. Your firm decides.",
+        "items": [
+          "After approval by the firm, Luca requests missing receipts by email",
+          "Posting suggestions with reasons and a split by tax rate",
+          "Bank transactions are matched to invoices and submitted for review",
+          "A handover package goes to DATEV. DATEV remains the accounting system"
+        ]
+      }
+    },
+    "features": {
+      "title": "What this means for businesses",
+      "subtitle": "Luca works for your tax firm. You provide documents after the firm has approved the request.",
+      "items": [
+        {
+          "title": "Provide receipts",
+          "text": "When your firm approves a request, you receive the message by email. You send the receipt as a reply."
+        },
+        {
+          "title": "Connect the bank account yourself",
+          "text": "Luca prepares the invitation. Your firm approves. You connect the business account yourself."
+        },
+        {
+          "title": "Postings for review",
+          "text": "Luca suggests the posting and explains it, including a split across accounts by tax rate. Your firm reviews."
+        },
+        {
+          "title": "Match payments",
+          "text": "Luca matches bank transactions to invoices and suggests an assignment."
+        },
+        {
+          "title": "Follow-up questions on the receipt",
+          "text": "If facts are missing that the receipt does not show, Luca can ask for them. Sending happens after approval by the firm, by email."
+        },
+        {
+          "title": "Handover to DATEV",
+          "text": "Luca prepares a handover package for DATEV. DATEV remains your firm's accounting system."
+        }
+      ]
+    },
+    "deliverables": {
+      "legalNote": "Bookkeeping support under section 6 no. 4 of the German Tax Advisory Act (StBerG)"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": [
+        {
+          "q": "Does FinRobotics replace my tax adviser?",
+          "a": "No. Luca prepares the groundwork. Your firm reviews and approves. DATEV remains the accounting system. Your tax adviser remains responsible for the annual accounts and the tax return."
+        },
+        {
+          "q": "How safe is my financial data?",
+          "a": "FinRobotics AI processing and client data are processed in the EU and transmitted in encrypted form, without lasting storage of AI content (Zero Data Retention), on AI infrastructure certified to ISO/IEC 42001:2023. The website itself is delivered from the USA. FinRobotics has no access to your bank account. The bank connection uses certified interfaces with read-only access after the firm has approved the invitation and you have connected the account yourself."
+        },
+        {
+          "q": "What happens to my data if I cancel?",
+          "a": "Your data belongs to you. If you cancel, you can export everything, for example to DATEV or as CSV. After a transition period your data is deleted in full."
+        },
+        {
+          "q": "How does Luca differ from classic accounting software?",
+          "a": "Classic software waits for your input. Luca prepares client setup, postings, matching and follow-up questions. The firm reviews and approves. Autonomous bookkeeping is our development goal, not the current state."
+        }
+      ]
+    },
+    "businessCta": {
+      "title": "Does your firm not work with FinRobotics yet?",
+      "text": "Talk to your tax adviser about FinRobotics or write to us if you have questions."
+    },
+    "team": {
+      "title": "The team",
+      "link": "More about us"
+    }
+  },
+  "chatbot": {
+    "name": "FinRobotics assistant",
+    "online": "Online",
+    "welcome": "Hello. I am the FinRobotics assistant. I answer questions about Luca, the digital colleague for tax firms. Your firm reviews and approves. What would you like to know more about?",
+    "placeholder": "Your question to us",
+    "send": "Send",
+    "errorTimeout": "Sorry, I am not available at the moment. Please write to us at kontakt@finrobotics.de.",
+    "errorGeneric": "Sorry, something went wrong. Please write to us at kontakt@finrobotics.de.",
+    "limitReached": "You have reached the message limit for this session. Please write to us at kontakt@finrobotics.de or book a conversation at https://cal.com/team/finrobotics/finrobotics.",
+    "quickReplies": [
+      {
+        "q": "What can Luca do?",
+        "a": "Luca creates clients in conversation and prepares the bank connection, each with approval by the firm. He matches bank transactions to invoices, suggests postings for receipts with reasons and a split by tax rate, requests missing receipts by email after approval and consults legal sources for review. He also prepares payment lists and the handover package for DATEV. DATEV remains the accounting system."
+      },
+      {
+        "q": "Who approves?",
+        "a": "The firm reviews and approves. Luca prepares and does not decide on his own. Autonomous bookkeeping is our development goal, not the current state."
+      },
+      {
+        "q": "How does DATEV come into play?",
+        "a": "Luca prepares a handover package for DATEV. DATEV remains your firm's accounting system."
+      },
+      {
+        "q": "How safe is the data?",
+        "a": "AI processing and client data are processed in the EU, without lasting storage of AI content (Zero Data Retention), on AI infrastructure certified to ISO/IEC 42001:2023. The website itself is delivered from the USA. Details are in the privacy policy: https://finrobotics.de/en/datenschutz"
+      },
+      {
+        "q": "What is the next step?",
+        "a": "The next step is a pilot with one client and a measurable comparison. You are welcome to book a conversation (https://cal.com/team/finrobotics/finrobotics) or write to us at kontakt@finrobotics.de."
+      }
+    ]
+  },
+  "legal": {
+    "translationNotice": "This is a translation for your convenience. Only the German version is legally binding.",
+    "germanVersion": "View the German version"
+  }
+}
