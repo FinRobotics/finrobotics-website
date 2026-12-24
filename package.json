@@ -8,6 +8,7 @@
     "build": "vite build && node scripts/prerender.mjs",
     "preview": "vite preview --host",
     "check": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test client/src/lib/*.test.ts",
     "format": "prettier --write ."
   },
   "dependencies": {

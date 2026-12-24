@@ -9,6 +9,8 @@
 - Zugang über die Projekt-Anmeldung bei Vercel (OIDC) statt `OPENAI_API_KEY`. Lokal: `vercel env pull` oder `AI_GATEWAY_API_KEY` in `.env`
 - Datenschutzerklärung 7.4 nennt den Weg über Vercel und die Protokolldaten in den USA
 - „Keine US-Cloud“ heißt jetzt „Rechenzentren in der EU“ (Startseite, `llms.txt`)
+- Links in Chatbot-Antworten enden vor dem Satzzeichen. Vorher gehörte der Punkt zur Adresse, und `finrobotics.de/datenschutz.` ergab 404. Erkennung in `client/src/lib/links.ts`, Tests mit `pnpm test`
+- Chatbot lehnt themenfremde Bitten freundlich ab, statt sie zu erfüllen
 
 ## [Unreleased] — 2026-11-29
 

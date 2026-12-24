@@ -2,42 +2,20 @@ import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Send } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { splitLinks } from "@/lib/links";
 
-// ─── Linkify helper: turns URLs and emails into clickable links ───
-function renderLinkedText(text: string): React.ReactNode[] {
-  const urlRegex = /(https?:\/\/[^\s,)]+)|([a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,})/g;
-  const parts: React.ReactNode[] = [];
-  let lastIndex = 0;
-  let match: RegExpExecArray | null;
-
-  while ((match = urlRegex.exec(text)) !== null) {
-    if (match.index > lastIndex) {
-      parts.push(text.slice(lastIndex, match.index));
-    }
-    const url = match[1];
-    const email = match[2];
-    if (url) {
-      const label = url.replace(/^https?:\/\//, "");
-      parts.push(
-        <a key={match.index} href={url} target="_blank" rel="noopener noreferrer"
-          className="text-secondary underline underline-offset-2 hover:text-secondary/80 break-all">
-          {label}
-        </a>
-      );
-    } else if (email) {
-      parts.push(
-        <a key={match.index} href={`mailto:${email}`}
-          className="text-secondary underline underline-offset-2 hover:text-secondary/80 break-all">
-          {email}
-        </a>
-      );
-    }
-    lastIndex = match.index + match[0].length;
-  }
-  if (lastIndex < text.length) {
-    parts.push(text.slice(lastIndex));
-  }
-  return parts;
+/** Bot text with its URLs and e-mail addresses as clickable links. */
+function LinkedText({ text }: { text: string }) {
+  return splitLinks(text).map(({ text, href }, i) =>
+    href ? (
+      <a key={i} href={href} {...(href.startsWith("mailto:") ? {} : { target: "_blank", rel: "noopener noreferrer" })}
+        className="text-secondary underline underline-offset-2 hover:text-secondary/80 break-all">
+        {text}
+      </a>
+    ) : (
+      text
+    )
+  );
 }
 
 // ─── Data structures ───
@@ -331,7 +309,7 @@ export default function HeroChatbot() {
                   <img src="/images/luca-mascot.webp" alt="" aria-hidden="true" width={28} height={28} className="h-6 w-6 object-contain" />
                 </div>
                 <div className="bg-muted/60 rounded-2xl rounded-bl-md px-3.5 py-2.5 max-w-[85%] text-sm text-foreground leading-relaxed whitespace-pre-line">
-                  {renderLinkedText(msg.text)}
+                  <LinkedText text={msg.text} />
                 </div>
               </motion.div>
             )
