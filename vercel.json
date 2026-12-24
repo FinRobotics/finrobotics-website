@@ -2,6 +2,7 @@
   "buildCommand": "pnpm run build",
   "outputDirectory": "dist/public",
   "framework": "vite",
+  "regions": ["fra1"],
   "rewrites": [
     {
       "source": "/api/(.*)",

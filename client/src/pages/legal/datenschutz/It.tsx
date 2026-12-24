@@ -126,7 +126,7 @@ export default function DatenschutzIt() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.4 Fornitore di IA (chatbot)</h3>
       <p className="text-muted-foreground mb-4">
-        Sul nostro sito web è disponibile un chatbot basato su IA. I Suoi messaggi in chat vengono trasmessi al fornitore di IA OpenAI per rispondere. Le richieste al chatbot sono trattate da OpenAI esclusivamente nell'UE (residenza dei dati nell'UE) e senza conservazione permanente (zero data retention). La preghiamo di non inserire nella chat dati personali sensibili. La base giuridica è l'art. 6, par. 1, lett. f) GDPR (risposta efficiente alle richieste dei visitatori).
+        Sul nostro sito web è disponibile un chatbot basato su IA. Per rispondere, i Suoi messaggi in chat vengono trasmessi tramite il nostro fornitore di hosting Vercel al fornitore di IA OpenAI. Il programma del chatbot è eseguito presso Vercel a Francoforte sul Meno, in Germania. Da lì in poi Vercel e OpenAI trattano i contenuti della chat esclusivamente in centri dati nell'UE e non li conservano in modo permanente (zero data retention). In precedenza Vercel riceve la Sua richiesta nel nodo di rete più vicino, che può trovarsi fuori dall'UE se Lei accede al sito da fuori dell'UE. Vercel conserva negli USA dati tecnici di registro privi di contenuti della chat (ad esempio data e ora, modello utilizzato e quantità di testo), sulla base indicata al punto 7.2. La preghiamo di non inserire nella chat dati personali sensibili. La base giuridica è l'art. 6, par. 1, lett. f) GDPR (risposta efficiente alle richieste dei visitatori).
       </p>
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.5 Caratteri tipografici</h3>

@@ -1,6 +1,19 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
 import OpenAI from "openai";
 
+// The privacy policy (section 7.4) promises that chat content is processed only
+// in the EU and not retained. OpenAI's own API needs an account approval for
+// both; Vercel AI Gateway enforces them per request and answers 400 instead of
+// leaving the region. Changing any value here means changing section 7.4 too.
+const GATEWAY_URL = "https://eu.ai-gateway.vercel.sh/v1";
+// gpt-4.1 has no EU region on the gateway and OpenAI shuts it down on 2027-01-14.
+const MODEL = "openai/gpt-6-luna";
+const GATEWAY_OPTIONS = {
+  only: ["openai"],
+  inferenceRegion: { scope: "zone", geoRegion: "eu" },
+  zeroDataRetention: true,
+};
+
 const SYSTEM_PROMPT = `Du bist der FinRobotics Assistent auf finrobotics.de. Du sprichst Besucherinnen und Besucher stets mit Sie an. Du hilfst Steuerberaterinnen, Steuerberatern und Unternehmen, Luca und FinRobotics sachlich zu verstehen.
 
 Dein Ziel: Fragen korrekt beantworten, Vertrauen aufbauen und bei Interesse auf ein Gespräch oder eine E-Mail verweisen. Versprich nichts, was nicht in der folgenden Liste steht.
@@ -27,7 +40,7 @@ Leitplanken:
 - Erfinde keine Preise. Verweise auf ein Gespräch.
 - Erfinde keine weiteren Produktfähigkeiten, Dashboards, ERP-Anbindungen oder Automatikzusagen.
 - Nenne keine Infrastruktur-, Hosting- oder KI-Anbieter. Bei Datenschutzfragen auf https://finrobotics.de/datenschutz verweisen.
-- Behaupte nicht, die gesamte Website werde ohne US-Bezug betrieben. Die KI-Verarbeitung und die Mandantendaten laufen regional in der EU, ohne dauerhafte Speicherung der KI-Inhalte (Zero Data Retention), auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Die Auslieferung der Website selbst erfolgt in den USA.
+- Behaupte nicht, die gesamte Website werde ohne US-Bezug betrieben. Die KI-Verarbeitung und die Mandantendaten laufen regional in der EU, ohne dauerhafte Speicherung der KI-Inhalte (Zero Data Retention), auf einer nach ISO/IEC 42001:2023 zertifizierten KI-Infrastruktur. Die Auslieferung der Website selbst erfolgt in den USA, dort liegen auch technische Protokolldaten ohne Chat-Inhalte.
 
 Firma: FinRobotics GmbH, Pforzheimer Str. 112, 76275 Ettlingen, Deutschland.
 Team: Prof. Dr. Paul Pronobis, Tobias Lämmle, Valentin Luther und Lorenzo Chiarion Casoni. Nenne keine weiteren Personen.
@@ -55,6 +68,29 @@ Tabus:
 // Language of the page the visitor is on (sent by the chat widget).
 const PAGE_LANGUAGES: Record<string, string> = { de: "Deutsch", en: "Englisch", it: "Italienisch" };
 
+/** Logs where the gateway ran the request, never what was asked or answered. */
+function logRouting(completion: OpenAI.Chat.Completions.ChatCompletion, response: Response) {
+  const message = completion.choices[0]?.message as
+    | { provider_metadata?: { gateway?: { enabledZeroDataRetention?: boolean; routing?: GatewayRouting } } }
+    | undefined;
+  const gateway = message?.provider_metadata?.gateway;
+  const provider = gateway?.routing?.finalProvider;
+  const attempts = gateway?.routing?.modelAttempts?.flatMap((m) => m.providerAttempts ?? []) ?? [];
+  const region = attempts.filter((a) => a.provider === provider).at(-1)?.inferenceEndpoint?.geoRegion;
+  const line =
+    `[chat] provider=${provider} region=${region} zdr=${gateway?.enabledZeroDataRetention}` +
+    ` ingress=${response.headers.get("x-vercel-id")?.split("::")[0]}`;
+  if (region === "eu" && gateway?.enabledZeroDataRetention) console.log(line);
+  else console.error(`${line} - EU processing without retention not confirmed`);
+}
+
+interface GatewayRouting {
+  finalProvider?: string;
+  modelAttempts?: {
+    providerAttempts?: { provider?: string; inferenceEndpoint?: { geoRegion?: string } }[];
+  }[];
+}
+
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   // Only allow POST
   if (req.method !== "POST") {
@@ -68,15 +104,21 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       return res.status(400).json({ error: "Message is required" });
     }
 
-    const apiKey = process.env.OPENAI_API_KEY;
-    if (!apiKey) {
-      console.error("OPENAI_API_KEY environment variable is not set");
+    // On Vercel the project's short-lived OIDC token arrives with each request and
+    // rotates, so it is read here and not at module load. Locally it comes from
+    // `vercel env pull`.
+    const apiKey =
+      process.env.AI_GATEWAY_API_KEY ||
+      req.headers["x-vercel-oidc-token"] ||
+      process.env.VERCEL_OIDC_TOKEN;
+    if (typeof apiKey !== "string" || !apiKey) {
+      console.error("No AI Gateway credential: AI_GATEWAY_API_KEY or Vercel OIDC token");
       return res.status(500).json({
         error: "Chat service is not configured",
       });
     }
 
-    const openai = new OpenAI({ apiKey });
+    const openai = new OpenAI({ apiKey, baseURL: GATEWAY_URL });
 
     // Build messages array
     const messages: OpenAI.Chat.Completions.ChatCompletionMessageParam[] = [
@@ -100,12 +142,19 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     // Add current user message
     messages.push({ role: "user", content: message.trim() });
 
-    const completion = await openai.chat.completions.create({
-      model: "gpt-4.1",
-      messages,
-      max_tokens: 500,
-      temperature: 0.7,
-    });
+    const { data: completion, response } = await openai.chat.completions
+      .create({
+        model: MODEL,
+        messages,
+        // Reasoning tokens would count against max_tokens and could leave the reply empty.
+        reasoning_effort: "none",
+        max_tokens: 500,
+        temperature: 0.7,
+        // Not in the OpenAI types; the SDK passes unknown fields through.
+        ...{ providerOptions: { gateway: GATEWAY_OPTIONS } },
+      })
+      .withResponse();
+    logRouting(completion, response);
 
     const reply =
       completion.choices[0]?.message?.content ??

@@ -5,7 +5,8 @@ import { defineConfig, loadEnv, type Plugin } from "vite";
 
 /**
  * In development, serve /api/* with the same Vercel functions as production
- * (api/chat.ts), so `pnpm dev` is all you need. OPENAI_API_KEY is read from .env.
+ * (api/chat.ts), so `pnpm dev` is all you need. The AI Gateway credential (AI_GATEWAY_API_KEY, or
+ * VERCEL_OIDC_TOKEN from `vercel env pull`) is read from .env or .env.local.
  */
 function vercelApiInDev(): Plugin {
   return {

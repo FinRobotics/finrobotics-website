@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased] — 2026-12-24
+
+### Chatbot und Datenschutz
+
+- Chatbot läuft in Frankfurt und fragt OpenAI über den EU-Eingang von Vercel AI Gateway, mit Verarbeitung in der EU und ohne dauerhafte Speicherung. Kann die EU eine Anfrage nicht bedienen, schlägt sie fehl
+- Modell GPT-6 Luna statt GPT-4.1, das OpenAI am 14.01.2027 abschaltet
+- Zugang über die Projekt-Anmeldung bei Vercel (OIDC) statt `OPENAI_API_KEY`. Lokal: `vercel env pull` oder `AI_GATEWAY_API_KEY` in `.env`
+- Datenschutzerklärung 7.4 nennt den Weg über Vercel und die Protokolldaten in den USA
+- „Keine US-Cloud“ heißt jetzt „Rechenzentren in der EU“ (Startseite, `llms.txt`)
+
 ## [Unreleased] — 2026-11-29
 
 ### Mehrsprachigkeit (DE / EN / IT)
