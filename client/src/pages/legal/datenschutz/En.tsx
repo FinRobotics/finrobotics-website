@@ -126,7 +126,7 @@ export default function DatenschutzEn() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.4 AI provider (chatbot)</h3>
       <p className="text-muted-foreground mb-4">
-        An AI chatbot is available on our website. Your chat messages are sent to the AI provider OpenAI in order to answer them. Chatbot requests are processed by OpenAI exclusively in the EU (EU data residency) and without permanent storage (zero data retention). Please do not enter sensitive personal data in the chat. The legal basis is Art. 6(1)(f) GDPR (efficiently answering visitor enquiries).
+        An AI chatbot is available on our website. In order to answer them, your chat messages are sent via our hosting provider Vercel to the AI provider OpenAI. The chatbot program runs at Vercel in Frankfurt am Main, Germany. From there on, Vercel and OpenAI process the chat content exclusively in data centres in the EU and do not store it permanently (zero data retention). Before that, Vercel receives your request at its nearest network location, which may be outside the EU if you access the website from outside the EU. Vercel stores technical log data without chat content (such as the time, the model used and the amount of text) in the USA on the basis set out in section 7.2. Please do not enter sensitive personal data in the chat. The legal basis is Art. 6(1)(f) GDPR (efficiently answering visitor enquiries).
       </p>
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.5 Fonts</h3>

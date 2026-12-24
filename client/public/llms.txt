@@ -30,8 +30,8 @@ Drei Wissensebenen: Mandant, Kanzlei und Prozess, Recht.
 ## Daten
 
 - KI-Verarbeitung und Mandantendaten in der EU, Zero Data Retention, KI-Infrastruktur nach ISO/IEC 42001:2023 zertifiziert
-- Keine US-Cloud für KI und Mandantendaten
-- Die Website selbst wird in den USA ausgeliefert
+- Rechenzentren in der EU für KI und Mandantendaten
+- Die Website selbst wird in den USA ausgeliefert, dort liegen auch technische Protokolldaten ohne Chat-Inhalte
 - GoBD-konform, DSGVO-konform
 
 ## Firma

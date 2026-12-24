@@ -126,7 +126,7 @@ export default function DatenschutzDe() {
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.4 KI-Anbieter (Chatbot)</h3>
       <p className="text-muted-foreground mb-4">
-        Auf unserer Website steht ein KI-Chatbot zur Verfügung. Ihre Chat-Nachrichten werden zur Beantwortung an den KI-Anbieter OpenAI übermittelt. Die Chatbot-Anfragen werden bei OpenAI ausschließlich in der EU verarbeitet (EU-Datenresidenz) und ohne dauerhafte Speicherung (Zero Data Retention). Bitte geben Sie im Chat keine sensiblen personenbezogenen Daten ein. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (effiziente Beantwortung von Besucheranfragen).
+        Auf unserer Website steht ein KI-Chatbot zur Verfügung. Ihre Chat-Nachrichten werden zur Beantwortung über unseren Hosting-Anbieter Vercel an den KI-Anbieter OpenAI übermittelt. Das Chatbot-Programm läuft bei Vercel in Frankfurt am Main. Ab dort werden die Chat-Inhalte von Vercel und OpenAI ausschließlich in Rechenzentren in der EU verarbeitet und nicht dauerhaft gespeichert (Zero Data Retention). Zuvor nimmt Vercel Ihre Anfrage am nächstgelegenen Netzknoten entgegen, der bei Aufrufen von außerhalb der EU auch dort liegen kann. Technische Protokolldaten ohne Chat-Inhalte (etwa Zeitpunkt, verwendetes Modell und Textmenge) speichert Vercel in den USA auf der in Ziffer 7.2 genannten Grundlage. Bitte geben Sie im Chat keine sensiblen personenbezogenen Daten ein. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (effiziente Beantwortung von Besucheranfragen).
       </p>
 
       <h3 className="text-lg font-semibold mt-6 mb-3">7.5 Schriftarten</h3>
